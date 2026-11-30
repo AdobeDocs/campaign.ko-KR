@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '985'
+source-wordcount: '968'
 ht-degree: 5%
 ---
 # DM 게재 만들기
@@ -94,7 +94,7 @@ DM 게재의 경우 **[!UICONTROL Edit the extraction file format...]** 링크�
 
 >[!NOTE]
 >
->이 도우미에는 Adobe Campaign Classic [설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-export-jobs.html?lang=ko){target="_blank"}에 자세히 설명되어 있는 내보내기 도우미의 단계가 포함되어 있습니다.
+>이 도우미에는 [가져오기 및 내보내기 도우미를 사용](../start/import.md)하는 내보내기 도우미의 단계가 자세히 설명되어 있습니다.
 
 ## 게재 유효성 검사{#validating}
 

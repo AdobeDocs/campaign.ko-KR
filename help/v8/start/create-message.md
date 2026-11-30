@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # 첫 게재 만들어 보기 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 78%
 1. 수신자가 포함된 파일을 선택합니다.
 1. 수신자를 가져올 때는 **[!UICONTROL File format definition...]** 링크를 클릭하여 외부 파일을 선택하고 구성합니다.
 
-   데이터 가져오기에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}를 참조하세요.
+   데이터 가져오기에 대한 자세한 내용은 [가져오기 및 내보내기 도우미 사용](import.md#step-2---source-file-selection)을 참조하세요.
 
 1. **[!UICONTROL Finish]**&#x200B;을(를) 클릭하고 게재를 표준 게재로 구성합니다.
 
@@ -209,7 +209,7 @@ ht-degree: 78%
 
 이 비디오에서는 기존 이메일에 시드 및 증명을 추가하는 방법과 이를 보내는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447006?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 추가 Campaign Classic 방법 비디오는 [여기](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=ko)에서 시청할 수 있습니다.
 

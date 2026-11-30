@@ -1,6 +1,6 @@
 ---
-title: 프로필 시작하기
-description: 프로필 시작
+title: 가져오기 및 내보내기 도우미 사용
+description: 가져오기 및 내보내기 도우미를 사용하여 Campaign에서 데이터 가져오기 및 내보내기를 구성하고 실행하는 방법에 대해 알아봅니다
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4507'
+source-wordcount: '4558'
 ht-degree: 3%
 ---
-# 데이터를 Campaign으로 가져오기 {#ootb-profiles}
+# 가져오기 및 내보내기 도우미 사용 {#ootb-profiles}
+
+이 페이지는 [데이터 가져오기 및 내보내기](../platform/import-and-export-data.md)의 일부입니다.
 
 Campaign을 사용하면 데이터베이스에 연락처를 추가할 수 있습니다. 파일을 불러오고, 여러 연락처 업데이트를 예약 및 자동화하고, 웹에서 데이터를 수집하거나, 수신자 테이블에 직접 프로필 정보를 입력할 수 있습니다.
 
@@ -55,7 +57,7 @@ Adobe Campaign을 사용하면 하나 이상의 파일에서 텍스트, CSV, TAB
 
 가져오기 도우미에서 가져오기를 구성하고, 해당 옵션(예: 데이터 변환)을 정의하고, 실행을 시작할 수 있습니다. 가져오기 유형(단순 또는 다중)과 운영자의 권한에 따라 콘텐츠가 달라지는 일련의 화면입니다.
 
-가져오기 도우미는 새 가져오기 작업을 만든 후에 표시됩니다.
+가져오기 도우미는 새 가져오기 작업을 만든 후에 표시됩니다. 사용한 예제는 [예제 가져오기](../platform/import-operations-samples.md)를 참조하십시오.
 
 ![새 가져오기 및 새 내보내기를 표시하는 만들기 메뉴와 가져오기 도우미의 가져올 파일 대화 상자가 있는 작업 목록입니다.](assets/new-import.png)
 
@@ -331,7 +333,7 @@ Adobe Campaign을 사용하면 하나 이상의 파일에서 텍스트, CSV, TAB
 
 ![시작 단추, 실행 로그, 처리된 수 및 100% 진행률 표시줄이 있는 데이터 가져오기 실행 화면입니다.](assets/s_ncs_user_import_wizard06_1.png)
 
-그런 다음 가져오기 작업의 실행을 모니터링할 수 있습니다([워크플로우 실행 모니터링](../../automation/workflow/monitor-workflow-execution.md) 참조).
+그런 다음 가져오기 작업의 실행을 모니터링할 수 있습니다([작업 실행 모니터링](../platform/monitoring-jobs-execution.md) 및 [워크플로우 실행 모니터링](../../automation/workflow/monitor-workflow-execution.md) 참조).
 
 ## 데이터 내보내기
 
@@ -453,7 +455,7 @@ Adobe Campaign을 사용하면 하나 이상의 파일에서 텍스트, CSV, TAB
 
 ![시작 단추, 실행 로그 및 100% 진행률 표시줄이 있는 데이터 내보내기 실행 화면](assets/s_ncs_user_export_wizard08.png)
 
-그런 다음 내보내기 작업 실행을 모니터링할 수 있습니다.
+그런 다음 내보내기 작업 실행을 모니터링할 수 있습니다([작업 실행 모니터링](../platform/monitoring-jobs-execution.md) 참조).
 
 
 ## 웹 앱을 통해 프로필 수집
@@ -466,6 +468,8 @@ Campaign을 사용하여 웹 양식을 만들고 쉽고 효율적으로 프로�
 
 **관련 항목**
 
+* [가져오기 및 내보내기 모범 사례](../platform/import-export-best-practices.md)
+* [파일 압축 및 암호화](../platform/compress-encrypt-files.md)
 * [대상자 만들기](audiences.md)
 * [프로필 중복 제거](../../automation/workflow/deduplication-merge.md)
 * [프로필 데이터 강화](../../automation/workflow/enrich-data.md)
