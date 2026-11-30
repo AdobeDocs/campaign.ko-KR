@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2820'
+source-wordcount: '2819'
 ht-degree: 0%
 ---
 # 입력 양식 시작 {#gs-ac-forms}
@@ -114,7 +114,7 @@ ht-degree: 0%
 
 기본적으로 각 필드는 한 줄에 표시되며 데이터 유형에 따라 사용 가능한 모든 공간을 차지합니다.
 
-모든 양식 특성은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/ko/tools/campaign-api){target="_blank"}에 나와 있습니다.
+모든 양식 특성은 [Campaign API 설명서](https://experienceleague.adobe.com/ko/tools/campaign-api){target="_blank"}에 나열되어 있습니다.
 
 ## 양식화 {#formatting}
 
