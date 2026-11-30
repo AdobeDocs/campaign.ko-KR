@@ -40,7 +40,7 @@ ht-degree: 7%
 ---
 # Adobe에 요청 제출{#submitting-request-to-adobe}
 
-조직에 대해 Adobe IMS(Identity Management Service)가 활성화되면 Campaign과의 [Experience Cloud 대상](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/overview){target="_blank"} 통합 프로비저닝을 요청할 수 있습니다. 이렇게 하려면 Adobe 담당자에게 연락하여 다음 정보를 제공하십시오.
+조직에 대해 Adobe IMS(Identity Management Service)가 활성화되면 Campaign과의 [Experience Cloud 대상](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/overview){target="_blank"} 통합 프로비저닝을 요청할 수 있습니다. 이렇게 하려면 Adobe 담당자에게 연락하여 다음 정보를 제공하십시오.
 
 <table> 
  <tbody> 

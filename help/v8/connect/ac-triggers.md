@@ -42,7 +42,7 @@ Experience Cloud 트리거 를 사용하여 파이프라인을 사용하여 Adob
 
 트리거는 사용자 작업 후 짧은 시간 내에 마케팅 작업을 실행합니다. 일반적인 응답 시간은 1시간 미만입니다. 트리거는 구성이 최소한이고 서드파티가 관련이 없기 때문에 더 애자일 통합을 허용합니다. 또한 마케팅 활동의 성능에 영향을 주지 않고 대량 트래픽을 지원합니다. 예를 들어 통합은 시간당 백만 개의 트리거를 처리할 수 있습니다.
 
-[Experience Cloud 트리거 만들기](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html){target="_blank"}와(과) 중요한 소비자 행동을 식별, 정의 및 모니터링하는 방법을 알아봅니다.
+[Experience Cloud 트리거 만들기](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=ko){target="_blank"}와(과) 중요한 소비자 행동을 식별, 정의 및 모니터링하는 방법을 알아봅니다.
 
 ## 트리거 아키텍처 {#triggers-architecture}
 
@@ -57,7 +57,7 @@ Experience Cloud 트리거 를 사용하여 파이프라인을 사용하여 Adob
 이 구현을 시작하기 전에 다음 사항이 있는지 확인하십시오.
 
 * 올바른 **조직 식별자**: 조직 ID는 Adobe CX Enterprise 내의 고유 식별자이며, 예를 들어 방문자 ID 서비스 및 IMS SSO(Single Sign-On)에 사용됩니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ko){target="_blank"}
-* 조직에 대한 **개발자 액세스**. 조직의 시스템 관리자는 트리거와 연결된 Adobe Analytics 제품의 `Analytics - {tenantID}` 제품 프로필에 대한 개발자 액세스 권한을 제공하려면 **단일 제품 프로필에 개발자 추가** 절차(이 페이지의 [설명](https://helpx.adobe.com/enterprise/using/manage-developers.html){target="_blank"})를 따라야 합니다.
+* 조직에 대한 **개발자 액세스**. 조직의 시스템 관리자는 트리거와 연결된 Adobe Analytics 제품의 `Analytics - {tenantID}` 제품 프로필에 대한 개발자 액세스 권한을 제공하려면 **단일 제품 프로필에 개발자 추가** 절차(이 페이지의 [설명](https://helpx.adobe.com/kr/enterprise/using/manage-developers.html){target="_blank"})를 따라야 합니다.
 
 ## 구현 단계 {#implement}
 

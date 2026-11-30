@@ -50,7 +50,7 @@ ht-degree: 2%
 
 1. 사용하려는 사용자 지정 테이블의 필드를 통합하는 새 데이터 스키마를 만듭니다.
 
-   자세한 내용은 [스키마 참조(xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}를 참조하세요.
+   자세한 내용은 [스키마 참조(xtk:srcSchema)](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}를 참조하세요.
 
    이 예제에서는 ID, 이름, 성, 이메일 주소, 휴대폰 번호 필드를 포함하는 매우 간단한 표인 고객 스키마를 만듭니다. 목표는 이 표에 저장된 개인에게 이메일 또는 SMS 경고를 보낼 수 있습니다.
 

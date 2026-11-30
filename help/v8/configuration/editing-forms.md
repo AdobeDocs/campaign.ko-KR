@@ -76,7 +76,7 @@ Forms은 `xtk:form` 유형의 엔터티입니다. `xtk:form` 스키마에서 입
 
 * 콘텐츠 관리
 
-  콘텐츠 관리에 이 양식 유형을 사용합니다. 이 [사용 사례](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}를 참조하세요.
+  콘텐츠 관리에 이 양식 유형을 사용합니다. 이 [사용 사례](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}를 참조하세요.
 
   ![](assets/d_ncs_content_form13.png)
 

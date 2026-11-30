@@ -56,7 +56,7 @@ ht-degree: 2%
 이 구성을 시작하기 전에 다음을 확인하십시오.
 
 * Adobe Developer 프로젝트
-* 올바른 조직 ID - 조직 ID를 찾으려면 [이 페이지](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}를 참조하세요.
+* 올바른 조직 ID - 조직 ID를 찾으려면 [이 페이지](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}를 참조하세요.
 * 조직에 대한 개발자 액세스 권한
 * Adobe Analytics의 유효한 트리거 구성
 
@@ -66,7 +66,7 @@ ht-degree: 2%
 
 트리거 통합을 위해 Adobe Developer 계정 토큰을 사용하여 조직을 활성화해야 합니다.
 
-[이 페이지](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}에서 Adobe 기술 계정을 만드는 방법을 알아봅니다. Adobe Developer 자격 증명에 API를 추가하는 동안 **[!UICONTROL Adobe Analytics]**&#x200B;을(를) 선택해야 합니다.
+[이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}에서 Adobe 기술 계정을 만드는 방법을 알아봅니다. Adobe Developer 자격 증명에 API를 추가하는 동안 **[!UICONTROL Adobe Analytics]**&#x200B;을(를) 선택해야 합니다.
 
 ## 2단계: 파이프라인 옵션 구성 {#configuring-nmspipeline}
 

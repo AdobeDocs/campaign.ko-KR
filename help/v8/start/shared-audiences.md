@@ -38,7 +38,7 @@ ht-degree: 40%
 
 Adobe Campaign을 사용하면 Adobe CX Enterprise 서비스와 대상자 및 세그먼트를 공유할 수 있습니다. 두 가지 옵션을 사용할 수 있습니다.
 
-* **옵션 1: Adobe Experience Platform 소스 및 대상.** Adobe Experience Platform 세그먼트 데이터를 Adobe Campaign으로 보냅니다. 이 통합을 구현하려면 Real-Time Customer Data Platform(RTCDP)를 Campaign에 연결해야 합니다. [이 섹션에서 자세히 알아보기](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
+* **옵션 1: Adobe Experience Platform 소스 및 대상.** Adobe Experience Platform 세그먼트 데이터를 Adobe Campaign으로 보냅니다. 이 통합을 구현하려면 Real-Time Customer Data Platform(RTCDP)를 Campaign에 연결해야 합니다. [이 섹션에서 자세히 알아보기](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ko){target="_blank"}
 * **옵션 2: Adobe People 핵심 서비스 또는 Adobe Audience Manager.** **Adobe Campaign**&#x200B;을(를) **People 핵심 서비스** 또는 Adobe Audience Manager과 통합합니다. 그러면 다음을 수행할 수 있습니다:
 
   * 다른 [!DNL CX Enterprise] 솔루션의 공유 대상/세그먼트를 Adobe Campaign으로 가져옵니다. Adobe Campaign의 목록을 통해 대상자를 가져올 수 있습니다.
