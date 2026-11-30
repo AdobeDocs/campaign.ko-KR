@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 81%
+source-wordcount: '1222'
+ht-degree: 80%
 ---
 # Campaign 구현 지침{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaign에는 적용 가능한 데이터 개인정보 보호법 및 수�
 
 * **데이터 수집**: Adobe Campaign을 사용하면 개인 및 중요 정보를 포함한 데이터를 수집할 수 있습니다. 따라서 수신자로부터 동의를 받고 모니터링하는 것이 중요합니다.
 
-  자세히 알아보기: [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ko#data-acquisition){target="_blank"}
+  [데이터 획득](../config/security.md#data-acquisition)에서 자세히 알아보기
 
 * **사용자 동의 및 데이터 보존**: 사용자 동의를 받고, 이중 옵트인 구독 메커니즘을 설정하고, 쉽게 옵트아웃할 수 있도록 하고, 데이터 보존 조건을 구성해야 합니다.
 
-  [Campaign Classic v7 개인 정보 보호 문서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ko#consent){target="_blank"}에서 자세히 알아보기
+  [동의, 보존 및 역할](../config/security.md#consent)에서 자세히 알아보기
 
 * **개인 정보 보호 및 데이터 보호 규정**: 개인 정보 보호 요구 사항 및 이러한 규정이 조직과 Adobe Campaign에 미치는 영향에 대한 자세한 내용은 [Campaign의 개인 정보 보호 요청 관리](privacy.md)를 참조하십시오.
 
@@ -195,7 +195,7 @@ Campaign의 다양한 영역과 기능을 사용자 지정할 수 있습니다. 
 
 SSO(Single Sign-On)만 사용하여 Campaign에 접속할 수도 있습니다. 자세한 내용은 [Campaign v8에 연결](connect.md)을 참조하세요.
 
-이 페이지[&#128279;](../connect/integration.md)에서 Adobe Campaign 과(와) 통합할 수 있는 Adobe 솔루션의 전체 목록을 살펴보세요.
+이 페이지](../connect/integration.md)에서 Adobe Campaign [과(와) 통합할 수 있는 Adobe 솔루션의 전체 목록을 살펴보세요.
 
 ### 커넥터{#implementation-connectors}
 

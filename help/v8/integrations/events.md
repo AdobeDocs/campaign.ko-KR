@@ -38,9 +38,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1218'
+source-wordcount: '1204'
 ht-degree: 1%
 ---
 # 사용자 지정 구현을 위한 이벤트 구성 {#events}
@@ -248,7 +248,7 @@ triggerType 필드는 데이터가 시작되는 트리거를 식별합니다.
 
 >[!NOTE]
 >
->파이프라인 이벤트 노드는 기본 제공되지 않으므로 추가되어야 하며, Campaign에서 관련 양식을 만들어야 합니다. 이러한 작업은 전문가 사용자로만 제한됩니다. 자세한 내용은 [양식 편집](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}을 참조하세요.
+>파이프라인 이벤트 노드는 기본 제공되지 않으므로 추가되어야 하며, Campaign에서 관련 양식을 만들어야 합니다. 이러한 작업은 전문가 사용자로만 제한됩니다. 자세한 내용은 [양식 편집](../configuration/editing-forms.md)을 참조하세요.
 
 ![](assets/triggers_7.png)
 
