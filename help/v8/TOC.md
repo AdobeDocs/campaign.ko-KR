@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1210'
 ht-degree: 83%
 ---
 
@@ -284,6 +284,7 @@ ht-degree: 83%
   + [컨트롤 패널](config/self-service.md)
 + 개인 정보 및 보안 {#privacy}
   + [개인 정보 보호 요청 관리](start/privacy.md)
+  + [개인 정보 판매 옵트아웃(CCPA)](start/privacy-ccpa.md)
   + [보안 지침](config/security.md)
   + [향상된 보안 추가 기능](config/enhanced-security.md)
 + 아키텍처 {#architecture}

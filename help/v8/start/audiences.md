@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 18%
+source-wordcount: '528'
+ht-degree: 16%
 ---
 # Campaign에서 대상자를 사용하여 작업{#gs-ac-audiences}
 
@@ -78,5 +78,5 @@ Campaign Campaign 컨트롤 패널에서 직접 인스턴스의 활성 프로필
 
 Adobe Campaign은 개인 정보와 중요한 데이터를 포함한 많은 양의 데이터를 수집하고 처리할 수 있는 강력한 데이터 도구입니다. Adobe Campaign을 사용하면 개인 및 중요한 정보를 포함한 데이터를 수집할 수 있습니다. 따라서 수신자로부터 동의를 받고 모니터링하는 것이 중요합니다.
 
-[Adobe Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ko){target="_blank"}에서 개인 정보 및 동의를 관리하는 방법을 알아보세요.
+[Campaign 보안 모범 사례](../config/security.md#privacy-management)에서 개인 정보 및 동의를 관리하는 방법을 알아봅니다.
 

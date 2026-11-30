@@ -33,21 +33,21 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1114'
-ht-degree: 77%
+source-wordcount: '1024'
+ht-degree: 75%
 ---
 # Campaign의 개인 정보 보호 요청 관리 {#privacy}
 
 비즈니스의 성격과 운영되는 관할 구역에 따라 데이터 운영에 법적 개인 정보 보호 규정이 적용될 수 있습니다. 이러한 규정에서는 고객에게 수집된 데이터에 대한 액세스를 요청할 수 있는 권한과 저장된 데이터의 삭제를 요청할 수 있는 권한을 부여하는 경우가 많습니다. 설명서 전체에서 개인 데이터에 대한 이러한 고객 요청을 &quot;개인 정보 보호 요청&quot;이라고 합니다.
 
-Campaign은 저장된 데이터에 대한 개인 정보 보호 요청을 만들고 처리할 수 있는 도구를 데이터 컨트롤러에 제공합니다. 따라서 요청을 하는 데이터 주체의 ID를 확인하고 요청자에게 반환되는 데이터가 데이터 주체의 정보임을 확인하는 것은 데이터 컨트롤러로서의 책임입니다. [Adobe Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ko){target="_blank"}에서 개인 데이터 및 데이터를 관리하는 다양한 엔터티에 대해 자세히 알아보세요.
+Campaign은 저장된 데이터에 대한 개인 정보 보호 요청을 만들고 처리할 수 있는 도구를 데이터 컨트롤러에 제공합니다. 따라서 요청을 하는 데이터 주체의 ID를 확인하고 요청자에게 반환되는 데이터가 데이터 주체의 정보임을 확인하는 것은 데이터 컨트롤러로서의 책임입니다. 개인 데이터 및 [개인 데이터 및 가상 사용자](../config/security.md#personal-data)의 데이터를 관리하는 다양한 엔터티에 대해 자세히 알아보세요.
 
 
 Campaign에서 개인 정보 요청을 관리하려면 먼저 [네임스페이스를 정의](#namespaces)해야 합니다. 그러면 개인 정보 요청을 만들고 관리할 수 있습니다. 개인 정보 요청을 수행하려면 **Adobe Privacy Service** 통합을 사용하십시오. Privacy Service에서 모든 [!DNL Adobe CX Enterprise] 솔루션으로 푸시된 개인 정보 보호 요청은 전용 워크플로우를 통해 Campaign에서 자동으로 처리됩니다. [자세히 알아보기](#create-privacy-request)
 
-[Adobe Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ko){target="_blank"}에서 **액세스 권한** 및 **잊혀질 권리**(삭제 요청)에 대해 알아보세요.
+[개인 정보 보호 요청](../config/security.md#privacy-requests)에서 **액세스 권한** 및 **잊혀질 권리**(삭제 요청)에 대해 알아봅니다.
 
 
 >[!NOTE]
@@ -178,12 +178,10 @@ Adobe Campaign의 개인 정보 보호 요청에 대한 다양한 상태와 이�
 * **[!UICONTROL Complete]**: 요청 처리가 오류 없이 끝났습니다.
 * **[!UICONTROL Error]**: 워크플로에서 오류가 발생했습니다. 이유는 **[!UICONTROL Request status]** 열의 개인 정보 보호 요청 목록에 표시됩니다. 예를 들어 **[!UICONTROL Error data not found]**&#x200B;은(는) 데이터 주체의 **[!UICONTROL Reconciliation value]**&#x200B;와(과) 일치하는 수신자 데이터가 데이터베이스에 없음을 의미합니다.
 
-**Campaign Classic v7 설명서의 관련 항목:**
+**관련 항목:**
 
-* [개인 정보 보호 및 동의](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ko){target="_blank"}
+* [Campaign 보안 모범 사례](../config/security.md)
 
-* [개인 정보 관리 시작하기](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ko){target="_blank"}
+* [개인 정보 관리에 관한 규정](../config/security.md#privacy-regulations)(GDPR, CCPA, PDPA 및 LGPD)
 
-* [개인 정보 관리에 관한 규정](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ko){target="_blank"}(GDPR, CCPA, PDPA 및 LGPD)
-
-* [개인 정보 판매 옵트아웃](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=ko){target="_blank"}(CCPA에만 해당)
+* [개인 정보 판매 옵트아웃](privacy-ccpa.md)(CCPA에만 해당)
