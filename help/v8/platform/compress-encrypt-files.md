@@ -126,7 +126,7 @@ Adobe Campaign을 사용하면 압축 또는 암호화된 파일을 내보낼 �
 
 이 비디오는 GPG 키를 사용하여 데이터를 암호화하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41333?captions=kor&quality=12)
 
 ## 가져오기 전에 파일 압축 풀기 또는 암호 해독 {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +203,4 @@ Adobe Campaign을 사용하면 압축 또는 암호화된 파일을 가져올 �
 
 이 비디오는 GPG 키를 사용하여 데이터를 해독하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41364?captions=kor&quality=12)
