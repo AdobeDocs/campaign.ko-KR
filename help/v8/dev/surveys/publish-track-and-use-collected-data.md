@@ -22,10 +22,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1150'
-ht-degree: 2%
+source-wordcount: '1152'
+ht-degree: 1%
 ---
 # 수집된 데이터 게시, 추적 및 사용{#publish-track-and-use-collected-data}
 
@@ -129,7 +129,7 @@ URL 매개 변수에 대한 자세한 내용은 [양식 URL 매개 변수](../we
 
    >[!NOTE]
    >
-   >데이터 내보내기 및 구성 단계는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
+   >데이터 내보내기 및 구성 단계는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
 
 ## 수집된 데이터 사용 {#using-the-collected-data}
 

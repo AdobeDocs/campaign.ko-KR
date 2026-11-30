@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 7%
 ---
 # 구독 및 구독 취소 관리 {#optin-optout}
@@ -57,7 +57,7 @@ Adobe Campaign을 사용하여 뉴스레터와 같은 정보 서비스를 만들
 
 * 수신자를 가져와 정보 서비스에 자동으로 가입합니다. 이렇게 하려면 가져오기 마법사의 마지막 단계에서 관련 서비스를 선택합니다.
 
-  자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=ko#step-5---additional-step-when-importing-recipients){target="_blank"}를 참조하세요.
+  자세한 내용은 [가져오기 및 내보내기 도우미 사용](import.md#step-5---additional-step-when-importing-recipients)을 참조하세요.
 
 * 수신자가 서비스에 가입할 수 있도록 웹 양식을 사용하십시오.
 

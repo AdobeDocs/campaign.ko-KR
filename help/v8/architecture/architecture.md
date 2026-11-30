@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1166'
+source-wordcount: '1152'
 ht-degree: 9%
 ---
 # Campaign 아키텍처 시작{#gs-ac-archi}
@@ -51,7 +51,7 @@ Campaign은 각 인스턴스가 전체 Campaign 환경을 나타내는 개별 �
 
 한 환경에서 다른 환경으로 패키지를 내보내고 가져올 수 있습니다.
 
-패키지에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=ko){target="_blank"}를 참조하세요
+[데이터 패키지를 사용하여 작업](../dev/packages.md)에서 패키지에 대해 자세히 알아보세요.
 
 ## 배포 모델 {#ac-deployment}
 

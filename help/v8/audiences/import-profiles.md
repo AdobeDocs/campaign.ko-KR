@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '304'
-ht-degree: 13%
+source-wordcount: '287'
+ht-degree: 7%
 ---
 # 파일에서 프로필 가져오기{#create-profiles}
 
@@ -63,4 +63,4 @@ Adobe Campaign은 일반 가져오기 기능을 제공하여 예를 들어 대�
 
 ![새로 가져오기 및 새 내보내기에 대해 만들기 메뉴가 열려 있는 프로필 및 대상 아래의 작업 목록](assets/new-import-job.png)
 
-일반 가져오기를 수행하는 단계는 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/about-generic-imports-exports.html?lang=ko){target="_blank"}에 자세히 설명되어 있습니다.
+일반 가져오기를 수행하는 단계는 [가져오기 및 내보내기 도우미를 사용](../start/import.md)합니다.

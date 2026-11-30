@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 86%
+source-wordcount: '1201'
+ht-degree: 83%
 ---
 
 # Adobe Campaign v8(콘솔) 설명서 {#campaign-v8}
@@ -128,6 +128,10 @@ ht-degree: 86%
   + 대상자 만들기 {#create-audiences}
     + [연락처 목록 만들기](audiences/create-audiences.md)
     + {hide-from-toc}[Adobe 솔루션과 대상 공유](start/shared-audiences.md)
+    + [Adobe에 요청 제출](integrations/submitting-request-to-adobe.md)
+    + [공유 대상자 통합 구성](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [대상자 가져오기 및 내보내기](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[대상 공유 문제 해결](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[모범 사례](audiences/audiences-best-practices.md)
   + [구독 관리](start/subscriptions.md)
 + 랜딩 페이지 및 양식 {#content}
@@ -216,7 +220,14 @@ ht-degree: 86%
     + [쿼리 편집기 작업](start/query-editor.md)
     + [쿼리 디자인](start/design-queries.md)
     + [필터 조건 정의](start/filter-conditions.md)
-  + [데이터 가져오기](start/import.md)
+  + 가져오기 및 내보내기 {#import-export}
+    + [데이터 가져오기 및 내보내기](platform/import-and-export-data.md)
+    + [가져오기 및 내보내기 도우미 사용](start/import.md)
+    + [가져오기 예](platform/import-operations-samples.md)
+    + [작업 실행 모니터링](platform/monitoring-jobs-execution.md)
+    + [파일 압축 및 암호화](platform/compress-encrypt-files.md)
+    + [SFTP 서버 모범 사례](platform/sftp-server-usage.md)
+    + [가져오기 및 내보내기 모범 사례](platform/import-export-best-practices.md)
 + 보고 및 추적 {#analytics}
   + 메시지 추적 {#tracking}
     + [추적 시작](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 86%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign + Analytics](connect/ac-aa.md)
   + [Campaign + Experience Manager](connect/ac-aem.md)
+  + [Adobe Experience Manager과의 통합 구성](integrations/configuring-the-integration.md)
+  + [Adobe CX Enterprise과 에셋 공유](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [Assets 액세스 구성](integrations/configuring-access-to-assets.md)
   + [Campaign + Target](connect/ac-at.md)
   + [Campaign - Experience Cloud 트리거](connect/ac-triggers.md)
+  + [파이프라인 구성](integrations/configuring-pipeline.md)
+  + [사용자 정의 구현을 위한 이벤트 구성](integrations/events.md)
+  + [파이프라인 모니터링](integrations/pipeline-monitoring.md)
+  + [파이프라인 문제 해결](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[파이프라인 옵션 NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign + X(Twitter)](connect/ac-tw.md)
   + [Campaign + 외부 데이터베이스](connect/fda.md)
@@ -304,8 +323,17 @@ ht-degree: 86%
     + [링크 관리](dev/database-links.md)
     + [PI 보기 제한](dev/restrict-pi-view.md)
     + [사용자 정의 수신자 테이블 사용](dev/custom-recipient.md)
+    + [스키마 특성](configuration/schema-characteristics.md)
+    + [대상 매핑](configuration/target-mapping.md)
+    + [인터페이스 구성](configuration/configuring-the-interface.md)
+    + [시드 주소](configuration/seed-addresses.md)
+    + [필터 만들기](configuration/creating-filters.md)
+    + [워크플로우를 사용하여 프로필 목록 만들기](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [워크플로우 관리](configuration/managing-workflows.md)
+    + [보고서 관리](configuration/managing-reports.md)
     + [데이터베이스 업데이트](dev/update-database-structure.md)
     + [입력 양식](dev/forms.md)
+    + [양식 편집](configuration/editing-forms.md)
   + [데이터 패키지 작업](dev/packages.md)
   + [Campaign API](dev/api.md)
   + {hide-from-toc}[queryDef를 사용하여 데이터베이스 쿼리](dev/query-api.md)
