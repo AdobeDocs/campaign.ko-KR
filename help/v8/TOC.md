@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: 54e9f5a298a33963c3eac9dc9488ba661f61f771
 workflow-type: tm+mt
-source-wordcount: '1210'
+source-wordcount: '1213'
 ht-degree: 83%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 83%
 + 시작하기 {#new}
   + [Adobe Campaign 시작](start/get-started.md)
   + [주요 기능](start/whats-new.md)
+  + [AI 작업](start/ai-features.md)
   + [사용자 인터페이스 살펴보기](start/campaign-ui.md)
   + [Campaign에 연결](start/connect.md)
   + [구성 요소 및 프로세스](start/ac-components.md)
@@ -365,7 +366,7 @@ ht-degree: 83%
       + [워크플로 제어](dev/api/controlling-a-workflow.md)
       + [신호 활동 트리거](dev/api/triggering-a-signal-activity.md)
 + API 설명서 {#api-documentation}
-  + [Campaign API 설명서 >](https://experienceleague.adobe.com/ko/docs/campaign/campaign-api/home)
+  + [Campaign API 설명서 >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 추가 리소스 {#resources}
   + [Campaign 기술 노트 >](https://experienceleague.adobe.com/ko/docs/campaign/technotes-ac/technotes-home)
   + [Campaign 웹 사용자 인터페이스 설명서 >](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/campaign-web-home)
