@@ -5,7 +5,7 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: 06ccaba3943f1d60fe27b2000d45bee19e5c0372
+source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
 workflow-type: tm+mt
 source-wordcount: '1213'
 ht-degree: 83%
@@ -31,7 +31,7 @@ ht-degree: 83%
 + 시작하기 {#new}
   + [Adobe Campaign 시작](start/get-started.md)
   + [주요 기능](start/whats-new.md)
-  + {hide-from-toc}[AI로 작업](start/ai-features.md)
+  + [AI 작업](start/ai-features.md)
   + [사용자 인터페이스 살펴보기](start/campaign-ui.md)
   + [Campaign에 연결](start/connect.md)
   + [구성 요소 및 프로세스](start/ac-components.md)
