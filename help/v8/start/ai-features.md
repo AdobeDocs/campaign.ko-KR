@@ -75,7 +75,7 @@ Adobe 로그인 및 고유한 Campaign 권한을 사용하여 모든 항목이 �
 
 ## Campaign v8용 동료 기술 {#cx-coworker-skills}
 
-Coworker는 Adobe Campaign v8에서 캠페인, 워크플로우 및 게재 검색, 워크플로우 빌드 및 모니터링, 게재 만들기 및 업데이트, 에셋 관리, 성과 보고서 가져오기 및 데이터 모델 탐색을 수행하는 기술을 제공합니다. [Campaign v8에 대한 모든 동료 기술 보기](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+Coworker는 Adobe Campaign v8에서 캠페인, 워크플로우 및 게재 검색, 워크플로우 빌드 및 모니터링, 게재 만들기 및 업데이트, 에셋 관리, 성과 보고서 가져오기 및 데이터 모델 탐색을 수행하는 기술을 제공합니다. [Campaign v8에 대한 모든 동료 기술 보기](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 
 ## 동료 액세스 {#access-coworker}
@@ -90,5 +90,5 @@ Coworker는 Campaign 웹 사용자 인터페이스에서 Adobe Campaign v8에 �
 ## 자세히 알아보기 {#learn-more}
 
 * [Campaign 웹에서 AI로 작업](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} - Coworker에 액세스하는 방법, 자세한 기술, 제안 프롬프트, 보호 기능 및 FAQ.
-* [동료 채팅 사용 사례: Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 Campaign v8 기술, 도구 및 샘플 프롬프트.
-* [동료 채팅 시작](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
+* [동료 채팅 사용 사례: Campaign v8](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 Campaign v8 기술, 도구 및 샘플 프롬프트.
+* [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
