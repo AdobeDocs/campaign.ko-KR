@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '460'
-ht-degree: 8%
+source-wordcount: '434'
+ht-degree: 6%
 ---
 # 보고 시작{#gs-ac-reports}
 
@@ -75,10 +75,10 @@ Adobe Campaign은 이 페이지에 나와 있는 보고 도구 세트를 제공�
 
   ![변수 정의 대화 상자를 열어 설명 분석 마법사 테이블 구성](assets/desc-analysis-report.png)
 
-  Campaign 설명 분석 보고는 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=ko){target="_blank"}에 나와 있습니다.
+  Campaign 설명 분석 보고는 [이 섹션](about-descriptive-analysis.md)에 표시됩니다.
 
 * **사용자 지정 보고서**
 
   Adobe Campaign을 사용하여 데이터베이스의 데이터에 대한 보고서를 만듭니다. 이러한 항목이 생성되면 적절한 컨텍스트에서 액세스할 수 있도록 합니다.
 
-  보고서를 만드는 단계는 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html?lang=ko){target="_blank"}에 자세히 설명되어 있습니다. 개인화된 보고서 생성은 고급 사용자에게 예약되어 있습니다.
+  보고서를 만드는 단계는 [사용자 지정 보고서를 만드는 주요 단계](custom-reports.md)에 자세히 설명되어 있습니다. 개인화된 보고서 생성은 고급 사용자에게 예약되어 있습니다.

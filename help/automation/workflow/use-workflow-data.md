@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 6%
+source-wordcount: '884'
+ht-degree: 5%
 ---
 # 워크플로 데이터 사용{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ ht-degree: 6%
 
   이 메뉴를 사용하여 전환 데이터에 대한 통계 및 보고서를 생성할 수 있는 설명 분석 마법사에 액세스할 수 있습니다.
 
-  설명 분석 마법사를 사용하는 방법은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=ko){target="_blank"}를 참조하세요.
+  [이 섹션](../../v8/reporting/about-descriptive-analysis.md)에서 설명 분석 마법사를 사용하는 방법을 알아봅니다.
 
 워크플로우가 실행되면 대상 데이터가 제거됩니다. 마지막 작업 테이블만 액세스할 수 있습니다. 모든 작업 표에 액세스할 수 있도록 워크플로를 구성할 수 있습니다. 워크플로 속성에서 **[!UICONTROL Keep the result of interim populations between two executions]** 옵션을 선택하십시오.
 

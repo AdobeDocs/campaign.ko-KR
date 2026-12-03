@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 83%
+source-wordcount: '1279'
+ht-degree: 84%
 ---
 
 # Adobe Campaign v8(콘솔) 설명서 {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 83%
   + [감사 추적](reporting/audit-trail.md)
   + 보고서 작업{#reports}
     + [보고서 시작하기](reporting/gs-reporting.md)
+    + [보고 모범 사례](reporting/best-practices.md)
     + 큐브 만들기{#cubes}
       + [큐브 시작](reporting/gs-cubes.md)
       + [큐브 만들기](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 83%
       + [게재 보고서](reporting/delivery-reports.md)
       + [기본 제공 메트릭 계산](reporting/metrics-calculation.md)
     + [사용자 정의 보고서](reporting/custom-reports.md)
+    + 모집단 분석 {#analyzing-populations}
+      + [기술 분석의 정의](reporting/about-descriptive-analysis.md)
+      + [첫 번째 기술 분석 보고서 만들기](reporting/using-the-descriptive-analysis-wizard.md)
+      + [분석 보고서 관리 및 구성](reporting/processing-a-report.md)
+      + [분석 보고 사용 사례](reporting/use-cases.md)
+    + 새 보고서 만들기 {#creating-new-reports}
+      + [새 보고서 만들기](reporting/creating-a-new-report.md)
+      + [분석 대상 데이터 수집](reporting/collecting-data-to-analyze.md)
+      + [컨텍스트 사용](reporting/using-the-context.md)
+      + [테이블 만들기](reporting/creating-a-table.md)
+      + [차트 만들기](reporting/creating-a-chart.md)
+      + [요소 레이아웃](reporting/element-layout.md)
+      + [조건부 콘텐츠 정의](reporting/defining-a-conditional-content.md)
+      + [고급 기능](reporting/advanced-functionalities.md)
+      + [보고서의 속성](reporting/properties-of-the-report.md)
+      + [보고서에 대한 액세스 구성](reporting/configuring-access-to-the-report.md)
+      + [보고서에 대한 작업](reporting/actions-on-reports.md)
 + 통합 {#connect}
   + [캠페인을 다른 솔루션과 연결](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}

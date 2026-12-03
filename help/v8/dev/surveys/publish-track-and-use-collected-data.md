@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1152'
+source-wordcount: '1137'
 ht-degree: 1%
 ---
 # 수집된 데이터 게시, 추적 및 사용{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ URL 매개 변수에 대한 자세한 내용은 [양식 URL 매개 변수](../we
 
    보고서 데이터를 내보내려면 **[!UICONTROL Export]** 단추를 클릭하고 내보내기 형식을 선택합니다.
 
-   보고서 데이터 내보내기에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}을 참조하세요.
+   보고서 데이터 내보내기에 대한 자세한 내용은 [보고서 내보내기](../../reporting/actions-on-reports.md#exporting-a-report)를 참조하세요.
 
 1. 답변 내보내기
 
@@ -129,7 +129,7 @@ URL 매개 변수에 대한 자세한 내용은 [양식 URL 매개 변수](../we
 
    >[!NOTE]
    >
-   >데이터 내보내기 및 구성 단계는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
+   >데이터 내보내기 및 구성 단계는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
 
 ## 수집된 데이터 사용 {#using-the-collected-data}
 
