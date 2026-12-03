@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 13%
+source-wordcount: '565'
+ht-degree: 12%
 ---
 # Campaign 분석 보고서 시작 {#gs-cube}
 
@@ -40,6 +40,11 @@ Marketing Analytics 기능을 사용하여 데이터를 분석 및 측정하고,
 보고서 또는 표를 만들 때 계산, 측정 단위 및 통계를 처리할 때 기존(완전히 구성된) 큐브를 선택하기만 하면 되는 것과 같이 최종 사용자가 보고서 및 테이블을 쉽게 구성할 수 있도록 하면서 데이터베이스 탐색 및 분석 기능을 확장할 수 있습니다.
 
 큐브는 [게재 보고서](delivery-reports.md)(게재 추적, 클릭, 열기 등)를 포함하여 특정 기본 제공 보고서를 생성하는 데 사용됩니다.
+
+>[!NOTE]
+>
+>데이터 토폴로지(FDA 또는 FFDA)에 따라 Snowflake에 큐브를 저장할 수 있으므로 분석 쿼리의 성능을 향상시킬 수 있습니다. 단일 큐브는 로컬 데이터베이스와 Snowflake의 데이터를 결합할 수 없습니다.
+
 
 만들고 구성하고 난 후 큐브는 보고서 쿼리 상자 및 웹 애플리케이션에 사용됩니다. 피벗 테이블 내에서 사용하고 조작할 수 있습니다.
 

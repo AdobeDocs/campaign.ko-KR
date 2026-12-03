@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 3%
+source-wordcount: '1322'
+ht-degree: 1%
 ---
 # Adobe Campaign 기본 제공 보고서 {#ootb-reports}
 
@@ -48,7 +48,7 @@ Campaign 홈페이지, 전용 보고서 대시보드 또는 게재 목록에서 
 
 주요 보고서 목록은 홈페이지에서 사용할 수 있으며, 이를 통해 게재 데이터에 빠르게 액세스할 수 있습니다. 이 목록은 필요에 따라 변경할 수 있습니다. **[!UICONTROL Reports]** 탭에 보고서를 추가하는 방법도 배울 수 있습니다.
 
-이러한 사용자 지정 구성에 대한 자세한 내용은 이 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=ko){target="_blank"}를 참조하세요.
+이러한 사용자 지정 구성에 대한 자세한 내용은 [보고서에 대한 액세스 구성](configuring-access-to-the-report.md)을 참조하세요. 편집 중인 보고서에 대해 가능한 다른 작업은 [보고서에 대한 작업](actions-on-reports.md)에 자세히 설명되어 있습니다.
 
 
 ## 기본 제공 보고서 액세스 {#access-ootb-reports}
@@ -77,6 +77,13 @@ Campaign 기본 제공 보고서에 액세스하려면:
 
 ![목록 보고서에 액세스하기 위해 보고서 링크가 강조 표시된 목록 대시보드입니다.](assets/reporting-on-offer.png)
 
+
+## 데이터 신선도 및 이메일 게재율 {#data-freshness}
+
+게재 보고서는 동시에 새로 고쳐지지 않는 게재 로그 및 카운터를 기반으로 합니다.
+
+* 게재 로그는 매시간 중간 소싱 인스턴스에서 마케팅 인스턴스로 복사되며 카운터는 10분마다 업데이트됩니다. 따라서 보고서에 표시되는 데이터는 소스에 따라 약간 지연될 수 있습니다.
+* 전자 메일 피드백이 [EFS(전자 메일 피드백 서비스)](../send/send.md#email-feedback-service)에 의해 처리되면 전자 메일 게재의 **[!UICONTROL Success]** 비율은 0%부터 시작되며 처음에는 숨겨질 수 있습니다. 이메일 서비스 공급자가 메시지 상태를 보고하면 증가합니다. 하드 바운스는 속도를 즉시 변경하지 않고(로그: **실패**), 임시 바운스도 변경하지 않으며, 성공한 재시도로 속도를 높입니다(로그: **전송됨**).
 
 ## 게재 보고서 {#reports-on-deliveries}
 
