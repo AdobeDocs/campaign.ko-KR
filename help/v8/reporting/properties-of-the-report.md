@@ -69,7 +69,7 @@ ht-degree: 2%
 
 * **[!UICONTROL Anonymous access]**: 이 옵션을 사용하면 보고서에 무제한 액세스할 수 있습니다. 그러나 조작은 불가능합니다.
 
-  &#39;webapp&#39; 기술 연산자의 권한은 보고서 요소를 표시하는 데 사용됩니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}을 참조하세요.
+  &#39;webapp&#39; 기술 연산자의 권한은 보고서 요소를 표시하는 데 사용됩니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}을 참조하세요.
 
 * **[!UICONTROL Access control]**: 이 옵션을 사용하면 Adobe Campaign 운영자가 로그인한 후 액세스할 수 있습니다.
 * **[!UICONTROL Specific account]**: 이 옵션을 사용하면 **[!UICONTROL Operator]** 필드에서 선택한 연산자의 권한으로 보고서를 실행할 수 있습니다.
@@ -86,7 +86,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->Campaign의 웹 페이지 지역화에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+>Campaign의 웹 페이지 지역화에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 ## HTML 렌더링 개인화 {#personalizing-html-rendering}
 

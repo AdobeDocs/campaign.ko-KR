@@ -126,7 +126,7 @@ if(string(ctx@_historyId)!==""))
 
   색인화된 필드를 빠르게 찾으려면 Adobe Campaign 인터페이스에서 열 이름을 확인하십시오. 필드가 색인화된 경우 정렬 화살표는 빨간색으로 밑줄이 그어집니다.
 
-  인덱스에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}을 참조하세요.
+  인덱스에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}을 참조하세요.
 
 * 보고서 확장성이 있는지 확인하십시오. 시간이 지남에 따라 데이터 볼륨이 크게 증가할 수 있습니다.
 

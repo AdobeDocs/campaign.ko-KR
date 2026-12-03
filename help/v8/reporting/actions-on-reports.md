@@ -102,9 +102,9 @@ document.nl_waitBeforeRender = true;
 
 구성에 변경 내용을 적용하려면 **nlserver** 서비스를 다시 시작해야 합니다.
 
-**serverConf.xml** 파일에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}을 참조하세요.
+**serverConf.xml** 파일에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}을 참조하세요.
 
-**nlserver** 서비스에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}을 참조하세요.
+**nlserver** 서비스에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}을 참조하세요.
 
 ## 보고서 인쇄 {#printing-a-report}
 
