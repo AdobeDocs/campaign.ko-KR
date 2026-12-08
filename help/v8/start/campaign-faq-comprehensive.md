@@ -52,7 +52,7 @@ Adobe Campaign v8은 이메일, 모바일, 소셜 및 오프라인 채널 전반
 
 **주요 기능:** 멀티채널 캠페인 관리, 대상자 세분화 및 타기팅, 워크플로우 자동화, 규모에 맞는 개인화, 실시간 및 일괄 메시징, 보고 및 분석, [!DNL Adobe CX Enterprise]과의 통합.
 
-**v8의 고유한 기능:** 클라우드 기반 아키텍처(Managed Cloud Services만 해당), Snowflake 데이터베이스를 기반으로 하는 엔터프라이즈급 성능, 자동 업그레이드, 향상된 보안 및 Adobe Experience Platform과의 양방향 통합.
+**v8의 고유한 기능:** 클라우드 기반 아키텍처(Managed Cloud Services 전용), Snowflake 데이터베이스를 기반으로 하는 엔터프라이즈급 성능, 자동 업그레이드, 향상된 보안 및 Adobe Experience Platform과의 양방향 통합.
 
 **다음 대상입니다.** 여러 채널 및 고객 접점에서 복잡한 대량 캠페인을 관리하는 엔터프라이즈 마케팅 팀.
 
@@ -187,7 +187,7 @@ Adobe 고객 지원 센터에 문의하려면 [Adobe Admin Console](https://admi
 
 **주요 통합:** Adobe Experience Platform(통합 프로필, 실시간 데이터), Adobe Analytics(성능 측정), Adobe Target(개인화), Adobe Experience Manager(컨텐츠 관리), Adobe Audience Manager(대상 세그먼트).
 
-**설치:**&#x200B;에는 Campaign v8 관리 클라우드 서비스에 대해 자동으로 구성된 Adobe IMS 인증이 필요합니다.
+**설치:**&#x200B;에는 Campaign v8 Managed Cloud Services에 대해 자동으로 구성된 Adobe IMS 인증이 필요합니다.
 
 **관련 항목:**
 
@@ -231,7 +231,7 @@ Campaign v8은 **전용**&#x200B;이며 관리 Cloud Service으로 사용할 수
 
 ## 업그레이드 {#upgrades}
 
-Campaign 버전을 확인하고 업그레이드 프로세스를 이해하며 새로운 릴리스에 대한 정보를 유지하는 방법을 알아봅니다. Campaign v8 Managed Cloud Services는 중단을 최소화하면서 업그레이드를 자동으로 처리합니다.
+Campaign 버전을 확인하고 업그레이드 프로세스를 이해하며 새로운 릴리스에 대한 정보를 유지하는 방법을 알아봅니다. Campaign v8 Managed Cloud Services은 중단을 최소화하면서 업그레이드를 자동으로 처리합니다.
 
 +++ Campaign의 버전은 무엇입니까?
 
@@ -245,7 +245,7 @@ Adobe Campaign은 정기적으로 업데이트됩니다. 일부 버전은 새로
 
 이러한 정기 업데이트 빈도는 최신 업데이트를 직접 경험해 보고 사용 환경을 안전하게 지키며 Adobe 제품 경험을 향상시키는 것을 목표로 합니다. 이 때문에 Adobe Campaign의 최신 버전을 실행하는 것이 매우 중요하다고 생각합니다.
 
-**참고:** Managed Cloud Services 사용자는 새 릴리스를 통해 Adobe에서 인스턴스를 업그레이드합니다.
+**참고:** Managed Cloud Services 사용자는 새로운 릴리스를 통해 Adobe에서 인스턴스를 업그레이드합니다.
 
 [Campaign 버전 및 업그레이드에 대해 자세히 알아보세요](upgrades.md).
 
@@ -260,7 +260,7 @@ Adobe Campaign은 정기적으로 업데이트됩니다. 일부 버전은 새로
 * 이메일 알림용 **Adobe 우선 순위 제품 업데이트** - [구독](https://www.adobe.com/kr/subscription/priority-product-update.html){target="_blank"}
 * **Campaign 커뮤니티** - 초기 업데이트를 위해 [토론](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=ko){target="_blank"}에 참여
 
-Managed Cloud Services 사용자는 Adobe을 사용하여 업그레이드를 처리하고 시간 조정을 수행할 수 있습니다.
+Managed Cloud Services 사용자는 Adobe에서 업그레이드를 처리하고 시간 조정을 수행합니다.
 
 **관련 항목:**
 
@@ -279,7 +279,7 @@ Managed Cloud Services 사용자는 Adobe을 사용하여 업그레이드를 처
 * **향상된 성능** - 데이터베이스 및 워크플로 최적화, 향상된 확장성, 보다 안정적인 작업
 * **새로운 기능** - 최신 기능, 개선된 [!DNL CX Enterprise] 통합, 최신 UI 개선 사항
 
-Adobe에서는 최신 버전을 실행하는 것이 좋습니다. Managed Cloud Services 고객은 Adobe에서 중단을 최소화하면서 업그레이드를 수행합니다.
+Adobe에서는 최신 버전을 실행하는 것이 좋습니다. Managed Cloud Services 고객의 경우 Adobe에서 중단을 최소화하면서 업그레이드를 수행합니다.
 
 **관련 항목:**
 
@@ -289,7 +289,7 @@ Adobe에서는 최신 버전을 실행하는 것이 좋습니다. Managed Cloud 
 
 +++ 업그레이드의 프로세스와 타임라인은 무엇입니까?
 
-Managed Cloud Services 고객인 Adobe은 운영에 미치는 영향을 최소화하면서 전체 업그레이드 프로세스를 관리합니다.
+Managed Cloud Services 고객의 경우 Adobe은 운영에 미치는 영향을 최소화하면서 전체 업그레이드 프로세스를 관리합니다.
 
 **프로세스:**
 
@@ -325,7 +325,7 @@ Adobe은 인프라 업그레이드를 수행합니다. 서버에서 기술 작�
 
 Campaign v8은 다음과 같이 대폭 향상된 최신 클라우드 기반 아키텍처를 기반으로 합니다.
 
-* **관리 클라우드 서비스만** - Adobe에서 완전히 호스팅(온-프레미스/하이브리드 옵션 없음)
+* **Managed Cloud Services 전용** - Adobe에서 완전히 호스팅(온-프레미스/하이브리드 옵션 없음)
 * **뛰어난 성능** - 시간당 최대 2,000만 개의 작업(FFDA(Full Federated Data Access) 아키텍처 사용)
 * **새로운 Campaign 웹 UI** - 클래식 콘솔과 함께 현대적이고 직관적인 인터페이스
 * **자동 업그레이드** - 가동 중지 시간 없이 항상 최신 버전
@@ -1199,7 +1199,7 @@ Campaign Campaign 컨트롤 패널은 Campaign 관리자가 Campaign 인스턴�
 
 * **관리자 사용자만** - Campaign 컨트롤 패널은 관리자 권한이 있는 사용자로 제한됩니다.
 * **Adobe IMS 인증** - Adobe ID으로 [!DNL CX Enterprise]을(를) 통해 액세스
-* **Campaign v8 관리 클라우드 서비스** - 호스팅된 인스턴스에만 사용할 수 있습니다.
+* **Campaign v8 Managed Cloud Services** - 호스팅된 인스턴스에만 사용할 수 있습니다.
 
 **추가 리소스:**
 
