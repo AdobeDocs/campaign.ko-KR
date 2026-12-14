@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '2511'
+source-wordcount: '2496'
 ht-degree: 1%
 ---
 # 이메일 콘텐츠 정의 {#defining-the-email-content}
@@ -155,7 +155,7 @@ Adobe Campaign을 사용하면 특정 조건에서 동적 이메일을 보낼 �
 
 >[!NOTE]
 >
->Adobe Campaign의 콘텐츠 관리에 대한 자세한 내용은 [Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/content-management/about-content-management.html?lang=ko)를 참조하세요.
+>Adobe Campaign의 콘텐츠 관리에 대한 자세한 내용은 [이 섹션](../delivery/about-content-management.md)을 참조하세요.
 
 ## 이모티콘 삽입 {#inserting-emoticons}
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1068'
+source-wordcount: '1052'
 ht-degree: 3%
 ---
 # 양식 편집{#editing-forms}
@@ -76,7 +76,7 @@ Forms은 `xtk:form` 유형의 엔터티입니다. `xtk:form` 스키마에서 입
 
 * 콘텐츠 관리
 
-  콘텐츠 관리에 이 양식 유형을 사용합니다. 이 [사용 사례](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}를 참조하세요.
+  콘텐츠 관리에 이 양식 유형을 사용합니다. 이 [사용 사례](../delivery/use-case-creating-content-management.md)를 참조하세요.
 
   ![](assets/d_ncs_content_form13.png)
 

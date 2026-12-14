@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
+source-wordcount: '3138'
 ht-degree: 0%
 ---
 # 웹 양식에 필드 추가{#adding-fields-to-a-web-form}
@@ -332,7 +332,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->정보 서비스는 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}에 자세히 설명되어 있습니다.
+>정보 서비스는 [이 페이지](../../delivery/managing-subscriptions.md)에 자세히 설명되어 있습니다.
 
 사용자는 해당 옵션을 선택하여 서비스에 가입한다.
 

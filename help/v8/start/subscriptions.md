@@ -25,16 +25,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '518'
 ht-degree: 7%
 ---
 # 구독 및 구독 취소 관리 {#optin-optout}
 
 Adobe Campaign을 사용하여 뉴스레터와 같은 정보 서비스를 만들고 모니터링하고 이러한 서비스에 대한 구독/구독 취소를 관리할 수 있습니다. 예를 들어 특정 제품 카테고리, 테마 또는 웹 사이트 영역에 대한 전문가 뉴스레터, 다양한 유형의 경고 메시지 구독 및 실시간 알림과 같은 여러 서비스를 동시에 정의할 수 있습니다.
 
-[Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=ko){target="_blank"}에서 정보 서비스를 만들고, 뉴스레터를 보내고, 옵트인 및 옵트아웃을 관리하는 방법을 알아봅니다
+[이 섹션](../delivery/managing-subscriptions.md)에서 정보 서비스를 만들고, 뉴스레터를 보내고, 옵트인 및 옵트아웃을 관리하는 방법을 알아봅니다.
 
 프로필의 서비스 가입(옵트인)을 위해 사용할 수 있는 옵션은 다음과 같습니다.
 
@@ -89,7 +89,7 @@ Adobe Campaign을 사용하여 뉴스레터와 같은 정보 서비스를 만들
 * 정보 서비스의 기간 제한을 지정하십시오. 유효 기간이 만료되면 수신자는 자동으로 구독 취소됩니다. 이 기간은 서비스 속성의 편집 탭에 지정됩니다. 일 단위로 표시됩니다.
 * 모집단에 대한 구독 취소 워크플로우를 설정합니다.
 
-자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=ko#unsubscribing-a-recipient-from-a-service){target="_blank"}를 참조하세요.
+[이 섹션](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service)에서 자세히 알아보십시오.
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Adobe Campaign을 사용하여 뉴스레터와 같은 정보 서비스를 만들
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=ko#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

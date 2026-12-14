@@ -25,9 +25,9 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1451'
+source-wordcount: '1435'
 ht-degree: 0%
 ---
 # 활용 사례: 웹 양식{#use-cases-web-forms}
@@ -45,7 +45,7 @@ ht-degree: 0%
 
 ### 1단계 - 정보 서비스 만들기 {#step-1---creating-information-services}
 
-1. 수신자에게 제공할 뉴스레터 구독 서비스를 만듭니다. 뉴스레터를 만드는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}을 참조하세요.
+1. 수신자에게 제공할 뉴스레터 구독 서비스를 만듭니다. 뉴스레터를 만드는 방법에 대한 자세한 내용은 [이 섹션](../../delivery/managing-subscriptions.md)을 참조하세요.
 
    레이블, 내부 이름, 유형 전자 메일 및 모드 뉴스레터 필드가 있는 주간 뉴스레터 서비스에 대한 ![서비스 대화 상자.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
