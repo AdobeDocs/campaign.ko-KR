@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8(클라이언트 콘솔)의 제품 설�
 title: Adobe Campaign v8 설명서
 description: Campaign v8 설명서
 breadcrumb-title: Campaign v8 설명서
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Adobe Campaign v8(콘솔) 설명서 {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [개인화된 쿠폰](send/personalized-coupons.md)
     + [개인화된 PDF 문서 생성](send/generating-personalized-pdf-documents.md)
     + [이모티콘 목록 사용자 정의](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[전처리 지침](delivery/pre-processing-instructions.md)
+  + 시드 주소 사용 {#using-seed-addresses}
+    + [활용 사례: 기준 시드 주소 선택](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [활용 사례: 필드 대체 구성](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B 테스트 {#a-b-testing}
+    + [A/B 테스트 시작](delivery/get-started-a-b-testing.md)
+    + [A/B 테스트 구성](delivery/configuring-a-b-testing.md)
+    + 사용 사례 {#use-case}
+      + [이 활용 사례 정보](delivery/a-b-testing-use-case.md)
+      + [타겟팅 워크플로 만들기](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [모집단 샘플 구성](delivery/a-b-testing-uc-population-samples.md)
+      + [게재 템플릿 만들기](delivery/a-b-testing-uc-delivery-templates.md)
+      + [게재 구성](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [스크립트 만들기](delivery/a-b-testing-uc-script.md)
+      + [최종 게재 정의](delivery/a-b-testing-uc-final-delivery.md)
+      + [워크플로 시작](delivery/a-b-testing-uc-start-workflow.md)
+      + [결과 분석](delivery/a-b-testing-uc-analyzing.md)
   + 게재 유효성 검사 및 전송 {#validate}
     + [미리 보기 및 교정쇄](send/preview-and-proof.md)
     + [게재 분석](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [이벤트 수집 및 처리](send/event-processing.md)
       + [이벤트 설명 이해](send/event-description.md)
       + [메시지 전송 및 모니터링](send/delivery-execution.md)
+  + 서비스 및 구독 {#subscriptions-and-referrals}
+    + [구독 관리](delivery/managing-subscriptions.md)
+    + [바이럴 및 소셜 마케팅](delivery/viral-and-social-marketing.md)
+  + 콘텐츠 관리 모듈 {#content-management}
+    + [콘텐츠 관리 정보](delivery/about-content-management.md)
+    + [콘텐츠 관리자 리소스 및 원칙](delivery/content-manager-resources-and-principles.md)
+    + [활용 사례: 콘텐츠 관리 만들기](delivery/use-case-creating-content-management.md)
+    + [데이터 스키마](delivery/data-schemas.md)
+    + [입력 양식](delivery/input-forms.md)
+    + [양식화](delivery/formatting.md)
+    + [게시 템플릿](delivery/publication-templates.md)
+    + [콘텐츠 템플릿 사용](delivery/using-a-content-template.md)
+    + [콘텐츠 강화](delivery/enriching-content.md)
+    + [워크플로를 통한 자동화](delivery/automating-via-workflows.md)
 + 프로필 및 대상자 {#audience}
   + [프로필 및 대상자 시작](audiences/gs-audiences.md)
   + [대상자를 사용한 작업](start/audiences.md)
@@ -385,7 +416,7 @@ ht-degree: 84%
       + [워크플로 제어](dev/api/controlling-a-workflow.md)
       + [신호 활동 트리거](dev/api/triggering-a-signal-activity.md)
 + API 설명서 {#api-documentation}
-  + [Campaign API 설명서 >](https://experienceleague.adobe.com/ko/docs/campaign/campaign-api/home)
+  + [Campaign API 설명서 >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 추가 리소스 {#resources}
   + [Campaign 기술 노트 >](https://experienceleague.adobe.com/ko/docs/campaign/technotes-ac/technotes-home)
   + [Campaign 웹 사용자 인터페이스 설명서 >](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/campaign-web-home)
