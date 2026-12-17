@@ -47,7 +47,7 @@ Adobe Campaign의 최신 버전이 공개되었습니다. 자세한 내용은 �
 [![이미지](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
 
 
->Campaign v8의 [!TAB 동료]
+>[!TAB Campaign v8의  동료]
 
 이제 Campaign v8에서 **Adobe Coworker**&#x200B;을(를) 사용할 수 있습니다. 변경하기 전에 승인을 받아 일상적인 언어로 캠페인, 워크플로우 및 게재를 찾고, 워크플로우를 빌드 및 모니터링하고, 게재를 만들고, 업데이트하고, 데이터 모델을 탐색하십시오.
 
