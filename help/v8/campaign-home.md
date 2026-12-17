@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Adobe Campaign v8(콘솔) 설명서 {#campaign-documentation}
 
 ## 새로운 기능
 
 Adobe Campaign v8(클라이언트 콘솔) 제품 및 설명서의 최신 개선 사항을 살펴보십시오. 기능, 개선 사항 및 수정 사항에 대한 포괄적인 목록이 필요하면 상세한 [릴리스 정보](start/release-notes.md)를 확인하십시오. [설명서 업데이트](start/documentation-updates.md) 페이지를 방문하여 설명서의 최신 변경 사항을 최신 상태로 유지하십시오.
+
+Campaign Classic v7 온-프레미스 및 하이브리드 배포에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/campaign-classic-home){target="_blank"}를 참조하세요.
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ Adobe Campaign v8(클라이언트 콘솔) 제품 및 설명서의 최신 개선 
 Adobe Campaign의 최신 버전이 공개되었습니다. 자세한 내용은 릴리스 정보 를 참조하십시오.
 
 [![이미지](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>[!TAB Campaign v8의  동료]
+
+이제 Campaign v8에서 **Adobe Coworker**&#x200B;을(를) 사용할 수 있습니다. 변경하기 전에 승인을 받아 일상적인 언어로 캠페인, 워크플로우 및 게재를 찾고, 워크플로우를 빌드 및 모니터링하고, 게재를 만들고, 업데이트하고, 데이터 모델을 탐색하십시오.
+
+[![이미지](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB 새로운 Campaign Web 사용자 인터페이스]

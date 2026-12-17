@@ -1,5 +1,5 @@
 ---
-title: AI 작업
+title: Coworker
 description: Adobe Coworker 및 Campaign MCP 서버를 사용하여 자연어로 Adobe Campaign v8 인스턴스를 탐색, 빌드 및 모니터링하는 방법을 알아봅니다
 feature: Overview
 role: User
@@ -39,12 +39,12 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '544'
-ht-degree: 0%
+source-wordcount: '533'
+ht-degree: 1%
 ---
-# AI 작업 {#ai-features}
+# Coworker {#ai-features}
 
 >[!BEGINSHADEBOX]
 
@@ -84,10 +84,10 @@ Coworker는 Campaign 웹 사용자 인터페이스에서 Adobe Campaign v8에 �
 * **Campaign 웹에서 직접:** Campaign 웹의 상단 표시줄에 있는 **[!UICONTROL Ask Coworker]** 아이콘을 클릭합니다. Coworker는 인터페이스 오른쪽에 있는 패널에서 열리므로 작업 중인 페이지를 벗어나지 않고 질문을 할 수 있습니다.
 * **Coworker 응용 프로그램에서:** Adobe CX Enterprise의 **[!UICONTROL Quick access]** 섹션 또는 응용 프로그램 메뉴에서 Coworker를 엽니다. 동료는 대화 기록, 아티팩트 및 사용자 지정과 함께 전체 페이지 경험으로 열립니다.
 
-두 옵션 모두 동일한 Campaign v8 스킬에 액세스할 수 있습니다. 단계별 지침, 스크린샷 및 두 옵션의 비교에 대해서는 [Campaign 웹에서 AI로 작업](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}을 참조하십시오.
+두 옵션 모두 동일한 Campaign v8 스킬에 액세스할 수 있습니다. 단계별 지침, 스크린샷 및 두 옵션의 비교에 대해서는 [Campaign Web의 Coworker](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker-access){target="_blank"}를 참조하십시오.
 
 ## 자세히 알아보기 {#learn-more}
 
-* [Campaign 웹에서 AI로 작업](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/start/ai-features){target="_blank"} - Coworker에 액세스하는 방법, 자세한 기술, 제안 프롬프트, 보호 기능 및 FAQ.
+* [Campaign Web의 Coworker](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} - Coworker에 액세스하는 방법, 자세한 기술, 제안 프롬프트, 보호 기능 및 FAQ
 * [동료 채팅 사용 사례: Campaign v8](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 Campaign v8 기술, 도구 및 샘플 프롬프트.
 * [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
