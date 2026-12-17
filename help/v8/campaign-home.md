@@ -36,7 +36,7 @@ ht-degree: 38%
 
 Adobe Campaign v8(클라이언트 콘솔) 제품 및 설명서의 최신 개선 사항을 살펴보십시오. 기능, 개선 사항 및 수정 사항에 대한 포괄적인 목록이 필요하면 상세한 [릴리스 정보](start/release-notes.md)를 확인하십시오. [설명서 업데이트](start/documentation-updates.md) 페이지를 방문하여 설명서의 최신 변경 사항을 최신 상태로 유지하십시오.
 
-Campaign Classic v7 온-프레미스 및 하이브리드 배포에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}를 참조하세요.
+Campaign Classic v7 온-프레미스 및 하이브리드 배포에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/campaign-classic-home){target="_blank"}를 참조하세요.
 
 >[!BEGINTABS]
 
