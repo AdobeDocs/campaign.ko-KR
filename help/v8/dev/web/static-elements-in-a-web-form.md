@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
-ht-degree: 2%
+source-wordcount: '1403'
+ht-degree: 1%
 ---
 # 웹 양식의 정적 요소{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 웹 양식의 텍스트를 한 번만 정의하고 통합 번역 도구를 사용하여 번역을 관리할 수 있도록 HTML 콘텐츠, 링크 및 이미지를 삽입하고 HTML 콘텐츠를 개인화하고 텍스트 변수를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 양식의 페이지에 사용자가 상호 작용하지 않는 요소를 포함할 수 있습니다. 이러한 요소는 이미지, HTML 컨텐츠, 가로 막대 또는 하이퍼텍스트 링크와 같은 정적 요소입니다. 이러한 요소는 도구 모음의 첫 번째 단추를 통해 **[!UICONTROL Static elements]**&#x200B;을(를) 선택하여 만듭니다.
 
@@ -77,7 +81,7 @@ HTML 편집기를 사용하여 양식 페이지에 삽입할 콘텐츠를 입력
 ![링크 속성: Label, Action이 URL로 설정됨, mailto URL, Window, ToolTip 및 디스플레이 설정](assets/s_ncs_admin_survey_add_link.png)
 
 * **[!UICONTROL Label]**&#x200B;은(는) 양식 페이지에 표시되는 하이퍼텍스트 링크의 콘텐츠입니다.
-* **[!UICONTROL URL]**&#x200B;은(는) 원하는 주소입니다(예: 웹 사이트의 경우 [https://www.adobe.com/kr](https://www.adobe.com/kr), 메시지를 보낼 경우 [info@adobe.com](mailto:info@adobe.com)).
+* **[!UICONTROL URL]**&#x200B;은(는) 원하는 주소입니다(예: 웹 사이트의 경우 [https://www.adobe.com](https://www.adobe.com), 메시지를 보낼 경우 [info@adobe.com](mailto:info@adobe.com)).
 * **[!UICONTROL Window]** 필드를 사용하면 사이트의 경우 링크에 대한 표시 모드를 선택할 수 있습니다. 새 창, 현재 창 또는 다른 창에서 링크를 열도록 결정할 수 있습니다.
 * 아래와 같이 도구 설명을 추가할 수 있습니다.
 

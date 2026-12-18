@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
+source-wordcount: '483'
 ht-degree: 0%
 ---
 # 익명의 상호 작용 {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 익명 환경을 만들고, 브라우저 기록에서 방문자를 식별하고, 이 유형의 방문자를 대상으로 하는 오퍼를 제안할 수 있도록 식별되지 않은 방문자의 데이터를 저장하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 익명 상호 작용을 위한 환경 {#environment-for-anonymous-interactions}
 

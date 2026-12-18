@@ -26,18 +26,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
+source-wordcount: '1082'
 ht-degree: 1%
 ---
 # 랜딩 페이지 만들기{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 콘솔에서 랜딩 페이지 웹 응용 프로그램을 만들고, HTML 템플릿을 로드하고, 양식 필드를 데이터베이스 필드에 연결하고, 제공된 정보를 저장할 수 있도록 콘텐츠를 게시하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
 >가장 일반적인 사용 사례의 경우, Campaign 웹 사용자 인터페이스에서 랜딩 페이지를 만들어 손쉽게 디자인하고 게시할 수 있습니다. 이 섹션에 설명된 대로 클라이언트 콘솔에서 만든 랜딩 페이지는 더 많은 설정을 제공하고 더 많은 고급 사용 사례를 다룹니다.
 >
->[Campaign 웹 사용자 인터페이스의 랜딩 페이지에 대해 자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/landing-pages/get-started-lp){target="_blank"}
+>[Campaign 웹 사용자 인터페이스의 랜딩 페이지에 대해 자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign-web/v8/landing-pages/get-started-lp){target="_blank"}
 
 
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '688'
 ht-degree: 0%
 ---
 # 사용 사례: 온라인 설문 조사 응답에 대한 보고서 표시{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 목록에서 설문 조사 답변을 수집하는 워크플로를 만들고, 목록에서 큐브를 만들고, 응답 분류를 볼 수 있도록 피벗 테이블을 사용하여 보고서를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

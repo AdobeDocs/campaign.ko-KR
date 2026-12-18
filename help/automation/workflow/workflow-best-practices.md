@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1420'
 ht-degree: 13%
 ---
 # 워크플로 모범 사례{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 워크플로우 성능을 최적화하고 워크플로우 디자인을 개선하기 위해 워크플로우를 구성, 이름 지정 및 모니터링하고, 활동을 설정하고, 워크플로우를 업데이트하고, 실행을 계획하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음은 캠페인 워크플로우 성능을 최적화하고, 워크플로우 디자인을 개선하고, 올바른 설정을 선택하는 일반 지침입니다.
 

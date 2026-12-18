@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
+source-wordcount: '3647'
 ht-degree: 6%
 ---
 # 압력 규칙{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스에서 마케팅 피로도(population)라고도 하는 모집단을 너무 많이 사용하지 않도록 압력 규칙을 만들고, 임계값과 가중치를 정의하고, 기간을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 판매 압력 관리를 구현하면 데이터베이스의 모집단을 지나치게 모집하는 것을 방지할 수 있습니다. 마케팅 피로도 라고도 합니다. 이를 위해 수신자당 최대 메시지 수를 정의할 수 있습니다. 또한 캠페인 간에 중재 규칙을 구현하여 타겟팅된 대상자에게 최상의 메시지를 보낼 수 있습니다.
 
@@ -223,7 +229,7 @@ Adobe Campaign을 사용하여 캠페인 간의 중재를 설정하려면 먼저
 
 이 수가 임계값을 초과하는 경우 캠페인 유형화에 정의된 중재 규칙이 적용되고 수신자는 가중치가 낮은 캠페인에서 제외됩니다.
 
-![전송 대상이 12개인 게재 요약 및 중재 후 제외된 제외 로그가 포함된 &#x200B;](assets/campaign_opt_pressure_exclusion.png)
+![전송 대상이 12개인 게재 요약 및 중재 후 제외된 제외 로그가 포함된 ](assets/campaign_opt_pressure_exclusion.png)
 
 >[!NOTE]
 >

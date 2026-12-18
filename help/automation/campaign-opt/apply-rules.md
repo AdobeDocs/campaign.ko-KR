@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1058'
+source-wordcount: '1091'
 ht-degree: 7%
 ---
 # 유형화 규칙 적용{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 유형화를 적용하고, 규칙의 적용 필드를 제한하고, 계산 빈도를 조정하여 데이터베이스를 오버로드하는 불필요한 일일 다시 계산을 방지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 게재에 유형화 적용 {#apply-a-typology-to-a-delivery}
 

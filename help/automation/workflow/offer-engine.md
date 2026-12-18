@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 3%
+source-wordcount: '213'
+ht-degree: 2%
 ---
 # 오퍼 엔진{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 전에 엔진에서 계산한 오퍼로 인바운드 모집단 데이터를 보강할 수 있도록 유지할 오퍼 공간, 연락 날짜 및 오퍼 수를 사용하여 오퍼 엔진에 대한 호출을 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Offer engine]** 활동을 사용하면 게재 전에 오퍼 엔진에 대한 호출을 정의할 수 있습니다.
 

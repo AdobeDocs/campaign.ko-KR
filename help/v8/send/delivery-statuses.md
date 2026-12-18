@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 4%
+source-wordcount: '606'
+ht-degree: 3%
 ---
 # 게재 상태 {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전송 상태를 읽고 전송이 성공했는지 모니터링할 수 있도록 게재가 보류 중 상태로 유지되는 이유를 찾는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재가 전송되면 게재 대시보드에 전송 성공 여부를 모니터링할 수 있는 상태가 표시됩니다. 가능한 상태는 아래 섹션에 자세히 설명되어 있습니다.
 
@@ -122,7 +128,7 @@ Adobe Campaign 이메일의 전달성을 최적화하는 방법에 대해 알아
 
   동시 캠페인의 제한은 **[!UICONTROL NmsOperation_LimitConcurrency]** 옵션에 정의되어 있습니다. 기본값은 10입니다.
 
-  필요한 경우 Managed Cloud Services 사용자는 Adobe과 협력하여 이 제한을 조정할 수 있습니다. 옵션에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=ko){target="_blank"}를 참조하세요.
+  Managed Cloud Services 사용자는 필요한 경우 Adobe과 함께 작업하여 이 제한을 조정할 수 있습니다. 옵션에 대한 자세한 내용은 [Campaign Classic v7 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html){target="_blank"}를 참조하세요.
 
 * **리소스 가용성 문제**
 
@@ -130,7 +136,7 @@ Adobe Campaign 이메일의 전달성을 최적화하는 방법에 대해 알아
 
 >[!NOTE]
 >
->Campaign v8 Managed Cloud Services 사용자는 MTA 인프라를 Adobe에서 모니터링하고 관리합니다. 보류 중인 게재에 지속적인 문제가 발생하는 경우 Adobe 고객 지원 센터에 문의하십시오.
+>Campaign v8 Managed Cloud Services 사용자는 Adobe에서 MTA 인프라를 모니터링하고 관리합니다. 보류 중인 게재에 지속적인 문제가 발생하는 경우 Adobe 고객 지원 센터에 문의하십시오.
 
 **관련 항목:**
 

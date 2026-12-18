@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
+source-wordcount: '646'
 ht-degree: 0%
 ---
 # 승인{#approval}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 회신을 기다리는 동안 워크플로우에서 다른 작업을 수행할 수 있도록 운영자에게 승인 작업을 할당하고, 받는 메시지를 사용자 지정하고, 가능한 답변을 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **승인** 작업에는 연산자의 참여가 필요합니다. 운영자에게 작업이 할당되며 이메일 메시지 또는 콘솔을 통해 연결된 웹 페이지를 사용하여 이메일로 응답할 수 있습니다.
 

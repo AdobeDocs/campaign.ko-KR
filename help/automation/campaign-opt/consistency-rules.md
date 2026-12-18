@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
+source-wordcount: '988'
 ht-degree: 2%
 ---
 # 일관성 규칙{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지 배달로 인해 관련 플랫폼이 과부하 되는 것을 방지할 수 있도록 용량 유형화 규칙을 만들고, 최대 로드를 정의하고, 초과 메시지를 제외하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 캠페인 유형화에 포함된 규칙 세트를 통해 일관된 통신을 보장합니다. 목표는 볼륨, 특성, 관련성 등과 같이 수신자에게 전송되는 게재를 제어하는 것입니다.
 

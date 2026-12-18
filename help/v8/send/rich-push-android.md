@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 3%
 ---
 # Android 리치 푸시 게재 디자인 {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 회전 메뉴, 입력란, 타이머와 같은 템플릿을 사용하여 Android 리치 푸시 콘텐츠를 정의하고 푸시 알림을 추가로 개인화할 수 있도록 알림 옵션 및 HTTPv1 추가 옵션을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->리치 푸시 알림을 디자인하기 전에 먼저 V2 커넥터를 구성해야 합니다. 자세한 절차는 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android)를 참조하세요.
+>리치 푸시 알림을 디자인하기 전에 먼저 V2 커넥터를 구성해야 합니다. 자세한 절차는 [이 페이지](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android)를 참조하세요.
 
 Firebase Cloud Messaging을 사용하면 두 가지 유형의 메시지 중에서 선택할 수 있습니다.
 
@@ -130,7 +136,7 @@ Firebase Cloud Messaging을 사용하면 두 가지 유형의 메시지 중에�
 
    Android 앱 링크를 처리하는 방법에 대한 자세한 내용은 [Android 개발자 설명서](https://developer.android.com/training/app-links)를 참조하세요.
 
-   ![웹 URL 단추가 하나씩 있는 기본 알림 단추 표(지금 바로 보기)! &#x200B;](assets/rich_push_basic_3.png)에 채워진 이후 필드 알림
+   ![웹 URL 단추가 하나씩 있는 기본 알림 단추 표(지금 바로 보기)! ](assets/rich_push_basic_3.png)에 채워진 이후 필드 알림
 
 1. 푸시 알림을 추가로 개인화하려면 푸시 알림의 **[!UICONTROL Notification options]** 및 **[!UICONTROL HTTPv1 additional options]**&#x200B;을(를) 구성합니다. [자세히 알아보기](#push-advanced)
 

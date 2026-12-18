@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 1%
 ---
 # 메시지 추적 테스트 {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인이 실행되기 전에 추적 문제를 식별하고 해결할 수 있도록 테스트 게재를 만들고 보내고, 추적 워크플로 및 로그를 확인하고, 받는 사람 추적 탭을 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재를 전체 대상자에게 보내기 전에 추적 기능을 테스트하여 모든 링크가 올바르게 작동하고 추적 데이터가 제대로 캡처되는지 확인해야 합니다. 이 확인 프로세스를 사용하면 캠페인이 시작되기 전에 추적 문제를 식별하고 수정하여 링크 리디렉션, 추적 픽셀 로드 또는 데이터 수집과 관련된 잠재적 문제를 방지할 수 있습니다.
 

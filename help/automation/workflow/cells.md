@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '166'
+source-wordcount: '202'
 ht-degree: 1%
 ---
 # 셀{#cells}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 셀 활동을 사용하여 하위 집합을 데이터 열로 보고 추가 탭을 사용하여 입력 양식을 사용자 지정하여 하위 집합 조작을 용이하게 하고 개인화 기능을 활용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Cells]** 활동은 다양한 하위 집합의 보기를 데이터 열로 제공합니다. 하위 집합 조작을 용이하게 하고 개인화 기능을 활용하도록 설계되었습니다.
 

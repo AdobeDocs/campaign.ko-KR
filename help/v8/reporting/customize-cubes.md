@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1820'
 ht-degree: 1%
 ---
 # 큐브 사용자 정의{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 표시를 단순화하고 대량의 데이터를 조작할 수 있도록 데이터 비닝을 사용하여 값을 그룹화하고, 합계를 사용하고, 큐브의 측정값을 정의 및 사용자 지정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 데이터 빈 {#data-binning}
 

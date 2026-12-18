@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # Campaign 및 Adobe Target 작업
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Target에서 동적 이미지를 삽입하고, 리디렉션 오퍼 및 대상을 만들고, 받는 사람이 전자 메일을 열 때 콘텐츠의 동적 버전을 표시할 수 있도록 경험 타깃팅 활동을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign과 Target을 연결하여 Adobe Campaign 이메일 게재에 Adobe Target의 오퍼를 포함합니다.
 
@@ -99,7 +106,7 @@ Adobe Campaign에서는 Target의 동적 이미지를 이메일에 삽입하는 
 * **[!UICONTROL Landing Page]**&#x200B;을(를) 사용하면 기본 이미지를 기본 랜딩 페이지로 리디렉션할 수 있습니다. 이 URL은 기본 이미지가 최종 이메일에 표시되는 경우에만 적용됩니다. 선택 사항입니다.
 * **[!UICONTROL Additional decision parameters]**&#x200B;은(는) Adobe Target 세그먼트에 정의된 필드와 Adobe Campaign 필드 간의 매핑을 정의합니다. 사용된 Adobe Campaign 필드는 rawbox에 지정했어야 합니다. 이 예제에서는 국가 필드를 추가했습니다.
 
-Adobe Target의 설정에서 Enterprise 권한을 사용하는 경우 이 필드에 해당 속성을 추가합니다. [Adobe Target 설명서](https://experienceleague.adobe.com/ko/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}에서 Target Enterprise 권한에 대해 자세히 알아보세요.
+Adobe Target의 설정에서 Enterprise 권한을 사용하는 경우 이 필드에 해당 속성을 추가합니다. [Adobe Target 설명서](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}에서 Target Enterprise 권한에 대해 자세히 알아보세요.
 
 ![기본 이미지, 대상 위치, 랜딩 페이지 및 결정 매개 변수와 함께 Adobe Target에서 제공하는 이미지를 삽입](assets/target_13.png)
 
@@ -119,7 +126,7 @@ Adobe Target에서 오퍼의 다른 버전을 만들 수 있습니다. 각 사�
 
    ![Adobe Target 이름 필드가 프랑스어 대상자로 설정되고 리디렉션 URL 필드가 있는 리디렉션 오퍼 양식을 만듭니다](assets/target_6.png)
 
-1. 나머지 리디렉션 오퍼에 대해서도 동일한 절차를 수행합니다. 자세한 정보는 이 [Adobe Target 설명서](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html?lang=ko#experiences){target="_blank"}를 참조하세요.
+1. 나머지 리디렉션 오퍼에 대해서도 동일한 절차를 수행합니다. 자세한 정보는 이 [Adobe Target 설명서](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html#experiences){target="_blank"}를 참조하세요.
 
 ### 대상자 만들기 {#audiences-target}
 

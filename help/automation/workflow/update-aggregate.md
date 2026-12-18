@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '178'
 ht-degree: 2%
 ---
 # 집계 업데이트{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 업데이트할 큐브와 합계를 선택하고, 전체 또는 부분 업데이트를 구성하고, 계산 업데이트 빈도를 설정할 수 있도록 스케줄러 활동을 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고용으로 [큐브](../../v8/reporting/gs-cubes.md)에 정의된 집계는 특정 활동으로 업데이트할 수 있습니다. 합계를 구성할 때 **[!UICONTROL Workflow]** 탭을 사용할 수 있습니다.
 

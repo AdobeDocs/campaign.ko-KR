@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
+source-wordcount: '600'
 ht-degree: 1%
 ---
 # 콘텐츠 관리{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 콘텐츠를 만들고 조작하고 이 콘텐츠를 기반으로 파일을 생성할 수 있도록 콘텐츠를 선택하고, 제목 또는 XML 콘텐츠를 업데이트하고, 저장하거나 생성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **콘텐츠 관리** 활동을 사용하면 콘텐츠를 만들고 조작하고 이 콘텐츠를 기반으로 파일을 생성할 수 있습니다. 그런 다음 &#39;게재&#39; 활동을 통해 이 콘텐츠를 게재할 수 있습니다.
 
@@ -39,7 +45,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->Adobe Campaign 웹 사용자 인터페이스를 사용하면 콘텐츠에 콘텐츠 조각을 사용할 수 있습니다. 이를 통해 마케팅 사용자는 하나 이상의 메시지에서 참조할 수 있는 재사용 가능한 구성 요소 덕분에 여러 사용자 지정 콘텐츠 블록을 사전 빌드할 수 있으므로 향상된 디자인 프로세스에서 메시지 콘텐츠를 신속하게 조합할 수 있습니다. 콘텐츠 조각에 대한 자세한 내용은 [Adobe Campaign 웹 UI 설명서](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}를 참조하세요.
+>Adobe Campaign 웹 사용자 인터페이스를 사용하면 콘텐츠에 콘텐츠 조각을 사용할 수 있습니다. 이를 통해 마케팅 사용자는 하나 이상의 메시지에서 참조할 수 있는 재사용 가능한 구성 요소 덕분에 여러 사용자 지정 콘텐츠 블록을 사전 빌드할 수 있으므로 향상된 디자인 프로세스에서 메시지 콘텐츠를 신속하게 조합할 수 있습니다. 콘텐츠 조각에 대한 자세한 내용은 [Adobe Campaign 웹 UI 설명서](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}를 참조하세요.
 
 활동의 속성은 다음 세 단계로 나뉘어 있습니다.
 

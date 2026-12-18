@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 084607f6-47d8-40c0-89ba-bfbb88fc2e53
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lF4AHDlqHrKUs5Vp5ycT8aCX-EzMzJG5mdULfZIl0ZY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '854'
 ht-degree: 1%
 ---
 # 트랜잭션 메시지 보내기 및 모니터링 {#delivery-execution}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 실행 인스턴스의 작업과 원활한 실행을 제어할 수 있도록 트랜잭션 메시지를 보내고 모니터링하는 방법과 메시지 센터 보고서를 사용하고 임계값을 모니터링하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 메시지 보내기{#send-transactional-msg}
 

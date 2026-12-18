@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
+source-wordcount: '2529'
 ht-degree: 1%
 ---
 # 이메일 콘텐츠 정의 {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 사람, 제목 및 메시지 콘텐츠를 정의하고, 이모티콘과 이미지를 삽입하고, 개인 맞춤화된 바코드를 추가하는 방법을 알아본 다음 [미리 보기] 탭에서 콘텐츠를 확인하여 오류를 방지하십시오.
+
+>[!ENDSHADEBOX]
 
 ## 발신자 {#sender}
 
@@ -179,7 +185,7 @@ HTML 형식 이메일 게재에 이미지가 포함될 수 있습니다. 게재 
 
 성능 문제를 방지하기 위해 이메일에 포함된 이미지는 100KB를 초과할 수 없습니다. 기본적으로 설정된 이 제한은 `NmsDelivery_MaxDownloadedImageSize` 옵션에서 변경할 수 있습니다. 그러나 Adobe에서는 이메일 게재에 큰 이미지를 사용하지 않는 것이 좋습니다.
 
-[Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=ko#delivery)의 Campaign 옵션 목록에 대해 자세히 알아보세요.
+[Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)의 Campaign 옵션 목록에 대해 자세히 알아보세요.
 
 ### 이미지 유형 {#img-types}
 

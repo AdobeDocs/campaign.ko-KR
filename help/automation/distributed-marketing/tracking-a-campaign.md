@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 1%
+source-wordcount: '610'
+ht-degree: 0%
 ---
 # 캠페인 추적{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 로컬 엔터티 및 상태별로 캠페인 주문을 추적할 수 있도록 패키지를 필터링하고, 패키지를 편집하고, 패키지를 취소하고, 패키지를 다시 초기화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 중앙 엔티티 운영자는 캠페인 패키지 목록에서 캠페인 주문을 추적할 수 있습니다.
 

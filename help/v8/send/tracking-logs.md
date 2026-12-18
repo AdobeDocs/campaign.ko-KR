@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '372'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # 추적 로그 액세스 {#accessing-the-tracking-logs}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받는 사람 프로필 및 게재에서 추적을 보고 받는 사람 동작을 분석하고 참여 패턴을 식별할 수 있도록 추적 기술 워크플로우를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재를 보내고 추적이 활성화되면 **[!UICONTROL Tracking]** 기술 워크플로우에서 추적 데이터를 검색합니다. 기본적으로 시간별로 실행됩니다.
 

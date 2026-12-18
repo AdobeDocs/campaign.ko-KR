@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4562'
+source-wordcount: '4600'
 ht-degree: 0%
 ---
 # 작업 만들기 및 관리{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 프로그램 및 캠페인 구현을 운영자 또는 외부 서비스 공급자에게 할당된 작업으로 분류할 수 있도록 작업을 만들고, 참가자와 검토자를 할당하고, 다양한 작업을 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 작업을 만들고 애플리케이션에서 작업의 전체 주기를 직접 관리할 수 있습니다. 프로그램 및 캠페인 구현은 Adobe Campaign 운영자 또는 외부 서비스 공급자에게 할당된 작업으로 분류할 수 있습니다. 이 작업 모드를 사용하면 모든 프로그램 참여자와 외부 참여자를 포함하는 개방형 공동 작업 환경을 만들 수 있습니다.
 
@@ -437,7 +443,7 @@ Adobe Campaign을 사용하면 작업을 만들고 애플리케이션에서 작�
 
 상위 작업을 연기하겠습니다. 이제 10월 11일 오후 1시에 종료됩니다. A 작업만 연기되어 10월 11일 오후 1시에 시작됩니다.
 
-![상위 작업의 보기 전후에 하위 작업 A의 시작은 이동하지만 하위 작업 B는 이동하지 않는 &#x200B;](assets/mrm_task_parent_postpones_child.png)
+![상위 작업의 보기 전후에 하위 작업 A의 시작은 이동하지만 하위 작업 B는 이동하지 않는 ](assets/mrm_task_parent_postpones_child.png)
 
 ### 작업 실행 상태 {#execution-status-of-a-task}
 

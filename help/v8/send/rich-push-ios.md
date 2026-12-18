@@ -25,16 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1338'
+source-wordcount: '1373'
 ht-degree: 4%
 ---
 # iOS 리치 푸시 게재 디자인 {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기본, 기본, 회전 메뉴 및 타이머 템플릿을 사용하여 iOS 리치 푸시 콘텐츠를 정의하고 푸시 알림을 추가로 사용자 지정할 수 있도록 사운드, 배지 및 고급 옵션을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->리치 푸시 알림을 디자인하기 전에 먼저 V2 커넥터를 구성해야 합니다. 자세한 절차는 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)를 참조하세요.
+>리치 푸시 알림을 디자인하기 전에 먼저 V2 커넥터를 구성해야 합니다. 자세한 절차는 [이 페이지](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)를 참조하세요.
 
 ## iOS 알림의 콘텐츠 정의 {#push-message}
 

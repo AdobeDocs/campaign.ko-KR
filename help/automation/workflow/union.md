@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 2%
+source-wordcount: '374'
+ht-degree: 1%
 ---
 # 합집합{#union}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 여러 쿼리의 결과를 Union 활동과 결합하고, Keys only 조정 방법을 선택하고, 결과를 하나의 대상으로 그룹화할 수 있도록 최종 모집단 크기를 제한하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Union]**&#x200B;은(는) 여러 인바운드 활동의 결과를 하나의 타겟으로 그룹화합니다. 수신된 모든 결과와 함께 대상이 생성됩니다. 따라서 조합을 실행하려면 모든 이전 활동이 완료되어야 합니다.
 

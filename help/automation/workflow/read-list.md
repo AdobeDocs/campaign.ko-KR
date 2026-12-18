@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # 목록 읽기{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 목록 읽기 활동을 사용하여 목록의 데이터를 워크플로우 작업 테이블로 복사하고, 워크플로우에서 데이터를 사용할 수 있도록 필터링하고, 게재 대상에서 전자 메일 주소를 제외하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우에서 처리되는 데이터는 미리(이전 세그먼테이션 또는 파일 업로드 후) 데이터를 준비하거나 구조화한 목록에서 가져올 수 있습니다.
 

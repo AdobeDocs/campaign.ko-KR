@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '386'
 ht-degree: 1%
 ---
 # 스키마 확장{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 확장 스키마를 만들고, 데이터베이스 구조를 업데이트하고, Campaign 데이터 모델을 구현의 요구 사항에 맞게 사용자 지정할 수 있도록 입력 양식을 조정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기술 사용자는 기존 스키마에 요소 추가, 스키마의 요소 수정 또는 요소 삭제와 같은 구현 요구 사항에 맞게 Campaign 데이터 모델을 사용자 지정할 수 있습니다.
 
@@ -93,7 +99,7 @@ Campaign 기본 제공 테이블 및 상호 작용을 더 잘 이해하려면 [C
 
 1. **[!UICONTROL Structure]** 탭에서 스키마 구조 업데이트를 확인하기 위해 연결을 끊고 Campaign에 다시 연결합니다.
 
-   필드 ![&#128279;](assets/extend-schema-structure.png)부터 새 멤버를 포함하여 필드를 나열하는 :recipient 스키마의 구조 탭
+   필드 ](assets/extend-schema-structure.png)부터 새 멤버를 포함하여 필드를 나열하는 :recipient 스키마의 ![구조 탭
 
 1. 데이터베이스 구조를 업데이트하여 변경 사항을 적용합니다. [자세히 알아보기](update-database-structure.md)
 

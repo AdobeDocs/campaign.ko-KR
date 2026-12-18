@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1651'
+source-wordcount: '1694'
 ht-degree: 2%
 ---
 # 수정된 푸시 알림 구성 {#push-notifications-config}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign v8.5 서비스를 사용하여 푸시 알림을 보내고 더 높은 규모와 안정성을 기대할 수 있도록 앱 표면을 만들고, Adobe Campaign에서 애플리케이션 설정을 구성하고, 데이터 수집에서 모바일 속성을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign v8.5는 최신 첨단 기술을 기반으로 구축된 강력한 프레임워크를 기반으로 하는 최신 푸시 알림 서비스를 도입했습니다. 이 서비스는 새로운 차원의 확장성을 제공하도록 설계되었으므로, 원활한 효율성으로 더 많은 대상자에게 알림이 전달될 수 있습니다. 향상된 인프라와 최적화된 프로세스를 통해 더 높은 규모와 신뢰성을 기대할 수 있으며, 이전과 달리 모바일 앱 사용자를 참여시키고 연결할 수 있는 역량을 확보할 수 있습니다.
 

@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
+source-wordcount: '3171'
 ht-degree: 0%
 ---
 # 웹 양식에 필드 추가{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 사용자가 정보를 입력하고 옵션을 선택할 수 있도록 입력 필드, 드롭다운 목록, 확인란, 라디오 단추, 그리드 및 캡처를 웹 양식에 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 웹 양식에서 필드를 사용하면 사용자가 정보를 입력하고 옵션을 선택할 수 있습니다. 웹 양식은 입력 필드, 선택 필드, 정적 및 고급 콘텐츠(captcha, 구독 등)를 제공할 수 있습니다.
 
@@ -119,7 +123,7 @@ ht-degree: 0%
 
   사용자에게 제공되는 편집기 유형을 선택할 수 있습니다. 이렇게 하려면 **[!UICONTROL Advanced]** 탭에서 **[!UICONTROL HTML editor]** 필드의 드롭다운 상자를 사용합니다.
 
-  ![HTML 편집기 드롭다운이 있는 고급 탭에 최소값, 기본, 중간 및 고급이 나열됩니다.1&rbrace;](assets/webapp_enrich_text_type.png)
+  ![HTML 편집기 드롭다운이 있는 고급 탭에 최소값, 기본, 중간 및 고급이 나열됩니다.1}](assets/webapp_enrich_text_type.png)
 
   표시되는 아이콘 수는 편집기 유형에 따라 다릅니다. **[!UICONTROL Advanced]** 편집기의 경우 렌더링은 다음과 같습니다.
 
@@ -167,7 +171,7 @@ ht-degree: 0%
 
 그런 다음 **[!UICONTROL Load]** 링크를 클릭하여 값을 검색합니다.
 
-[로드]를 클릭한 후 국가 레이블 및 값의 미리 보기 목록이 있는 웹 응용 프로그램 대화 상자![1&rbrace;](assets/s_ncs_admin_survey_load_button.png)
+[로드]를 클릭한 후 국가 레이블 및 값의 미리 보기 목록이 있는 웹 응용 프로그램 대화 상자![1}](assets/s_ncs_admin_survey_load_button.png)
 
 >[!CAUTION]
 >

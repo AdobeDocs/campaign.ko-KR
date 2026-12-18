@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
-ht-degree: 2%
+source-wordcount: '1033'
+ht-degree: 1%
 ---
 # 설문 조사 디자인{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 설문 조사를 만들고, 필드를 추가하고, 다중 선택 컨트롤 및 질문 컨테이너를 구성하여 사용자가 설문 조사를 사용할 수 있도록 하고, 데이터베이스에서 답변을 수집하고 보관하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

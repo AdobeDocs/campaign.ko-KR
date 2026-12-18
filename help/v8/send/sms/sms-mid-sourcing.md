@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
+source-wordcount: '801'
 ht-degree: 0%
 ---
 # 중간 소싱 인프라의 SMS {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS 연산자, SMS 외부 계정 및 SMPP 외부 계정을 만들고 외부 계정을 참조하는 게재 템플릿을 구성하여 중간 소싱 인프라의 전송 프로세스를 간소화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 중간 소싱 인프라를 사용하여 SMS 게재를 전송하려면 다음이 필요합니다.
 
@@ -119,7 +125,7 @@ SMS 연산자를 만들려면 아래 단계를 수행합니다.
    >내부 이름을 할당할 때 지정된 명명 규칙을 따라야 합니다. `SMS Operator Name_Internal Name of the Marketing SMS external account`.
    >
 
-   계정 유형을 **[!UICONTROL Routing]**(으)로 정의하고 **[!UICONTROL Enabled]** 상자를 선택한 다음 채널의 경우 **[!UICONTROL Mobile (SMS)]**&#x200B;을(를) 선택하고 게재 모드의 경우 **[!UICONTROL Bulk delivery]**&#x200B;을(를) 선택합니다.
+   계정 유형을 **[!UICONTROL Routing]**(으)로 정의하고 **[!UICONTROL Enabled]** 상자를 선택한 다음 채널의 경우 **[!UICONTROL Mobile (SMS)]**&#x200B;을(를) 선택하고 게재 모드의 경우 **[!UICONTROL Bulk delivery]**을(를) 선택합니다.
    ![중간 서버 외부 계정 일반 탭: 라우팅 유형, 사용, 모바일(SMS) 채널 및 대량 게재 모드](assets/mid_extaccount.png){zoomable="yes"}
 
 1. **[!UICONTROL Mobile]** 탭에서 **[!UICONTROL Extended generic SMPP]**&#x200B;을(를) **[!UICONTROL Connector]** 드롭다운 목록에 유지합니다.

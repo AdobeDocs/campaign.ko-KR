@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '583'
 ht-degree: 0%
 ---
 # 다대다 관계를 사용하여 쿼리 {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 연산자로 존재하지 않는 컬렉션 요소를 필터링하고, 이름을 대문자로 전환하고, 정의된 기간 동안 추적 로그가 없는 프로필을 추출할 수 있도록 계산된 필드를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 지난 7일 동안 연락을 하지 않은 수신자를 복구하려고 합니다. 이 쿼리는 모든 게재와 관련이 있습니다.
 

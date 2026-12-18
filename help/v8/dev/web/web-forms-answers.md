@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
+source-wordcount: '1107'
 ht-degree: 0%
 ---
 # 웹 양식 답변{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스 필드 또는 로컬 변수에 답변을 저장하고, 필드 및 레이블에 수집된 정보를 다시 사용하고, 페이지 간에 양식 데이터를 사용할 수 있도록 저장 상자로 답변을 저장하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 응답 스토리지 필드 {#response-storage-fields}
 
@@ -153,4 +158,4 @@ Professional 옵션을 선택하면 가시성 조건으로 표현된 대로 상�
 >
 >가능한 작업은 **[!UICONTROL Simple reconciliation]**, **[!UICONTROL Update or insertion]**, **[!UICONTROL Insertion]**, **[!UICONTROL Update]**, **[!UICONTROL Deletion]**&#x200B;입니다.\
 >연산자의 기본 폴더는 연산자에 쓰기 권한이 있는 첫 번째 폴더입니다.\
->[이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}을 참조하십시오.
+>[이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}을 참조하십시오.

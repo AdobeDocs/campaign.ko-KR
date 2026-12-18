@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '895'
+source-wordcount: '937'
 ht-degree: 2%
 ---
 # Adobe Campaign으로 X(Twitter)에 메시지 게시 {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게시하기 전에 개인 X 테스트 페이지에서 정확한 렌더링을 가져올 수 있도록 X 게시물을 만들고 게시하고, 증명으로 확인하고, 팔로워에게 직접 메시지를 보내고, 추적 데이터에 액세스하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에는 X(이전 Twitter)를 통해 고객 및 잠재 고객과 상호 작용할 수 있는 **소셜 마케팅** 모듈이 포함되어 있습니다.
 

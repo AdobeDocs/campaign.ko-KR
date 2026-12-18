@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
+source-wordcount: '917'
 ht-degree: 0%
 ---
 # 에셋 및 문서 관리 {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 문서 및 프로모션 쿠폰과 같은 요소를 그룹화하여 게재에 첨부할 수 있도록 문서를 캠페인과 연결하고 DM을 위한 게재 개요를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서, 사진, 웹 페이지, 다이어그램 등 다양한 문서를 캠페인에 연결할 수 있습니다. 이러한 문서는 모든 형식으로 제공될 수 있습니다.
 

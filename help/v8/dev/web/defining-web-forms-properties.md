@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
+source-wordcount: '1743'
 ht-degree: 0%
 ---
 # 웹 양식 속성 정의{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 양식 데이터 저장소, 오류 페이지, 렌더링, 액세스 제어 및 URL 매개 변수를 설정하여 요구 사항에 맞게 웹 양식을 완벽하게 구성하고 개인화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 요구 사항을 충족하도록 웹 양식을 완벽하게 구성하고 개인화할 수 있습니다. 등록 정보 창에 매개변수를 입력해야 합니다.
 
@@ -159,7 +163,7 @@ ht-degree: 0%
 
 ![로그인 및 암호 필드와 로그인 단추가 있는 인증 양식이 액세스 제어를 사용할 때 표시됨](assets/s_ncs_admin_survey_access_login.png)
 
-로그인 및 암호는 Adobe Campaign 운영자가 사용하는 암호입니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}을 참조하십시오.
+로그인 및 암호는 Adobe Campaign 운영자가 사용하는 암호입니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}을 참조하십시오.
 
 **[!UICONTROL Use a specific account]** 옵션을 사용하면 양식에 액세스하는 연산자의 읽기 또는 쓰기 권한을 제한할 수 있습니다. 드롭다운 상자를 사용하여 이러한 권한 부여를 담당할 운영자 또는 운영자 그룹을 선택합니다.
 

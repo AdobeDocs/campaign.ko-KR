@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '535'
 ht-degree: 3%
 ---
 # 특정 FFDA Campaign API{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 엔터프라이즈(FFDA) 배포의 Campaign 로컬 데이터베이스와 클라우드 데이터베이스 간에 데이터를 관리할 수 있도록 워크플로우 또는 SOAP 호출에서 xtk.session.ingest 및 xtk.session.ingestExt API를 사용하여 데이터를 삽입, 업데이트 또는 삭제하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [엔터프라이즈(FFDA) 배포](enterprise-deployment.md)의 컨텍스트에서 Campaign v8에는 Campaign 로컬 데이터베이스와 클라우드 데이터베이스 간의 데이터를 관리하기 위한 두 개의 특정 API가 포함되어 있습니다. 이를 사용하기 위한 사전 요구 사항은 스키마에서 스테이징 메커니즘을 활성화하는 것입니다. [자세히 알아보기](staging.md)
 

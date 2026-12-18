@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
-ht-degree: 11%
+source-wordcount: '187'
+ht-degree: 9%
 ---
 # 이동(시작점 및 끝점){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 복잡한 다이어그램(특히 교차 전환이 있는 다이어그램)의 가독성을 향상시킬 수 있도록 시작점과 끝점 점프를 짝으로 묶고 번호별로 식별하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Jump]** 형식의 그래픽 개체를 사용하면 복잡한 다이어그램, 특히 교차 전환이 있는 다이어그램의 가독성을 향상시킬 수 있습니다.
 

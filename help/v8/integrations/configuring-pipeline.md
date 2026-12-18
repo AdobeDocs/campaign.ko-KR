@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 파이프라인 구성 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Developer 프로젝트를 만들고, 파이프라인 옵션과 소비자 매개 변수를 구성하고, 이메일을 보내는 캠페인 워크플로우에서 트리거를 타깃팅에 사용하도록 설정의 유효성을 검사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 고객 ID, 개인 키 및 인증 끝점과 같은 인증 매개 변수는 인스턴스 구성 파일에 구성됩니다.
 
@@ -56,7 +62,7 @@ ht-degree: 2%
 이 구성을 시작하기 전에 다음을 확인하십시오.
 
 * Adobe Developer 프로젝트
-* 올바른 조직 ID - 조직 ID를 찾으려면 [이 페이지](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}를 참조하세요.
+* 올바른 조직 ID - 조직 ID를 찾으려면 [이 페이지](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}를 참조하세요.
 * 조직에 대한 개발자 액세스 권한
 * Adobe Analytics의 유효한 트리거 구성
 
@@ -66,7 +72,7 @@ ht-degree: 2%
 
 트리거 통합을 위해 Adobe Developer 계정 토큰을 사용하여 조직을 활성화해야 합니다.
 
-[이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}에서 Adobe 기술 계정을 만드는 방법을 알아봅니다. Adobe Developer 자격 증명에 API를 추가하는 동안 **[!UICONTROL Adobe Analytics]**&#x200B;을(를) 선택해야 합니다.
+[이 페이지](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}에서 Adobe 기술 계정을 만드는 방법을 알아봅니다. Adobe Developer 자격 증명에 API를 추가하는 동안 **[!UICONTROL Adobe Analytics]**&#x200B;을(를) 선택해야 합니다.
 
 ## 2단계: 파이프라인 옵션 구성 {#configuring-nmspipeline}
 

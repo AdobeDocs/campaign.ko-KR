@@ -23,12 +23,18 @@ subfeature_v2:
     internal-label: A/B testing
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '241'
+source-wordcount: '283'
 ht-degree: 0%
 ---
 # AB 테스트: 워크플로우에서 게재 구성 {#step-4--configuring-the-deliveries-in-the-workflow}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 모집단 A와 B의 전자 메일 게재에 분할 활동을 연결하고, 해당 템플릿을 선택하고, 게재 A와 B의 결과를 확인할 수 있도록 5일 대기 활동을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [모집단](a-b-testing-uc-population-samples.md)이 만들어지면 게재를 구성할 수 있습니다. 이 사용 사례에서 처음 두 게재를 사용하면 모집단 A와 B에 서로 다른 콘텐츠를 보낼 수 있습니다. 세 번째 게재는 폴백 게재입니다. A와 B에 속하지 않는 수신자에게 전송됩니다. 콘텐츠는 스크립트로 계산되며, 가장 높은 공개 비율을 득점한 항목에 따라 A 또는 B 중 하나와 동일합니다. 게재 A와 B의 결과를 알아보기 위해 세 번째 게재의 대기 기간을 구성해야 합니다. 세 번째 게재에 **[!UICONTROL Wait]** 활동이 포함된 이유입니다.
 

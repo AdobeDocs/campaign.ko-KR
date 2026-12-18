@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # 새 SMS 커넥터 v2로 이동
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대기 시간이 짧고 처리량이 많으며 문제 해결을 간소화하는 SMS 프로세스를 사용할 수 있도록 새 SMS 커넥터 v2로 이동하는 방법과 Managed Cloud Services을 사용하는 Adobe에서 마이그레이션을 요청하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8에서는 기존 MTA 기반 SMS 커넥터에 비해 향상된 성능과 안정성을 제공하는 새로운 **전용 SMS 프로세스 커넥터**(v2)를 도입했습니다.
 

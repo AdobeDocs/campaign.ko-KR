@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '149'
+source-wordcount: '184'
 ht-degree: 2%
 ---
 # 스키마 편집{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 워크플로우에서 데이터 구조를 정규화할 수 있도록 스키마 편집 활동을 사용하여 링크 탭을 통해 출력 열의 이름을 바꾸고, 콘텐츠를 수정하고, 조인을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터를 변환, 정규화하고, 필요한 경우 **[!UICONTROL Edit schema]** 활동을 사용하여 워크플로우에서 보강할 수 있습니다. 일반적으로 데이터 구조를 정규화하는 데 사용됩니다. 예를 들어 필드나 집계의 평균 값을 계산하여 출력 열의 이름을 바꾸거나 해당 내용을 수정할 수 있습니다.
 

@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1158'
+source-wordcount: '1192'
 ht-degree: 6%
 ---
 # 푸시 알림 구성 및 전송{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 템플릿에서 iOS 및 Android 푸시 알림을 만들고 응용 프로그램 변수 값을 입력하여 알림 동작을 정의한 다음 게재를 테스트, 전송 및 모니터링하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 모바일 앱 게재를 사용하면 iOS 및 Android 디바이스에 알림을 전송할 수 있습니다.
 

@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '905'
 ht-degree: 1%
 ---
 # 활용 사례: 이메일 게재 만들기{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 콘텐츠를 선택하고, 메시지를 디자인하고, 받는 사람이 웹 브라우저에서 게재 콘텐츠를 볼 수 있도록 미러 페이지 링크를 추가하여 디지털 콘텐츠 편집기를 사용하여 전자 메일 게재를 디자인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 Adobe Campaign DCE(디지털 콘텐츠 편집기)를 사용하여 이메일 게재를 디자인하는 단계를 배웁니다.
 
@@ -60,7 +64,7 @@ ht-degree: 1%
 
 ## 1단계 - 게재 만들기 {#step-1---creating-a-delivery}
 
-새 게재를 만들려면 **캠페인** 탭에 커서를 놓고 **게재**&#x200B;을 클릭합니다. 기존 게재 목록 위에 있는 **만들기** 단추를 클릭합니다. 게재 만들기에 대한 자세한 내용은 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}를 참조하세요.
+새 게재를 만들려면 **캠페인** 탭에 커서를 놓고 **게재**&#x200B;을 클릭합니다. 기존 게재 목록 위에 있는 **만들기** 단추를 클릭합니다. 게재 만들기에 대한 자세한 내용은 [이 페이지](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}를 참조하세요.
 
 ![새 게재를 시작하는 데 사용되는 만들기 단추가 있는 캠페인 탭의 게재 목록.](assets/delivery_step_1.png)
 

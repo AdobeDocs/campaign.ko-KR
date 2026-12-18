@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
+source-wordcount: '634'
 ht-degree: 3%
 ---
 # 콘텐츠 편집 모범 사례{#content-editing-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** HTML 템플릿에 대해 따라야 할 지침, 디지털 콘텐츠 편집기에서 지원하는 형식 및 코드 페이지, 편집기를 최적으로 작동할 수 있도록 상태 메시지가 무엇을 의미하는지 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 편집기의 최적 작업을 보장하려면 다음 지침을 준수하는 것이 좋습니다.
 

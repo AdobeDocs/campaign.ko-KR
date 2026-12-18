@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1640'
+source-wordcount: '1680'
 ht-degree: 1%
 ---
 # 로컬 승인 활동 사용{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 배포 템플릿을 만들고, 로컬 승인 및 대기 활동을 사용하여 타겟팅 워크플로우를 빌드하고, 게재를 보내기 전에 받는 사람 승인 프로세스를 설정할 수 있도록 승인 작업을 추적하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Local approval]** 활동을 타깃팅 워크플로우에 통합하면 게재를 보내기 전에 받는 사람 승인 프로세스를 설정할 수 있습니다.
 

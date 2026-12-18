@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 4%
+source-wordcount: '233'
+ht-degree: 3%
 ---
 # 기술 분석의 정의 {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스의 데이터에 대한 통계를 만들 수 있도록 도우미와 함께 정량적 또는 정성적 설명 분석 보고서를 만든 다음 공유하거나 내보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터베이스의 데이터에 대한 통계를 생성하려면 전용 도우미를 사용하여 설명 분석 보고서를 만들고 필요에 맞게 콘텐츠와 프레젠테이션을 조정하십시오.
 

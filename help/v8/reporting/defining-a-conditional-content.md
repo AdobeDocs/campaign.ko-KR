@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 조건부 콘텐츠 정의{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 보고서 항목에 대한 가시성 조건을 설정하고 테스트 활동을 사용하여 페이지 순서를 변경하여 조건에 따라 표시할 항목 및 페이지를 제어하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 특정 보고서 항목 또는 페이지의 표시를 조정할 수 있습니다.
 
@@ -49,7 +53,7 @@ ht-degree: 4%
 
 가시성 조건은 운영자 상태, 보고서 페이지에서 선택하거나 입력한 항목에 따라 달라질 수 있습니다.
 
-페이지에 있는 항목의 조건부 표시를 보여주는 예제는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"}에 제공됩니다(Campaign v8 설명서).
+페이지에 있는 항목의 조건부 표시를 보여주는 예제는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"}에 제공됩니다(Campaign v8 설명서).
 
 다음 예에서 표시 조건은 언어에 따라 다릅니다.
 
@@ -72,6 +76,6 @@ ht-degree: 4%
 
 1. 구성된 조건 중 하나가 충족되지 않는 경우 전환을 추가하려면 **[!UICONTROL Enable default transition]**&#x200B;을(를) 선택하십시오.
 
-   자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+   자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 차트 시작 부분에 **[!UICONTROL Test]** 활동을 배치하여 컨텍스트 또는 연산자 프로필에 따라 표시를 조정할 수 있습니다.

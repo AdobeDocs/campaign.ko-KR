@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '666'
 ht-degree: 0%
 ---
 # Adobe Experience Platform과 대상자 공유 및 동기화 {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Experience Platform 대상을 Campaign으로 보내고, 분석을 위해 게재 및 추적 로그를 다시 Adobe Experience Platform으로 보내고, 정기적으로 업데이트될 수 있도록 프로필 특성을 동기화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Managed Cloud Service Destination 및 Source 커넥터를 사용하면 Adobe Campaign과 Adobe Experience Platform 간의 원활한 통합을 수행할 수 있습니다. 이 통합을 통해 다음과 같은 작업을 수행할 수 있습니다.
 
@@ -58,7 +64,7 @@ Adobe Experience Platform 대상을 Adobe Campaign으로 보내고 게재 및 �
 
   이렇게 하려면 새 Adobe Campaign Managed Cloud Services **Source 연결**&#x200B;을 구성하여 Campaign 이벤트를 Adobe Experience Platform으로 수집합니다. 사용할 Campaign 인스턴스 및 스키마에 대한 세부 정보를 제공하고, 데이터를 수집해야 하는 데이터 세트를 선택한 다음 검색할 필드를 구성합니다. [Adobe Campaign Managed Cloud Services 소스 연결을 만드는 방법을 알아봅니다](https://www.adobe.com/go/sources-campaign-ui-en)
 
-  ![Adobe Campaign 추적 로그 데이터 세트 활동 페이지(수집된 레코드, 배치 및 성공 상태 포함)1&rbrace;](assets/aep-logs.png){width="800" align="center"}
+  ![Adobe Campaign 추적 로그 데이터 세트 활동 페이지(수집된 레코드, 배치 및 성공 상태 포함)1}](assets/aep-logs.png){width="800" align="center"}
 
 ## Adobe Experience Platform과 Adobe Campaign 간 프로필 속성 동기화 {#profile}
 

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '144'
 ht-degree: 2%
 ---
 # AB 테스트: 결과 분석 {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 테스트 게재를 대상으로 한 수신자를 확인하고, 각 테스트 게재가 열렸는지 여부를 확인한 다음 최종 게재에 사용되는 콘텐츠를 확인할 수 있도록 다른 게재와 비교하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 테스트 게재가 전송되면 전송된 수신자와 열기 여부를 확인할 수 있습니다.
 

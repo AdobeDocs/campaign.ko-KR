@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '499'
 ht-degree: 0%
 ---
 # 제어 규칙{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 전에 메시지의 유효성 및 품질을 보장할 수 있도록 기본 규칙으로 일반적인 검사를 수행하고, 제어 규칙을 만들고, SQL에 제어 수식을 입력하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 제어 규칙을 사용하면 문자 표시, SMS 크기, 주소 형식 등 게재 전에 메시지의 유효성 및 품질을 보장할 수 있습니다.
 

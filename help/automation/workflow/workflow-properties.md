@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '684'
-ht-degree: 31%
+source-wordcount: '724'
+ht-degree: 29%
 ---
 # 워크플로 속성{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 우선 순위 또는 활동이 적은 기간별로 캠페인 워크플로우를 예약하고, 저널에 SQL 쿼리를 기록하고, 워크플로우 상태가 실패로 변경될 때 감독자에게 전자 메일로 알릴 수 있도록 오류 관리를 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 실행 탭 {#execution-tab}
 

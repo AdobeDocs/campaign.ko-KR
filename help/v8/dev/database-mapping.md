@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # 데이터베이스 매핑{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 스키마의 SQL 이름 및 필드 제약 조건을 생성하는 방법과 데이터베이스의 실제 구조를 수정하지 않고도 필드를 추가할 수 있도록 XML에 필드를 저장하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 예제 스키마의 SQL 매핑은 다음 XML 문서를 제공합니다.
 

@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '694'
 ht-degree: 0%
 ---
 # 콘텐츠 강화{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 집계기를 사용하여 일반 쿼리를 추가하고, 콘텐츠 또는 외부 테이블을 연결하고, JavaScript 스크립트로 링크를 보강하여 외부 데이터로 콘텐츠를 보강하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 집계기를 사용하면 외부 데이터로 콘텐츠를 강화할 수 있습니다. 이 데이터는 일반 쿼리 또는 연결된 테이블에서 가져옵니다.
 

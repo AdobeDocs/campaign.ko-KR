@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # SMS 게재 증명 보내기 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 특정 증명 대상, 주소 대체 또는 시드 주소를 사용하여 SMS 게재 증명을 보내는 방법을 알아보고, 대상자에게 콘텐츠를 보내기 전에 콘텐츠가 승인되었는지 확인하기 위해 분석을 실행합니다.
+
+>[!ENDSHADEBOX]
 
 Adobe은 게재 유효성 검사 주기를 설정할 것을 적극 권장합니다. 대상자에게 콘텐츠를 보내기 전에 콘텐츠가 승인되었는지 확인하십시오.
 
@@ -44,7 +50,7 @@ SMS 게재에 대한 증명을 전송하여 유효성을 검사할 수 있습니
    증명을 보낼 수 있는 모드가 여러 개 있습니다.
 
    * **[!UICONTROL Definition of a specific proof target]**: 데이터베이스의 주소를 증명 대상으로 필터링하여 쿼리할 수 있습니다.
-   * **[!UICONTROL Substitution of the address]**: 테스트 주소를 입력하고 대상 받는 사람 데이터를 사용하여 콘텐츠의 유효성을 검사할 수 있습니다. 대체 주소는 수동으로 입력하거나 드롭다운 목록에서 선택할 수 있습니다. 연결된 [열거형](../../config/enumerations.md)은(는) **[!UICONTROL Substitution address (rcpAddress)]**&#x200B;입니다.
+   * **[!UICONTROL Substitution of the address]**: 테스트 주소를 입력하고 대상 받는 사람 데이터를 사용하여 콘텐츠의 유효성을 검사할 수 있습니다. 대체 주소는 수동으로 입력하거나 드롭다운 목록에서 선택할 수 있습니다. 연결된 [열거형](../../config/enumerations.md)은(는) **[!UICONTROL Substitution address (rcpAddress)]**입니다.
      기본적으로 대체는 임의로 수행되지만 **[!UICONTROL Detail]** 아이콘을 통해 기본 대상에서 특정 받는 사람을 선택할 수 있습니다.
    * **[!UICONTROL Seed addresses]**: 시드 주소에 액세스하여 증명 대상이 될 수 있도록 해줍니다. 이러한 주소는 파일에서 가져오거나 수동으로 입력할 수 있습니다.
    * **[!UICONTROL Specific target and Seed addresses]**: 받는 사람의 시드 주소와 주소를 결합할 수 있습니다.

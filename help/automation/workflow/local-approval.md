@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '861'
 ht-degree: 2%
 ---
 # 로컬 승인{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 승인 알림 및 게재 피드백 보고서에 대한 로컬 승인 활동을 구성하고, 게재를 보내기 전에 받는 사람 승인 프로세스를 설정할 수 있도록 워크플로 게재를 승인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Local approval]** 활동을 타겟팅 워크플로우에 통합하면 게재를 보내기 전에 받는 사람 승인 프로세스를 설정할 수 있습니다.
 

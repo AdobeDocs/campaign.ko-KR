@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 7%
+source-wordcount: '216'
+ht-degree: 6%
 ---
 # 64비트 스키마 {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 64비트 스키마에 적용되는 제한 사항과 Campaign Standard에서 Campaign v8로의 전환에서 변경된 테이블을 식별할 수 있도록 32비트에서 64비트로 변경된 스키마 및 특성을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign Standard에서 Campaign v8로 원활하게 전환하기 위해 몇 개의 표가 32비트에서 64비트로 변경되었습니다. 실제로 Campaign Standard은 여러 기본 스키마에서 64비트 PK를 지원하는 반면, Campaign v8은 대부분의 스키마에서 32비트 PK를 지원합니다.
 

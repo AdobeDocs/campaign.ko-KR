@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
+source-wordcount: '1026'
 ht-degree: 2%
 ---
 # 목록에서 대상자 만들기 {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 작업에서 타겟팅할 정적 연락처 집합을 만들 수 있도록 연락처 목록을 만들고, 필터링된 연락처를 목록으로 변환하고, 워크플로우를 사용하여 목록을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 목록을 사용하여 대상자를 만들고 구성합니다.
 
@@ -44,7 +51,7 @@ Campaign 목록을 사용하여 대상자를 만들고 구성합니다.
 
 이 비디오를 통해 Adobe Campaign의 목록 관리에 대해 자세히 알아보십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426462?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/334909?quality=12)
 
 
 ## 연락처 목록 만들기 {#create-a-list-of-contacts}
@@ -121,7 +128,7 @@ Campaign 목록을 사용하여 대상자를 만들고 구성합니다.
 
    ![나이가 25세 이상 40세 이하인 쿼리의 필터 단계](assets/targeting-wf-age-filter.png)
 
-   [이 섹션](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=ko){target="_blank"}의 워크플로우에서 쿼리를 만드는 방법을 알아봅니다.
+   [이 섹션](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}의 워크플로우에서 쿼리를 만드는 방법을 알아봅니다.
 
 1. 이 쿼리에 대한 레이블을 추가하고 변경 사항을 저장합니다.
 1. **[!UICONTROL List update]** 활동을 추가하고 편집합니다.
@@ -142,7 +149,7 @@ Campaign 목록을 사용하여 대상자를 만들고 구성합니다.
 
    ![목록 항목에서 도달한 새 25-40명의 대화 상대 목록을 맨 위에 표시하는 목록 페이지](assets/access-new-list.png)
 
-   워크플로우에 스케줄러를 추가하여 이 워크플로우를 반복적으로 수행할 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html?lang=ko){target="_blank"}.
+   워크플로우에 스케줄러를 추가하여 이 워크플로우를 반복적으로 수행할 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html){target="_blank"}.
 
 ## 목록에서 프로필 제거 {#remove-a-profile-from-a-list}
 

@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '293'
 ht-degree: 5%
 ---
 # 웹 양식 템플릿 사용{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 기존 양식을 템플릿으로 변환하고 새 양식 템플릿을 만들어 해당 구성을 다시 사용하고 새 양식을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 양식 템플릿은 새 양식을 만들 수 있는 재사용 가능한 구성입니다. 기본적으로 양식 서식 파일은 **[!UICONTROL Resources > Templates > Web application templates]** 노드에 웹 응용 프로그램 서식 파일과 함께 저장됩니다.
 

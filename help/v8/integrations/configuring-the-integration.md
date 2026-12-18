@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '536'
 ht-degree: 4%
 ---
 # Campaign-AEM 통합 구성{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** AEM 통합 패키지를 설치하고, 외부 계정을 구성하고, AEM 리소스를 필터링하여 Adobe Campaign에서 사용하도록 특별히 설계된 Experience Manager 콘텐츠를 검색하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## Adobe Campaign의 구성 단계 {#configuring-in-adobe-campaign}
 
@@ -53,7 +57,7 @@ Adobe Campaign에서 구성을 시작하려면 아래 단계를 따르십시오.
 1. [외부 계정 구성](#configure-the-external-account)
 1. [AEM 리소스 필터링 구성](#configure-aem-resources-filtering)
 
-개인화 필드 및 블록 관리와 같은 고급 구성용. Adobe Experience Manager [설명서](https://helpx.adobe.com/kr/experience-manager/6-5/sites/administering/using/campaignonpremise.html)를 참조하세요.
+개인화 필드 및 블록 관리와 같은 고급 구성용. Adobe Experience Manager [설명서](https://helpx.adobe.com/experience-manager/6-5/sites/administering/using/campaignonpremise.html)를 참조하세요.
 
 ### Adobe Campaign에서 AEM 통합 패키지 설치 {#install-the-aem-integration-package-in-adobe-campaign}
 
@@ -135,12 +139,12 @@ Adobe Experience Manager에서 구성을 시작하려면 아래 단계를 따르
 
 1. AEM 작성 인스턴스에서 AEM 게시 인스턴스로 복제하도록 **복제**&#x200B;를 구성합니다.
 
-   복제를 구성하는 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/kr/experience-manager/6-5/sites/deploying/using/replication.html)를 참조하세요.
+   복제를 구성하는 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/experience-manager/6-5/sites/deploying/using/replication.html)를 참조하세요.
 
 1. 전용 **Cloud Service**&#x200B;을(를) 구성하여 Adobe Experience Manager을 Adobe Campaign에 연결합니다.
 
-   Cloud Services를 통해 두 솔루션을 연결하는 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/kr/experience-manager/6-5/sites/administering/using/campaignonpremise.html#ConfiguringAdobeExperienceManager) 를 참조하십시오.
+   Cloud Services를 통해 두 솔루션을 연결하는 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/experience-manager/6-5/sites/administering/using/campaignonpremise.html#ConfiguringAdobeExperienceManager) 를 참조하십시오.
 
 1. **외부화 서비스**&#x200B;를 구성하십시오.
 
-   구성 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/kr/experience-manager/6-5/sites/developing/using/externalizer.html)를 참조하세요.
+   구성 방법에 대해 알아보려면 Adobe Experience Manager [설명서](https://helpx.adobe.com/experience-manager/6-5/sites/developing/using/externalizer.html)를 참조하세요.

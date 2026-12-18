@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1472'
+source-wordcount: '1509'
 ht-degree: 2%
 ---
 # Campaign을 Microsoft Dynamics 365와 함께 사용하기{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 연락처를 Adobe Campaign에 전달하고 캠페인 성능 데이터를 다시 공유할 수 있도록 Microsoft Dynamics 365를 구성하고, Campaign 외부 계정을 만들고, 동기화할 테이블을 선택하고, 열거형을 동기화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 크로스 채널 통신에서 CRM 데이터 활성화: **Microsoft Dynamics 365**&#x200B;에서 Adobe Campaign으로 연락처를 전달하고 Adobe Campaign 성능 데이터(전송, 열기, 클릭, 바운스)를 다시 Microsoft Dynamics 365로 공유하는 방법을 알아봅니다.
 
@@ -224,9 +230,9 @@ Adobe Campaign 열거형의 모든 값을 CRM의 값으로 바꿀 수 있습니�
 
 Adobe Campaign 데이터와 Microsoft CRM 간의 데이터를 동기화하려면 워크플로우를 만들고 **[!UICONTROL CRM connector]** 활동을 사용합니다.
 
-이 페이지[&#128279;](crm-data-sync.md)에서 데이터 동기화 에 대해 자세히 알아보세요.
+이 페이지](crm-data-sync.md)에서 데이터 동기화 [에 대해 자세히 알아보세요.
 
-이 페이지[&#128279;](../config/enumerations.md)에서 Campaign 의 열거 관리에 대해 자세히 알아보세요.
+이 페이지](../config/enumerations.md)에서 Campaign [의 열거 관리에 대해 자세히 알아보세요.
 
 ### 지원되는 필드 데이터 유형 {#ms-dyn-supported-types}
 

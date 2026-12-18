@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1435'
+source-wordcount: '1469'
 ht-degree: 0%
 ---
 # 활용 사례: 웹 양식{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 이중 옵트인으로 구독 양식을 만들어 부적절한 통신을 방지하고 받는 사람이 의도적으로 구독했는지 확인하고 선택한 값에 따라 다른 옵션을 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 이중 옵트인으로 구독 양식 만들기 {#create-a-subscription--form-with-double-opt-in}
 
@@ -127,7 +131,7 @@ ht-degree: 0%
    ctx.recipient.@blackList=1
    ```
 
-   스크립트 ctx.recipient.@blackList=1.![&#128279;](assets/s_ncs_admin_survey_double-opt-in_sample_6bbis.png)이 포함된 스크립트 활동
+   스크립트 ctx.recipient.@blackList=1.](assets/s_ncs_admin_survey_double-opt-in_sample_6bbis.png)이 포함된 ![스크립트 활동
 
    두 번째 **[!UICONTROL Script]** 활동은 사용자에게 전송할 게재를 승인하고 뉴스레터를 구독합니다. 스크립트의 마지막 두 줄을 사용하면 임시 폴더에서 다른 폴더로 수신자를 전송하고 구독을 확인하는 즉시 기존 프로필과 조정할 수 있습니다.
 

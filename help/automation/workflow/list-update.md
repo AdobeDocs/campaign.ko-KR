@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 목록 업데이트{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 받는 사람 목록에 모집단을 저장하고, 계산된 이름을 사용하여 목록을 만들고, 삭제할 수 있도록 제거하거나 목록에 추가하여 업데이트할 때마다 목록의 내용을 제어하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **목록 업데이트** 활동은 전환에 지정된 모집단을 받는 사람 목록에 저장합니다.
 
@@ -90,6 +94,6 @@ ht-degree: 1%
 
 이 비디오는 Explorer에서 수신자 목록을 만드는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/31902?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/25602/quality=12)
 
-추가 캠페인 사용 방법 비디오를 [여기](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=ko){target="_blank"}에서 사용할 수 있습니다.
+추가 캠페인 사용 방법 비디오를 [여기](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}에서 사용할 수 있습니다.

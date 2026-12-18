@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 1%
 ---
 # SMS 커넥터 유형 기본 정보 {#sms-connectors}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기존 SMS 커넥터와 SMS 커넥터 v2의 차이점, v2로 전환하는 이유 및 이를 활성화하여 향상된 성능과 안정성을 활용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 고객에게 SMS 메시지를 전송하는 데 사용되는 두 개의 SMS 커넥터를 지원합니다.
 
@@ -42,7 +48,7 @@ Adobe Campaign은 고객에게 SMS 메시지를 전송하는 데 사용되는 �
 
 v2 커넥터의 이점을 활용하는 방법을 알아보려면 [활성화](#activation) 섹션을 참조하세요.
 
-기존 SMS 커넥터 구성 및 사용에 대한 자세한 내용은 [Campaign Classic 설명서](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-set-up){target="_blank"}를 참조하세요.
+기존 SMS 커넥터 구성 및 사용에 대한 자세한 내용은 [Campaign Classic 설명서](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-set-up){target="_blank"}를 참조하세요.
 
 ## SMS 커넥터 v2 {#sms-connector-v2}
 

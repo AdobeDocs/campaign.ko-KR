@@ -36,18 +36,24 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '295'
 ht-degree: 2%
 ---
 # 콘텐츠 관리 정보{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 만들고, 유효성을 검사하고, 게시할 수 있도록 콘텐츠 관리 모듈에서 제공하는 형식(여러 형식의 구조화된 메시지 편집 및 문서 생성 등)과 제한 사항에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Content Manager 모듈은 반복 뉴스레터 또는 웹 사이트를 만들기 위해 설치할 수 있는 특정 [기본 제공 패키지](../architecture/built-in-packages.md)입니다. 메시지를 만들고, 검증하고, 게시하는 데 도움이 될 수 있습니다.
 
 >[!NOTE]
 >
->이 섹션은 콘텐츠 관리 모듈을 참조합니다. 이메일 게재 콘텐츠를 디자인하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html?lang=ko){target="_blank"}를 참조하세요.
+>이 섹션은 콘텐츠 관리 모듈을 참조합니다. 이메일 게재 콘텐츠를 디자인하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html){target="_blank"}를 참조하세요.
 
 컨텐츠 관리 모듈에는 작업 그룹, 워크플로우 및 컨텐츠 집계 기능이 통합되어 있습니다. 이렇게 하면 이메일, 메일, SMS, 웹 등 메시지의 서식을 자동으로 지정할 수 있습니다.
 

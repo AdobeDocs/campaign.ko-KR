@@ -5,6 +5,7 @@ description: 웹 페이지에 오퍼를 추가하는 방법 알아보기
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1566'
+source-wordcount: '1605'
 ht-degree: 0%
 ---
 # 웹 페이지에 오퍼 추가{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 타깃팅된 요소에서 오퍼 콘텐츠를 반환하고 지정된 연락처에 대한 오퍼를 표시하거나 업데이트할 수 있도록 HTML 모드 또는 XML 모드와 SOAP을 통해 오퍼 엔진을 호출하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 웹 페이지에서 오퍼 엔진을 호출하려면 JavaScript 코드에 대한 호출을 페이지에 직접 삽입합니다. 이 호출은 타깃팅된 요소에 오퍼 콘텐츠를 반환합니다.
 

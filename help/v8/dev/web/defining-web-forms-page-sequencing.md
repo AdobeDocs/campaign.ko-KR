@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '977'
 ht-degree: 0%
 ---
 # 웹 양식 페이지 순서 정의{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다른 페이지나 폼으로 이동 경로를 삽입하고, 테스트 상자를 사용하고, 스크립트를 추가하여 폼의 순서를 지정하고, 사용자가 제공한 응답에 따라 다른 페이지를 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 양식은 하나 이상의 페이지를 포함할 수 있습니다. 페이지, 테스트, 스크립트 실행, 페이지 이동 및 기록 단계의 순서를 지정할 수 있는 다이어그램을 통해 작성됩니다. 전역 다이어그램 디자인 모드는 Campaign 워크플로우의 경우와 동일합니다.
 
@@ -56,7 +60,7 @@ ht-degree: 0%
 
 * 대상은 변수에 저장할 수 있습니다. 이 경우 아래와 같이 드롭다운 목록에서 선택합니다.
 
-  ![변수에 저장됨 대화 상자가 선택되어 있고 로컬 변수 드롭다운 목록이 열려 있는 경우 &#x200B;](assets/s_ncs_admin_jump_param3.png)
+  ![변수에 저장됨 대화 상자가 선택되어 있고 로컬 변수 드롭다운 목록이 열려 있는 경우 ](assets/s_ncs_admin_jump_param3.png)
 
 * **[!UICONTROL Comment]** 탭에서는 연산자가 다이어그램에서 개체를 클릭할 때 표시되는 정보를 입력할 수 있습니다.
 

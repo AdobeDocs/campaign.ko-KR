@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1194'
 ht-degree: 1%
 ---
 # 개인화된 쿠폰{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 익명 및 개별 쿠폰을 만들고, 전자 메일 게재에 쿠폰을 삽입하고, 부족한 쿠폰을 관리하여 받는 사람에게 제품 및 서비스에 대한 향상된 값을 제공하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재에 쿠폰을 추가하면 수신자에게 제품 및 서비스에 대한 향상된 가치를 제공할 수 있습니다. Campaign 쿠폰 모듈을 사용하여 예정된 마케팅 오퍼에 추가할 쿠폰 세트를 만들 수 있습니다. 게재를 만들 준비가 되면 해당 쿠폰을 할당합니다. 쿠폰은 선택 기간 동안 유효하므로 할당된 쿠폰은 해당 게재 메시지에 고유하게 연결됩니다. 또한 Campaign은 게재를 보내기 전에 메시지 수에 대한 쿠폰이 충분한지 확인합니다.
 
@@ -170,7 +176,7 @@ ht-degree: 1%
 >
 >기본적으로 쿠폰 관리 모듈은 **nms:recipient** 테이블을 사용합니다. [자세히 알아보기](../dev/datamodel.md#ootb-profiles).
 >
->이 페이지[&#128279;](../dev/custom-recipient.md)에서 사용자 지정 받는 사람 테이블 을(를) 사용하는 방법을 알아보세요.
+>이 페이지](../dev/custom-recipient.md)에서 사용자 지정 받는 사람 테이블 [을(를) 사용하는 방법을 알아보세요.
 
 ## 부족한 쿠폰 관리 {#managing-insufficient-coupons}
 

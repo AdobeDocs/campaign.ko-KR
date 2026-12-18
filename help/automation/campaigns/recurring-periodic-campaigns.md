@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
+source-wordcount: '924'
 ht-degree: 0%
 ---
 # 반복 및 정기 캠페인 {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 반복 캠페인용 템플릿을 만들고, 반복 캠페인을 만들고, 정기 캠페인을 만들어 일정에 따라 워크플로우와 캠페인 인스턴스를 자동으로 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **반복 캠페인**&#x200B;은(는) 연결된 일정에 따라 워크플로우를 실행하도록 구성된 특정 템플릿을 기반으로 하는 캠페인입니다. 타겟팅은 각 실행에 대해 복제되며, 다양한 프로세스 및 타겟 모집단을 추적합니다.  구성이 완료되면 반복 캠페인은 워크플로 템플릿을 복제하여 새 워크플로를 자동으로 만들고 실행합니다. 예를 들어 대상 세그먼트에 월별 미리 알림을 보내야 하는 경우 매년 초에 월별 하나씩 12개의 워크플로우를 만들도록 반복 캠페인을 구성합니다. [자세히 알아보기](#create-a-recurring-campaign)
 

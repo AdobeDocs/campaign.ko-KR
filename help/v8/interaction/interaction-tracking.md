@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 83947f69-9f8e-4829-9a64-fd734d0cde37
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LnD-S-HBatlyWX-Tbjf6QVdWetgY--eqUxshYlMNq-8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '267'
 ht-degree: 2%
 ---
 # 실시간 상호 작용 내역 및 보고
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 오퍼, 받는 사람 프로필 또는 오퍼 공간의 제안 기록을 보고 오퍼 분석 보고서를 읽고 수락되거나 거부된 제안에 대한 개요를 얻는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

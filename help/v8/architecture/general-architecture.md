@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1220'
 ht-degree: 7%
 ---
 # 일반 아키텍처{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 개인화된 클라이언트 환경, 개발 환경 및 데이터베이스 컨테이너가 수행하는 작업과 분산 아키텍처가 수천 개의 메시지에서 수백만 개에 이르는 선형 시스템 확장성을 제공하는 방법을 확인할 수 있도록 Campaign을 실행하는 서버 프로세스를 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 일반적인 Adobe Campaign 솔루션 배포는 다음 구성 요소로 구성됩니다.
 
@@ -141,4 +147,4 @@ Adobe Campaign 모듈에는 세 가지 유형이 있습니다.
 
 총 저장 용량은 기본 데이터베이스와 (선택 사항) Snowflake 보조 데이터베이스 간에 분할됩니다. 데이터가 저장되는 위치는 고객별 사용 사례에 따라 구현 또는 업그레이드 시 결정되어야 합니다.
 
-데이터베이스 사용량을 모니터링하는 방법은 [Campaign Campaign 컨트롤 패널 설명서](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html?lang=ko){target="_blank"}를 참조하세요.
+데이터베이스 사용량을 모니터링하는 방법은 [Campaign Campaign 컨트롤 패널 설명서](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html){target="_blank"}를 참조하세요.

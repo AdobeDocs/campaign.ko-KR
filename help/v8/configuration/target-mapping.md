@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # 대상 매핑{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 테이블에 연결된 스키마를 만들고, 대상 매핑 생성 도우미를 실행하고, 사용자 지정 테이블을 사용할 수 있도록 매핑을 게재 대상으로 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음 두 가지 경우에 대상 매핑 생성이 필요합니다.
 
@@ -50,7 +56,7 @@ ht-degree: 2%
 
 1. 사용하려는 사용자 지정 테이블의 필드를 통합하는 새 데이터 스키마를 만듭니다.
 
-   자세한 내용은 [스키마 참조(xtk:srcSchema)](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}를 참조하세요.
+   자세한 내용은 [스키마 참조(xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}를 참조하세요.
 
    이 예제에서는 ID, 이름, 성, 이메일 주소, 휴대폰 번호 필드를 포함하는 매우 간단한 표인 고객 스키마를 만듭니다. 목표는 이 표에 저장된 개인에게 이메일 또는 SMS 경고를 보낼 수 있습니다.
 

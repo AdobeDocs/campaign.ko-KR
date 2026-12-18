@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '793'
+source-wordcount: '831'
 ht-degree: 1%
 ---
 # 폴더 및 보기 관리 {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 같은 형식의 다른 폴더에 실제로 저장된 데이터를 표시할 수 있도록 폴더에 모범 사례를 적용하고, 폴더를 만들고, 폴더를 보기로 변환하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 폴더는 탐색기 트리의 노드입니다. 유형에 따라 특정 유형의 데이터가 포함됩니다.
 

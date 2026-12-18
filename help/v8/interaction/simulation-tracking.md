@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '171'
-ht-degree: 8%
+source-wordcount: '206'
+ht-degree: 6%
 ---
 # 시뮬레이션 추적{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 결과 탭과 등급별 오퍼 분류 보고서에서 시뮬레이션 결과를 분석하고 내보내는 방법에 대해 알아보고 등급별 및 수신자별 제안 분류를 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 시뮬레이션이 완료되면 시뮬레이션 창에 추가된 **[!UICONTROL Results]** 탭과 시뮬레이션 대시보드를 통해 사용할 수 있는 **[!UICONTROL Breakdown of offers by rank]** 보고서를 통해 결과를 분석할 수 있습니다.
 

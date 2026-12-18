@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3734'
+source-wordcount: '3767'
 ht-degree: 3%
 ---
 # SMPP 외부 계정 설정 {#smpp-external-account}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 커넥터를 대부분의 SMPP 공급자와 호환되도록 SMPP 외부 계정의 연결, 채널, 처리량, 인코딩 매핑 및 SMSC 설정을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 SMPP 프로토콜을 사용하여 서비스 공급자에게 SMS를 전송합니다.
 
@@ -75,7 +81,7 @@ SMS 서비스 공급자 측의 네트워크 장비는 종종 SMSC라고 합니�
 
 **송수신기 모드**&#x200B;에서 총 연결 수입니다.
 
-**송신기+수신기 모드**&#x200B;에서 송신기+수신기 쌍의 수를 정의합니다(한 쌍 = 한 송신기+한 수신기).
+**송신기+수신기 모드**에서 송신기+수신기 쌍의 수를 정의합니다(한 쌍 = 한 송신기+한 수신기).
 송신기와 수신기 사이의 균형을 바꿀 수 있는 방법은 없다.
 
 * **전용 프로세스를 통해 메시지 보내기**:

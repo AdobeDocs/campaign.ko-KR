@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '462'
 ht-degree: 2%
 ---
 # 콘텐츠 템플릿 사용{#using-a-content-template}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 선택한 콘텐츠를 기반으로 게재를 자동으로 만들 수 있도록 게재 중 콘텐츠 템플릿을 참조하고 콘텐츠 인스턴스를 만들고 게재하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 콘텐츠 템플릿 기본 정보 {#about-content-templates}
 

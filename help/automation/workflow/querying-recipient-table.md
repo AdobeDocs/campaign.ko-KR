@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '528'
+source-wordcount: '564'
 ht-degree: 2%
 ---
 # 수신자 테이블 쿼리 {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 여러 조건을 충족하는 받는 사람을 복구할 수 있도록 일반 쿼리 편집기에서 출력 열을 선택하고, 결과를 정렬하고, 필터링 조건을 조합하고, 쿼리 결과를 미리 보는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 이메일 도메인이 &quot;orange.co.uk&quot;이고 런던에 거주하지 않는 수신자의 이름과 이메일을 복구하려고 합니다.
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '788'
+source-wordcount: '825'
 ht-degree: 1%
 ---
 # SMS 게재 설정 {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 SMS 게재에 대한 설정이 반복되지 않도록 게재 템플릿에서 보낸 사람 주소, 전송 모드 및 메시지당 최대 SMS 수와 같은 SMS 탭 필드를 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 SMS 게재에 필요한 기술 설정은 다음과 같습니다.
 

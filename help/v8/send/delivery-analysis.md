@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
+source-wordcount: '779'
 ht-degree: 5%
 ---
 # 게재 분석 {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 분석을 시작하고 결과를 읽고 위험 없이 분석을 시작하거나 취소할 수 있도록 분석 설정 및 승인 모드를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 분석은 게재 준비 단계입니다. 타겟 대상자를 정의하고 메시지 콘텐츠를 준비하고 테스트하면 시작할 수 있습니다. 게재 분석 중에 대상 모집단을 계산하고 게재 콘텐츠를 준비합니다. 완료되면 게재를 보낼 수 있습니다.
 

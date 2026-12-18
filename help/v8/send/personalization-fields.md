@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '364'
 ht-degree: 4%
 ---
 # 개인화 필드 추가{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 개인화된 콘텐츠를 일대일로 전달할 수 있도록 개인화 태그 구문을 작성하고, 개인화 필드를 삽입하고, 전자 메일 제목과 본문을 개인화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 개인화 필드를 사용하여 각 수신자에 대해 설정한 규칙을 기반으로 개인화된 콘텐츠를 일대일로 전달합니다.
 
@@ -81,4 +87,4 @@ ht-degree: 4%
 
 다음 비디오에서는 제목 줄과 이메일 게재 콘텐츠에 개인화 필드를 추가하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/31879?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/24925?quality=12)

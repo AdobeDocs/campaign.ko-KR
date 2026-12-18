@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
+source-wordcount: '1106'
 ht-degree: 7%
 ---
 # 게재 보고서 {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 개요에서 게재 보고서에 액세스하고 게재 실행을 추적할 수 있도록 추적 표시기, 게재 요약, 핫 클릭 및 추적 통계 보고서를 읽는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 개요에서 액세스할 수 있는 다양한 보고서를 통해 게재 실행을 추적할 수 있습니다.
 

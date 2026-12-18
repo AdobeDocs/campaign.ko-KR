@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '441'
 ht-degree: 0%
 ---
 # 제외{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 하나 이상의 다른 대상을 추출한 후 기본 대상에서 대상을 만들 수 있도록 제외 활동을 구성하고, 주 받는 사람 집합을 선택하고, 보조 대상을 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **제외** 형식의 활동은 하나 이상의 다른 대상을 추출하는 기본 대상을 기반으로 대상을 만듭니다.
 

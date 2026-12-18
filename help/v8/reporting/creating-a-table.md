@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
+source-wordcount: '2556'
 ht-degree: 1%
 ---
 # 테이블 만들기{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 그룹 테이블을 사용하여 목록을 만들고, 행과 열을 추가하고, 셀 내용과 서식을 정의하고, 분류나 피벗 테이블을 만들어 테이블의 데이터를 그룹화하고 그에 대한 통계를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서에 표를 추가하여 데이터를 표시할 수 있습니다. 큐브 측정을 기반으로 생성된 피벗 테이블, 그룹이 있는 목록 또는 값 분류가 포함된 테이블일 수 있습니다.
 

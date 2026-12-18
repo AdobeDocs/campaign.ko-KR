@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # 콘텐츠 편집{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 표시 조건을 정의하고, 양식 필드를 데이터베이스 필드에 연결하고, 조건에 따라 페이지 요소를 표시할 수 있도록 작업과 링크를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 가시성 조건 정의 {#defining-a-visibility-condition}
 
@@ -47,7 +51,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->고급 표현식 편집은 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}에 표시됩니다(Campaign v8 설명서).
+>고급 표현식 편집은 [이 페이지](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}에 표시됩니다(Campaign v8 설명서).
 
 사용 가능한 필드 목록, 함수 목록 및 삽입 단추가 있는 ![식 편집기 대화 상자](assets/dce_popup_visibilitycondition.png)
 
@@ -280,4 +284,4 @@ ht-degree: 0%
 
 삽입되면 개인화 블록 이름이 편집기에 노란색으로 강조 표시됩니다. 개인화가 생성되면 수신자 프로필에 자동으로 조정됩니다.
 
-기본 제공 개인화 블록과 사용자 지정 개인화 블록을 정의하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=ko){target="_blank"}를 참조하세요.
+기본 제공 개인화 블록과 사용자 지정 개인화 블록을 정의하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}를 참조하세요.

@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '376'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # 포크{#fork}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 동일한 워크플로우 내에서 여러 활동을 독립적으로 실행할 수 있도록 포크 활동을 구성하고, 아웃바운드 전환을 AND-join으로 조인하고, 쿼리 결과를 세그먼트화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Fork]** 활동을 사용하여 여러 아웃바운드 전환을 만들고 동일한 워크플로우 내에서 독립적으로 여러 활동을 실행할 수 있습니다.
 

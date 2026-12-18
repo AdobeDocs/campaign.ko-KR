@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 3%
+source-wordcount: '471'
+ht-degree: 2%
 ---
 # SQL 데이터 관리{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 필수 구성 요소를 확인하고, SQL 데이터 관리 활동을 구성하고, 고유한 SQL 스크립트를 작성하여 작업 테이블을 만들고 채울 수 있도록 스크립트 샘플을 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **SQL 데이터 관리** 활동을 사용하면 고유한 SQL 스크립트를 작성하여 작업 테이블을 만들고 채울 수 있습니다.
 

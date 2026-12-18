@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '563'
+source-wordcount: '600'
 ht-degree: 2%
 ---
 # 캠페인 패키지 게시{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 로컬 엔터티에 제공할 캠페인을 게시할 수 있도록 검토자를 할당하고, 다른 검토자를 추가하고, 미리 알림을 사용하여 승인 타임라인을 설정하고, 클라이언트 콘솔을 통해 승인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 중앙 엔터티 운영자는 **[!UICONTROL list of campaign packages]**&#x200B;의 로컬 엔터티에 제공할 캠페인을 게시합니다.
 

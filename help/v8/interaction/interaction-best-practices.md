@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
+source-wordcount: '1302'
 ht-degree: 0%
 ---
 # 상호 작용 모범 사례 {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 자격 규칙 및 제안 테이블에 대한 모범 사례를 따르는 방법과 전자 메일에서 오퍼 공간을 설정하여 문제를 방지하고 성능을 향상시키는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 일반 권장 사항 {#general-recommendations}
 

@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '848'
+source-wordcount: '878'
 ht-degree: 0%
 ---
 # 오퍼 승인 및 활성화{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 라이브 환경에 복제하여 제공할 수 있도록 오퍼 콘텐츠 및 자격을 승인하고, 승인을 추적하고, 오퍼를 게시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 오퍼 컨텐츠가 완료되면 라이브 환경에 복제하여 게재되도록 승인해야 합니다. 승인은 오퍼 콘텐츠 및 해당 자격과 관련이 있습니다.
 

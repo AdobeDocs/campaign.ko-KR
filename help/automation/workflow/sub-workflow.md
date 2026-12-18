@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '546'
 ht-degree: 1%
 ---
 # 하위 워크플로{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 간단한 인터페이스를 사용하면서 복잡한 워크플로를 사용할 수 있도록 Jump 활동을 사용하여 하위 워크플로를 만들고, 기본 워크플로에서 이를 호출하고, 한 번 실행되면 어떻게 되는지 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Sub-workflow]** 활동을 사용하면 다른 워크플로우 실행을 트리거하고 결과를 복구할 수 있습니다. 이 활동을 사용하면 간소화된 인터페이스를 사용하면서도 복잡한 워크플로우를 사용할 수 있습니다.
 
@@ -36,7 +40,7 @@ ht-degree: 1%
 1. 워크플로우 시작 부분에 우선 순위가 1인 **[!UICONTROL Jump (end point)]** 활동을 삽입합니다. &quot;끝점&quot; 유형 점프가 여러 개 있는 경우 Adobe Campaign에서 가장 낮은 숫자의 &quot;끝점&quot; 점프를 사용합니다.
 1. 워크플로우 끝에 우선 순위가 2인 **[!UICONTROL Jump (start point)]** 활동을 삽입합니다. &quot;시작 지점&quot; 유형 점프가 여러 개 있는 경우 Adobe Campaign에서 가장 높은 숫자의 &quot;시작 지점&quot; 점프를 사용합니다.
 
-   ![쿼리와 유니온 주변에서 [이동] (끝점) 1로 시작하고 [이동] (시작점) 2로 끝나는 하위 워크플로 다이어그램입니다.](assets/subworkflow_jumps.png)
+   ![쿼리와 유니온 주변에서 [이동](끝점) 1로 시작하고 [이동](시작점) 2로 끝나는 하위 워크플로 다이어그램입니다.](assets/subworkflow_jumps.png)
 
    >[!NOTE]
    >

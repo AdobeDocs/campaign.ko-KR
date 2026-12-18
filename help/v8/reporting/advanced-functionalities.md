@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 3%
+source-wordcount: '649'
+ht-degree: 2%
 ---
 # 고급 기능{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터를 처리하고, 복잡한 쿼리를 만들고, 보고서에 더 쉽게 액세스할 수 있도록 외부 스크립트를 참조하고, 스크립트 활동을 추가하고, URL 매개 변수를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기술 사용자로서 [일반 속성](properties-of-the-report.md) 외에도 다음과 같은 고급 기능을 활용하여 보고서를 구성할 수 있습니다.
 
@@ -67,7 +71,7 @@ ht-degree: 3%
 
    ![](assets/reporting_custom_js.png)
 
-클라이언트측에서 정상적으로 실행되도록 하려면 참조된 스크립트를 JavaScript에서 작성해야 하며 일반적인 브라우저와 호환되어야 합니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+클라이언트측에서 정상적으로 실행되도록 하려면 참조된 스크립트를 JavaScript에서 작성해야 하며 일반적인 브라우저와 호환되어야 합니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 ### 스크립트 활동 추가 {#script-activity}
 

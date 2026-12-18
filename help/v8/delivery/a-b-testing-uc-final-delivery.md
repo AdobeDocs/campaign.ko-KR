@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '110'
-ht-degree: 5%
+source-wordcount: '144'
+ht-degree: 4%
 ---
 # AB 테스트: 최종 게재 정의 {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** JavaScript 코드 활동을 나머지 배달 활동에 연결하고 준비된 배달을 승인하고 전송을 시작할 수 있도록 워크플로를 완료하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 A/B 테스트 승자를 선택하는 스크립트가 만들어지면 최종 게재의 매개 변수를 정의할 수 있습니다.
 

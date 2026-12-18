@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 5%
+source-wordcount: '546'
+ht-degree: 4%
 ---
 # 기술 워크플로 모니터링 {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 효율성을 개선하고 리소스 오버헤드를 줄일 수 있도록 인스턴스 모니터링 대시보드를 사용하고, 기술 워크플로우를 확인하고, 워크플로우 감독을 설정하고, 모니터링을 계획 및 자동화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기술 워크플로우는 모니터링해야 하며 실패할 경우 작업을 수행해야 합니다.
 

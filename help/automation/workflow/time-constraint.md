@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 3%
+source-wordcount: '155'
+ht-degree: 2%
 ---
 # 시간 제한{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 시간 제한 활동의 시간대를 설정하고 작업 실행을 연기하거나 중단할 수 있도록 해당 시간 제한 활동 외부에서 작업을 다시 시작할지 여부를 선택하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **시간 제한** 활동을 사용하면 작업 실행을 연기하거나 취소할 수 있습니다.
 

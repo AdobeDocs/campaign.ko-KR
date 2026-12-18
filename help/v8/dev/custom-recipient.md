@@ -36,12 +36,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '650'
-ht-degree: 3%
+source-wordcount: '686'
+ht-degree: 2%
 ---
 # 사용자 정의 수신자 테이블 사용{#gs-ac-custom-recipient}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 데이터베이스에 대한 업데이트 스트림, 인스턴스 구성 방법, 적용되는 권장 사항 및 제한 사항을 방지할 수 있도록 사용자 지정 받는 사람 테이블을 사용하는 시기를 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에는 **nmsRecipient**&#x200B;라는 기본 제공 프로필 테이블이 있습니다. 이 테이블에는 쉽게 확장할 수 있는 사전 정의된 필드와 테이블이 여러 개 있습니다. [기본 제공 프로필 테이블](datamodel.md#ootb-profiles)에서 이 테이블에 대해 자세히 알아보세요.
 

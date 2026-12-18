@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 3%
+source-wordcount: '691'
+ht-degree: 2%
 ---
 # 콘텐츠 편집기 인터페이스{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 편집 창, 전역 옵션, 차단 옵션, 콘텐츠 도구 모음을 사용하여 콘텐츠를 보고 수정하고 상태를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 편집 창 {#editing-window}
 

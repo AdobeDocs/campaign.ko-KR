@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # FDA(Federated Data Access){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** FDA 커넥터를 사용하여 Campaign을 외부 데이터베이스에 연결하고, 모범 사례 및 제한 사항을 적용하고, Campaign Cloud 데이터베이스 데이터에 영향을 주지 않고 워크플로우에서 외부 데이터를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 FDA 커넥터(Federated Data Access)를 사용하여 Campaign을 하나 이상의 **외부 데이터베이스**&#x200B;에 연결하고 Campaign Cloud 데이터베이스 데이터에 영향을 주지 않고 저장된 정보를 처리합니다. 그런 다음 Adobe Campaign 데이터의 구조를 변경하지 않고 외부 데이터에 액세스할 수 있습니다.
 
@@ -41,7 +48,7 @@ FDA 커넥터(Federated Data Access)를 사용하여 Campaign을 하나 이상�
 >
 >* [엔터프라이즈(FFDA) 배포](../../v8/architecture/enterprise-deployment.md)의 컨텍스트에서는 Campaign 로컬 데이터베이스와 Snowflake 클라우드 데이터베이스 간의 통신을 관리하는 데 특정 외부 계정을 사용할 수 있습니다. 이 외부 계정은 Adobe에서 설정되었으며 **수정해서는 안 됩니다**.
 >
->* Managed Cloud Services 사용자는 [Adobe에 문의](../start/campaign-faq-comprehensive.md#support)하여 외부 데이터베이스를 Campaign에 연결합니다.
+>* Managed Cloud Services 사용자는 외부 데이터베이스를 Campaign에 연결하려면 [Adobe에 문의](../start/campaign-faq-comprehensive.md#support)하십시오.
 
 
 ## 모범 사례 및 제한 사항

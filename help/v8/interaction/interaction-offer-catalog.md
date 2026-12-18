@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 911096e2-0307-46a8-873c-ee2248b8e3e8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/mEif2EAPpb8XtjHY-eWxEfnRS-zdx5ezYI1Td9JPbG0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -22,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '500'
 ht-degree: 1%
 ---
 # 오퍼 카탈로그 만들기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 더 높은 가중치 오퍼가 없는 경우 수신자가 이 범주에서 하나 이상의 오퍼를 받을 수 있도록 자격 날짜가 포함된 오퍼 범주를 만들고 대체 범주를 추가하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **오퍼 관리자**&#x200B;로서 오퍼 카탈로그를 만들어야 합니다.
 

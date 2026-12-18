@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '834'
 ht-degree: 2%
 ---
 # 목록으로 보고서 보내기{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 매달 PDF 형식의 추적 표시기 보고서를 생성하여 받는 사람 목록으로 보낼 수 있도록 받는 사람 목록, 게재 템플릿 및 워크플로를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 PDF 형식으로 기본 제공되는 월별 **[!UICONTROL Tracking indicators]** 보고서를 생성하는 방법과 이를 수신자 목록으로 보내는 방법을 자세히 설명합니다.
 

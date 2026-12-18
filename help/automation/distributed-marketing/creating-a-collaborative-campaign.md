@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
+source-wordcount: '1189'
 ht-degree: 2%
 ---
 # 공동 캠페인 만들기{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 폼, 캠페인, 대상 승인 또는 간단한 캠페인으로 공동 작업 캠페인을 만들고 로컬 엔터티에서 사용할 수 있는 캠페인을 만들기 위한 캠페인 패키지를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 중앙 엔터티는 **분산 마케팅** 캠페인 템플릿에서 공동 캠페인을 만듭니다. [분산 마케팅 시작](about-distributed-marketing.md)을 참조하세요.
 

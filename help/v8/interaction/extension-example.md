@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # 확장 예제{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 새 특성을 사용하여 nms:interaction 스키마를 확장하고 자격 기준에 사용한 다음 SOAP 호출에서 이를 참조하여 오퍼의 자격 기준을 보강하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 인바운드 연락처(콜 센터 또는 웹 사이트)의 경우 자격 규칙 세트를 사용하여 해당 연락처에 가장 적절한 오퍼를 제안합니다. 오퍼의 자격 조건을 보강하려면 **nms:interaction** 스키마를 확장하세요.
 
@@ -49,4 +53,4 @@ ht-degree: 3%
 
   ![국가 코드 및 마지막으로 방문한 페이지 상호 작용 필드를 기준으로 선택할 수 있는 자격 쿼리 편집기.](assets/s_ncs_configuration_offer_context.png)
 
-* SOAP 호출을 구성할 때는 상호 작용 스키마에 추가된 컨텍스트 정보를 참조하도록 **context** XML 요소를 삽입합니다. 자세한 내용은 [SOAP을 통한 통합(서버측)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"}(Campaign v8 설명서)을 참조하십시오.
+* SOAP 호출을 구성할 때는 상호 작용 스키마에 추가된 컨텍스트 정보를 참조하도록 **context** XML 요소를 삽입합니다. 자세한 내용은 [SOAP을 통한 통합(서버측)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"}(Campaign v8 설명서)을 참조하십시오.

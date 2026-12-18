@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
+source-wordcount: '1018'
 ht-degree: 1%
 ---
 # 새 보고서 만들기{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 템플릿으로 보고서를 만들고, 차트와 활동을 모델링하고, 페이지 표시를 표, 차트, 입력 필드 및 조건에따라 삽입할 수 있도록 페이지를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서를 만들려면 다음 단계를 적용합니다.
 
@@ -143,7 +147,7 @@ ht-degree: 1%
 * 값, 링크, HTML, 이미지 등 **[!UICONTROL Static elements]**.
 * 구성 요소 레이아웃을 제어할 수 있도록 해 주는 **[!UICONTROL Containers]**.
 
-페이지 및 해당 구성 요소의 구성 모드는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
+페이지 및 해당 구성 요소의 구성 모드는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
 
 도구 모음을 사용하여 보고서 페이지에서 컨트롤을 추가하거나 제거하고 해당 순서를 구성할 수 있습니다.
 
@@ -151,7 +155,7 @@ ht-degree: 1%
 
 ### 정적 요소 {#static-elements}
 
-정적 요소를 사용하면 그래픽 요소나 스크립트와 같이 사용자가 상호 작용하지 않는 정보를 보고서에 표시할 수 있습니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+정적 요소를 사용하면 그래픽 요소나 스크립트와 같이 사용자가 상호 작용하지 않는 정보를 보고서에 표시할 수 있습니다. 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 ![](assets/s_advuser_report_page_activity_03.png)
 
@@ -159,7 +163,7 @@ ht-degree: 1%
 
 입력 및 선택 컨트롤을 사용하면 보고서에 표시된 정보를 필터링할 수 있습니다. 이 유형의 필터링을 구현하는 방법에 대한 자세한 내용은 [쿼리의 필터링 옵션](collecting-data-to-analyze.md#filtering-options-in-the-queries)을 참조하세요.
 
-입력 필드 및 선택 필드를 만들고 구성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+입력 필드 및 선택 필드를 만들고 구성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 하나 이상의 입력 컨트롤을 보고서에 통합할 수 있습니다. 이 유형의 컨트롤을 사용하면 입력한 값에 따라 표시되는 정보를 필터링할 수 있습니다.
 

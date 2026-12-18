@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '407'
+source-wordcount: '450'
 ht-degree: 1%
 ---
 # 데이터 추출(파일){#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 출력 파일의 이름을 지정하고, 데이터를 선택하고 집계 함수를 사용하여 열을 추가하고, 외부 파일의 워크플로 테이블에서 데이터를 추출할 수 있도록 파일을 압축하거나 암호화하는 사후 프로세스를 추가하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Data extraction (file)]** 활동을 사용하여 외부 파일의 워크플로 테이블에서 데이터를 추출할 수 있습니다.
 

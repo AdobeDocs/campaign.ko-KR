@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 6%
+source-wordcount: '211'
+ht-degree: 5%
 ---
 # 셀별 오퍼{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 각 세그먼트에 대해 제공할 오퍼를 지정할 수 있도록 오퍼 공간을 선택하고, 필터링 및 제한 규칙을 사용하여 하위 집합을 정의하고, 상호 작용의 각 하위 집합에 대한 오퍼를 선택하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Offers by cell]** 활동을 사용하면 쿼리의 인바운드 모집단을 여러 세그먼트에 분산하고 이러한 각 세그먼트에 대해 제공할 오퍼를 지정할 수 있습니다.
 

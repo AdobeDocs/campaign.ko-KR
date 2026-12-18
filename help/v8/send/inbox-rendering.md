@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 8%
+source-wordcount: '834'
+ht-degree: 7%
 ---
 # 받은 편지함 렌더링{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받은 편지함 렌더링을 사용하고, 리트머스 토큰을 이해하고, 받은 편지함 렌더링 보고서를 읽으면 메시지가 다양한 웹 클라이언트, 웹 메일 및 장치에서 최적의 방식으로 표시되는지 확인할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 ## 받은 편지함 렌더링 정보 {#about-inbox-rendering}
 

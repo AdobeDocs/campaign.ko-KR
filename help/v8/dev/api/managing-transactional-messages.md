@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '784'
 ht-degree: 0%
 ---
 # 트랜잭션 메시지 관리 {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** REST 트랜잭션 메시지 API를 사용하여 트랜잭션 이벤트를 보내고, 요청 헤더와 본문을 설정하고, 이벤트 상태를 확인하여 이벤트의 트리거를 웹 사이트에 통합하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

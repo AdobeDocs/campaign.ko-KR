@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '146'
-ht-degree: 4%
+source-wordcount: '180'
+ht-degree: 3%
 ---
 # 인바운드 SMS{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** SMS 라우팅에 사용할 외부 계정을 선택하고, 외부 계정에서 문자 메시지를 다운로드하고 처리할 수 있도록 스크립트, 일정 및 만료 탭을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **인바운드 SMS** 활동을 통해 외부 계정에서 문자 메시지를 다운로드하고 처리할 수 있습니다.
 

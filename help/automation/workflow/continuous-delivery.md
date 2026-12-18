@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 8%
+source-wordcount: '423'
+ht-degree: 7%
 ---
 # 지속적인 게재{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 연속 게재 작업을 사용하여 기존 게재에 새 수신자를 추가하고, 오류를 처리하고, 매번 새 게재를 만들지 않도록 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **연속 게재** 유형 작업을 사용하면 기존 게재에 새 수신자를 추가할 수 있습니다. 이 게재 유형은 매번 새 게재를 만들 필요가 없습니다. 특히 필요할 때 저볼륨 경고 또는 알림을 보내는 경우 이 모드가 더 효율적입니다.
 
@@ -79,6 +83,6 @@ ht-degree: 8%
 
 이 비디오에서는 증분 쿼리를 사용하여 연속 게재를 구성하는 방법을 보여줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/31881?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/25039?quality=12)
 
-추가 캠페인 사용 방법 비디오를 [여기](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=ko){target="_blank"}에서 사용할 수 있습니다.
+추가 캠페인 사용 방법 비디오를 [여기](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}에서 사용할 수 있습니다.

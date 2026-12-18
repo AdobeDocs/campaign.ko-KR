@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Campaign 컨트롤 패널 {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign Campaign 컨트롤 패널에 액세스하여 이를 사용하여 SFTP를 관리하고, 하위 도메인 및 인증서를 모니터링하며, Adobe에 연결하지 않고 설정을 변경할 수 있도록 인스턴스 설정을 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 컨트롤 패널을 통해 각 인스턴스의 사용법을 추적하고 설정을 관리하여 Adobe Campaign의 제품 관리자로서 작업 효율을 높일 수 있습니다. 컨트롤 패널의 직관적인 인터페이스를 활용하면 주요 자산의 사용을 손쉽게 모니터링할 수 있을 뿐만 아니라 허용 목록에 IP 주소 추가, SFTP 스토리지 모니터링, 키 관리 등의 관리 작업도 수행할 수 있습니다.
 
@@ -81,7 +87,7 @@ Campaign 컨트롤 패널은 [!DNL Adobe CX Enterprise]에서 바로 사용할 �
 
 컨트롤 패널은 인스턴스를 모니터링하고 최적의 성능을 보장하는 데 도움이 되는 몇 가지 기능을 제공합니다. [여기를 클릭하세요](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=ko){target="_blank"}
 
-Campaign v8 관리 클라우드 서비스의 경우 Adobe은 귀하를 대신하여 인프라, 플랫폼 및 소프트웨어 프로세스를 모니터링합니다. [Adobe 관리 모니터링](../start/monitor.md#adobe-cloud-monitoring)에 대해 자세히 알아보세요.
+Campaign v8 Managed Cloud Services의 경우 Adobe은 귀하를 대신하여 인프라, 플랫폼 및 소프트웨어 프로세스를 모니터링합니다. [Adobe 관리 모니터링](../start/monitor.md#adobe-cloud-monitoring)에 대해 자세히 알아보세요.
 
 
 ## 인스턴스 설정

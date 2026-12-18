@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2636'
+source-wordcount: '2662'
 ht-degree: 1%
 ---
 # 승인 프로세스 설정 및 관리 {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 동작이 필요할 때 운영자에게 알릴 수 있도록 승인을 활성화하고, 검토자를 선택하고, 게재를 검토하고 승인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 마케팅 캠페인을 만들고 승인하는 방법 및 담당자는 각 조직마다 다릅니다. 캠페인 승인 프로세스에는 디지털 마케터, 게재 관리자, 콘텐츠 관리자, 파트너나 공급자와 같은 외부 소유자 등 여러 관련자를 조정하는 작업이 포함됩니다.
 

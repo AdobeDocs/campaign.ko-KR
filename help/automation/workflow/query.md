@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1915'
+source-wordcount: '1954'
 ht-degree: 1%
 ---
 # 쿼리{#query}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터베이스의 작업을 제한하고 사용자 환경을 개선할 수 있도록 대상을 선택하고, 데이터를 추가하고, 조인 및 색인에 대한 모범 사례를 적용하는 쿼리를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 쿼리 만들기 {#creating-a-query}
 

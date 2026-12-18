@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 6%
 ---
 # 전반적 보고서 {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고서 탭에서 전역 보고서를 열고, 배달 처리량 및 사용자 활동과 같은 보고서를 읽고, 배달 활동 및 구독을 모니터링할 수 있도록 구독 추적을 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이러한 보고서는 전체 데이터베이스의 데이터 활동과 관련이 있습니다. 보고서 대시보드를 보려면 **[!UICONTROL Reports]** 탭으로 이동하십시오.
 
@@ -74,7 +80,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->[Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html?lang=ko){target="_blank"}을(를) 사용하여 시간당 전송된 게재 수를 모니터링할 수도 있습니다.
+>[Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html){target="_blank"}을(를) 사용하여 시간당 전송된 게재 수를 모니터링할 수도 있습니다.
 >
 >컨트롤 패널은 모든 관리 사용자가 액세스할 수 있습니다. 사용자에게 관리자 권한을 부여하는 단계는 [이 페이지](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=ko#discover-control-panel){target="_blank"}에 자세히 설명되어 있습니다.
 >
@@ -169,7 +175,7 @@ ht-degree: 6%
 
 글로벌 통계 값 테이블에서 각 브라우저 이름을 눌러 해당 사용 통계를 볼 수 있습니다.
 
-![한 브라우저에 대한 통계(기록 곡선, 버전별 분석 차트, 전역 비율 및 상대 비율 포함)를 &#x200B;](assets/browser-report-info.png)
+![한 브라우저에 대한 통계(기록 곡선, 버전별 분석 차트, 전역 비율 및 상대 비율 포함)를 ](assets/browser-report-info.png)
 
 통계는 곡선, 도표 및 값 표의 형태로 제시된다.
 

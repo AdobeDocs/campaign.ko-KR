@@ -18,12 +18,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1005'
+source-wordcount: '1041'
 ht-degree: 4%
 ---
 # 워크플로 구축 {#build-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우를 만들고, 활동을 추가 및 연결하고, 댓글이 있는 활동을 구성하고, 워크플로우를 복제하여 여러 워크플로우에서 활동을 복사하고 붙여넣으면 발생할 수 있는 충돌 및 오류를 방지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 새 워크플로우 만들기 {#create-a-new-workflow}
 

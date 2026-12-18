@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '813'
 ht-degree: 0%
 ---
 # 사용 사례: 워크플로우 관리{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 일시 중지, 중지 또는 오류가 있는 워크플로우를 모니터링하고 감독자에게 메시지를 보낼 수 있도록 JavaScript 쿼리, 테스트 활동 및 게재 템플릿을 사용하여 모니터링 워크플로우를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 &quot;일시 중지됨&quot;, &quot;중지됨&quot; 또는 &quot;오류 있음&quot;인 워크플로 세트의 상태를 모니터링할 수 있는 워크플로 만들기에 대해 자세히 설명합니다.
 

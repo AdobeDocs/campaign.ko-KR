@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # 이메일에 파일 첨부{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받는 사람 각각에 대해 첨부 파일의 내용을 개인화할 수 있도록 첨부 파일 가드레일을 따르고, 로컬 파일을 첨부하고, 계산된 첨부 파일을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 이메일 첨부 파일 정보 {#about-email-attachments}
 
@@ -34,7 +40,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->성능 문제를 방지하려면 이메일당 둘 이상의 첨부 파일을 포함하지 않는 것이 좋습니다. Campaign 옵션 목록에서 권장 임계값을 구성할 수 있습니다. [Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=ko#delivery)를 참조하세요.
+>성능 문제를 방지하려면 이메일당 둘 이상의 첨부 파일을 포함하지 않는 것이 좋습니다. Campaign 옵션 목록에서 권장 임계값을 구성할 수 있습니다. [Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)를 참조하세요.
 
 두 가지 가능한 경우가 있습니다.
 
@@ -51,7 +57,7 @@ ht-degree: 3%
 
 Adobe은 첨부 파일의 크기와 수를 제한하는 것을 권장합니다. 기본적으로 하나의 파일만 전자 메일에 첨부 파일로 추가할 수 있습니다. 이 임계값은 `NmsDelivery_MaxRecommendedAttachments` 옵션에서 구성할 수 있습니다.
 
-[Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=ko#delivery)의 Campaign 옵션 목록에서 자세히 알아보세요.
+[Campaign Classic 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)의 Campaign 옵션 목록에서 자세히 알아보세요.
 
 ## 로컬 파일 첨부 {#attaching-a-local-file}
 

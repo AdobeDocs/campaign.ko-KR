@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
+source-wordcount: '1331'
 ht-degree: 1%
 ---
 # 양식 렌더링{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 렌더링 템플릿을 선택하고, 레이아웃, 머리글 및 바닥글을 사용자 지정하고, 컨트롤 설정을 정의하고, 기존 양식에서 요소를 가져와서 다시 사용할 수 있는 블록의 라이브러리를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 양식 렌더링 템플릿 선택 {#selecting-the-form-rendering-template}
 

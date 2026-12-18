@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Intermediate
 exl-id: c1deb0a1-aeba-4813-b674-a6a164b98b02
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Vg4aM-iHsB0c8MagdCuYkyseUBaN-T252-Lk9P5klB8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '777'
 ht-degree: 1%
 ---
 # 이벤트 처리 {#event-processing}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 트랜잭션 메시지 이벤트를 수집하고, 템플릿에 전송하고, 이벤트 상태를 확인하고, 이벤트를 재생하여 각 대상 받는 사람에게 개인화된 메시지를 배달하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 트랜잭션 메시지의 컨텍스트에서는 외부 정보 시스템에서 이벤트를 생성하여 **[!UICONTROL PushEvent]** 및 **[!UICONTROL PushEvents]** 메서드를 통해 Adobe Campaign으로 전송됩니다. 이러한 메서드는 [이벤트 설명 이해](event-description.md)에 설명되어 있습니다.
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 # 웹 애플리케이션 디자인{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 미리 보기 하위 탭을 사용하여 웹 응용 프로그램을 디자인하는 동안 오류를 확인하고, 차트 및 표를 삽입하고, 개요 형식을 인식하고 양식 형식 웹 응용 프로그램을 편집하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 웹 응용 프로그램은 [웹 양식](about-web-forms.md)과 동일한 원칙에 따라 만들고 관리됩니다.
 

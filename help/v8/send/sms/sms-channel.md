@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1354'
+source-wordcount: '1389'
 ht-degree: 1%
 ---
 # SMS 채널 특성 {#sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS MT, MO 및 SR이 무엇인지, SMS가 전달하는 정보가 무엇인지, SR과 승인을 구별하여 오류를 해결할 수 있도록 텍스트 인코딩과 다중 파트 SMS가 작동하는 방식에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## SMS 유형 {#sms-types}
 

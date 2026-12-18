@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 2%
+source-wordcount: '314'
+ht-degree: 1%
 ---
 # 워크플로 수명 주기 {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 편집 중, 시작 및 완료 상태가 무엇을 의미하는지, 그리고 어떤 활동이 실행되었고 어떤 활동이 진행 중인지 식별할 수 있도록 워크플로 표시를 읽는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우 주기에는 세 가지 주요 단계가 있습니다.
 

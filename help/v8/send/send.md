@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # 이메일 전송 및 모니터링  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지가 올바르게 전송되었는지 확인할 수 있도록 전자 메일 게재를 모니터링하고, Campaign MTA를 이해하고, 전자 메일 피드백 서비스 상태를 따르는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재가 구성되어 전송할 준비가 되면 게재 분석을 실행했는지 확인합니다. [자세히 알아보기](delivery-analysis.md)
 
@@ -92,7 +98,7 @@ Domain Keys Identified Mail(DKIM)는 위조된 발신자 주소(일반적으로 
 
 Adobe Campaign에서 DKIM 이메일 인증 서명은 MTA에 의해 수행됩니다.
 
-DKIM에 대한 자세한 내용은 [Adobe 게재 모범 사례 안내서](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=ko#authentication){target="_blank"}를 참조하세요.
+DKIM에 대한 자세한 내용은 [Adobe 게재 모범 사례 안내서](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html#authentication){target="_blank"}를 참조하세요.
 
 ## 이메일 피드백 서비스 {#email-feedback-service}
 

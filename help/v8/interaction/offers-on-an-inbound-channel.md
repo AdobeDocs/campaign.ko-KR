@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
-ht-degree: 1%
+source-wordcount: '3032'
+ht-degree: 0%
 ---
 # 인바운드 채널에 대한 오퍼{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 익명 방문자에게 오퍼를 제공하고 확인되지 않은 연락처에 대해 익명 환경으로 전환하여 로그온하는 즉시 일반 오퍼와 고객에게 개인화된 오퍼를 표시할 수 있도록 하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 익명 방문자에게 오퍼 제공 {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -47,7 +51,7 @@ Neobank 사이트에서는 페이지를 검색하는 식별되지 않은 방문�
 
 ### 익명 환경 만들기 {#creating-an-anonymous-environment}
 
-[오퍼 환경 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}(Campaign v8 설명서)에 설명된 절차에 따라 **방문자** 차원을 기반으로 익명 환경을 만듭니다.
+[오퍼 환경 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}(Campaign v8 설명서)에 설명된 절차에 따라 **방문자** 차원을 기반으로 익명 환경을 만듭니다.
 
 새 환경이 포함된 트리 구조를 가져옵니다.
 
@@ -147,7 +151,7 @@ Neobank 사이트에서는 페이지를 검색하는 식별되지 않은 방문�
 
 ### 웹 사이트에서 웹 오퍼 공간 구성 {#configure-the-web-offer-space-on-the-website}
 
-방금 구성한 오퍼가 웹 사이트에 표시되도록 하려면 JavaScript 코드를 사이트의 HTML 페이지에 삽입합니다. 이 코드는 상호 작용 엔진을 호출합니다. 자세한 내용은 [인바운드 채널 정보](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"}(Campaign v8 설명서)를 참조하세요.
+방금 구성한 오퍼가 웹 사이트에 표시되도록 하려면 JavaScript 코드를 사이트의 HTML 페이지에 삽입합니다. 이 코드는 상호 작용 엔진을 호출합니다. 자세한 내용은 [인바운드 채널 정보](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"}(Campaign v8 설명서)를 참조하세요.
 
 1. HTML 페이지로 이동하여 이전에 만든 익명 오퍼 공간의 내부 이름과 일치하는 값이 있는 @id 특성을 삽입합니다([익명 오퍼 공간 만들기](#creating-anonymous-offer-spaces) 참조). 앞에 **i_**&#x200B;이(가) 있습니다.
 
@@ -211,7 +215,7 @@ Neobank 회사는 두 개의 다른 타겟에 대한 마케팅 오퍼를 생성�
 
 ### 익명 연락처를 위한 환경 만들기 {#creating-an-environment-for-anonymous-contacts}
 
-1. 게재 매핑 도우미(**방문자** 매핑)를 통해 익명 인바운드 상호 작용을 위한 오퍼 환경을 만듭니다. 자세한 내용은 [오퍼 환경 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}(Campaign v8 설명서)를 참조하세요.
+1. 게재 매핑 도우미(**방문자** 매핑)를 통해 익명 인바운드 상호 작용을 위한 오퍼 환경을 만듭니다. 자세한 내용은 [오퍼 환경 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}(Campaign v8 설명서)를 참조하세요.
 
    ![디자인 트리 및 환경 제공 - 방문자 속성, 들어오는 익명 상호 작용을 위한 환경](assets/offer_env_anonymous_003.png)
 
@@ -290,7 +294,7 @@ Neobank 회사는 두 개의 다른 타겟에 대한 마케팅 오퍼를 생성�
 
 1. **[!UICONTROL Eligibility]** 탭으로 이동하여 이 범주의 첫 번째 오퍼에 적용한 것과 동일한 가중치를 적용하여 오퍼가 웹 사이트에 연속적으로 표시되도록 합니다.
 
-   ![홈 페이지의 가중치가 3인 두 번째 파트너 오퍼의 자격 탭입니다. 첫 번째 &#x200B;](assets/offer_inbound_fallback_example_036.png)
+   ![홈 페이지의 가중치가 3인 두 번째 파트너 오퍼의 자격 탭입니다. 첫 번째 ](assets/offer_inbound_fallback_example_036.png)
 
 1. 각 오퍼에 대한 승인 주기를 실행하여 실행을 시작합니다. 콘텐츠를 승인할 때는 오퍼에 따라 **파트너** 또는 **최상의 오퍼** 오퍼 공간을 활성화하십시오.
 

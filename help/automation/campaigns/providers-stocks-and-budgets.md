@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2211'
 ht-degree: 1%
 ---
 # 공급자, 재고 및 예산{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달과 관련된 비용을 결정하고 관련 재고를 관리할 수 있도록 서비스 공급자와 해당 비용 구조를 만들고, 재고 및 주문 관리를 설정하고, 예산을 계산하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 캠페인 내에서 수행되는 작업에 참여할 서비스 공급자를 정의할 수 있습니다. 서비스 제공자 및 관련 비용 구조에 대한 정보는 기본 보기에서 Adobe Campaign 관리자에 의해 정의됩니다. 서비스 제공자는 게재에서 참조되며, 해당 비용 구조를 통해 해당 게재와 관련된 비용 계산은 물론 해당 주식의 관리를 수행할 수 있습니다.
 

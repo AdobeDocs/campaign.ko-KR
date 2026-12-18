@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '548'
 ht-degree: 1%
 ---
 # Assets에 대한 액세스 구성 {#configuring-access-to-assets}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Experience Cloud 패키지와 통합을 설치하고 Adobe Experience Cloud 라이브러리의 이미지를 삽입할 수 있도록 Adobe Experience Cloud 외부 계정을 구성하는 방법과 AEM Assets을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 Assets 또는 Adobe Experience Manager Assets(AEM Assets) 라이브러리와 통합 기능을 사용하기 위해 Adobe Campaign에서 필요한 구성 단계에 대해 자세히 설명합니다.
 
@@ -69,7 +75,7 @@ Adobe Campaign과 Adobe Experience Cloud에 연결하려면 IMS(Adobe ID 연결 
 
 >[!CAUTION]
 >
->이 기능은 Adobe Experience Manager 6.4부터 사용 중단되었습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html?lang=ko#removed-features)
+>이 기능은 Adobe Experience Manager 6.4부터 사용 중단되었습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html#removed-features)
 
 AEM Assets을 Adobe Campaign과 통합하려면 먼저 Adobe Experience Manager과 Adobe Campaign 간의 통합을 구성해야 합니다. 이 구성은 주로 다음을 필요로 합니다.
 

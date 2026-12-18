@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '424'
 ht-degree: 1%
 ---
 # 스키마 특성{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 클라이언트 콘솔에서 목록 레코드를 정렬할 때 성능을 향상시킬 수 있도록 보기 특성을 설정하고 테이블 및 열의 SQL 이름을 강제로 지정한 다음 인덱싱된 필드를 선언하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기존 테이블을 참조하는 스키마의 특성은 다음과 같습니다.
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1305'
+source-wordcount: '1345'
 ht-degree: 2%
 ---
 # 워크플로 히트맵 {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 인스턴스의 로드를 모니터링하고, 그에 따라 워크플로우를 계획하고, 활동을 느리게 할 수 있는 가장 긴 워크플로우를 찾을 수 있도록 캠페인 관리자로서 워크플로우 HeatMap을 사용자 지정하고 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 워크플로우 HeatMap은 현재 실행 중인 모든 워크플로우를 색상으로 구분된 그래픽으로 표시합니다. **캠페인 관리자**&#x200B;만 사용할 수 있습니다.
 

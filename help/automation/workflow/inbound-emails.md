@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 1%
+source-wordcount: '419'
+ht-degree: 0%
 ---
 # 인바운드 이메일{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** POP3 메일 서버에서 전자 메일 메시지를 다운로드하고 처리할 수 있도록 POP3 서버 매개 변수를 입력하고, 각 메시지의 처리를 스크립팅하고, 일정 및 만료일을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **인바운드 이메일** 활동을 통해 POP3 메일 서버에서 이메일 메시지를 다운로드하고 처리할 수 있습니다.
 

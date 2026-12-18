@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1775'
+source-wordcount: '1815'
 ht-degree: 1%
 ---
 # 쿼리 게재 정보 {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 특정 게재에 대한 클릭 수를 계산하고, 게재를 열었거나 열지 않은 수신자를 찾고, 수신자 동작에 따라 첫 번째 게재를 수행할 수 있도록 행동별로 수신자를 분할하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 특정 게재에 대한 클릭 수 {#number-of-clicks-for-a-specific-delivery}
 

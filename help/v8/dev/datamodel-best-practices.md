@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2783'
+source-wordcount: '2822'
 ht-degree: 4%
 ---
 # 데이터 모델 모범 사례 {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 데이터 모델을 디자인할 때 강력한 기반을 구축할 수 있도록 Adobe Campaign에 보낼 데이터를 결정하고, 식별자 및 링크를 관리하고, 성능 및 큰 테이블 권장 사항을 적용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 문서에서는 Adobe Campaign 데이터 모델을 디자인하는 동안 주요 권장 사항에 대해 간략하게 설명합니다.
 

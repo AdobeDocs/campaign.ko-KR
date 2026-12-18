@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2232'
+source-wordcount: '2272'
 ht-degree: 1%
 ---
 # 로컬 캠페인 만들기{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 로컬 캠페인 템플릿을 만들고, 캠페인 패키지를 만들고, 중앙 엔터티에서 설정하고 구성한 캠페인 템플릿을 사용하여 로컬 커뮤니케이션 요구 사항을 충족할 수 있도록 캠페인을 주문하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 로컬 캠페인은 **특정 실행 일정**&#x200B;을(를) 사용하여 **[!UICONTROL campaign packages]** 목록에서 참조된 템플릿에서 만든 인스턴스입니다. 중앙 엔티티에 의해 설정 및 구성된 캠페인 템플릿을 사용하여 로컬 통신 요구 사항을 충족하는 것이 목표입니다. 로컬 작업을 구현하는 주요 단계는 다음과 같습니다.
 

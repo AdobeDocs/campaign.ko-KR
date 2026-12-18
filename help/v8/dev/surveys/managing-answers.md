@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1205'
 ht-degree: 0%
 ---
 # 답변 관리{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 수집된 답변을 보관된 필드에 저장하고, 원시 답변을 보관하며, 점수를 할당하여 수집된 답변의 원시 복사본을 저장하고 테스트 또는 스크립트에서 점수를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -112,7 +118,7 @@ Adobe Campaign의 모든 웹 양식에 공통되는 표준 저장소 모드(데�
 
 >[!NOTE]
 >
->다른 필드 형식의 경우 구문은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
+>다른 필드 형식의 경우 구문은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}에 자세히 설명되어 있습니다(Campaign v8 설명서).
 
 ### 저장소 설정 {#storage-settings}
 

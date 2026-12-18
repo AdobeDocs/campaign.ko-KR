@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1517'
 ht-degree: 0%
 ---
 # 웹 양식 게시{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 웹 양식의 영향을 모니터링할 수 있도록 양식 데이터를 미리 로드하고, 양식의 수명 주기를 관리하고, 게시하고, 전자 메일을 통해 전달하고, 응답을 기록하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 양식 데이터 미리 로드 {#pre-loading-the-form-data}
 

@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 
 # 파이프라인 옵션 NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 트리거 이름 또는 와일드카드를 사용하여 NmsPipeline_Config 옵션을 설정하고 각 인스턴스에 메시지 복사본을 전달할 수 있도록 각 환경에 고유한 소비자 매개 변수를 할당하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 인증이 작동하면 [!DNL pipelined]에서 이벤트를 검색하고 처리할 수 있습니다. 다른 트리거는 무시하고 Adobe Campaign에서 구성된 트리거만 처리합니다. 트리거는 Analytics에서 생성되어 사전에 파이프라인으로 푸시되었어야 합니다.
 이름과 관계없이 모든 트리거를 catch하는 와일드카드로 옵션을 구성할 수도 있습니다.

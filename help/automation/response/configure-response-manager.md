@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '856'
 ht-degree: 0%
 ---
 # 캠페인 응답 관리자 구성{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** Adobe Campaign 외부에 있는 트랜잭션 표의 특정 특성에 맞게 표준 데이터 모델을 조정할 수 있도록 Campaign 응답 관리자에 대한 스키마를 구성하고 지표를 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션은 응답 관리 구성을 담당하는 사람을 위한 것입니다. 스키마 확장, 워크플로우 정의 및 SQL 프로그래밍에 대한 특정 지식이 있다고 가정합니다.
 

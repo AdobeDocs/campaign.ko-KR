@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 0%
 ---
 # 보고서의 컨텍스트 사용{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다른 쿼리를 미리 사용하지 않고 보고서에 표시할 데이터를 선택할 수 있도록 표 및 차트에서 직접 데이터를 필터링하고 보고서 컨텍스트의 데이터를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터를 **[!UICONTROL tables]** 또는 **[!UICONTROL charts]** 형식으로 나타내려면 새 쿼리([데이터에 대한 직접 필터 정의](#defining-a-direct-filter-on-data) 참조) 또는 보고서 컨텍스트([컨텍스트 데이터 사용](#using-context-data) 참조), 두 원본에서 가져올 수 있습니다.
 
@@ -55,7 +59,7 @@ ht-degree: 0%
 
 다음 예제에서는 프랑스에 거주하고 해당 연도 동안 구매한 수신자 프로필만 차트에 표시하도록 하려고 합니다.
 
-이 필터를 정의하려면 차트에 페이지를 배치한 다음 편집합니다. **[!UICONTROL Filter data]** 링크를 클릭하고 표시할 데이터와 일치하는 필터를 만듭니다. Adobe Campaign에서 쿼리를 작성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}(Campaign v8 설명서)을 참조하십시오.
+이 필터를 정의하려면 차트에 페이지를 배치한 다음 편집합니다. **[!UICONTROL Filter data]** 링크를 클릭하고 표시할 데이터와 일치하는 필터를 만듭니다. Adobe Campaign에서 쿼리를 작성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}(Campaign v8 설명서)을 참조하십시오.
 
 ![](assets/s_ncs_advuser_report_wizard_029.png)
 

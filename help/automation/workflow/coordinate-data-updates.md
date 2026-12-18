@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '395'
 ht-degree: 3%
 ---
 # 데이터 업데이트 조정{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다른 업데이트 작업을 실행하기 전에 업데이트 프로세스가 종료되었는지 확인할 수 있도록 스케줄러, 테스트 활동 및 인스턴스 변수를 사용하여 워크플로우를 빌드하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 워크플로우의 여러 실행을 사용할 때 수반되는 업데이트를 관리할 수 있는 워크플로우 만들기에 대해 자세히 설명합니다.
 

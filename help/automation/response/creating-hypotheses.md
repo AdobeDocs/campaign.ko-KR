@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 가설 만들기{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 게재에 대한 가설을 만들고, 게재가 전송되면 자동으로 시작되도록 캠페인 게재에서 가설을 참조하고, 오퍼에 대한 가설을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 가설을 생성/캠페인 오퍼 또는 게재에 연결하는 다양한 가능성이 있습니다.
 
@@ -173,7 +177,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >자세한 내용은 관련 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=ko#add-a-control-group){target="_blank"}를 참조하십시오.
+   >자세한 내용은 관련 [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html#add-a-control-group){target="_blank"}를 참조하십시오.
 
 1. **[!UICONTROL Direct mail delivery]**&#x200B;을(를) 열고 **[!UICONTROL Delivery measurement]** 아이콘을 클릭한 다음 **[!UICONTROL Add]**&#x200B;을(를) 클릭합니다.
 
@@ -195,7 +199,7 @@ ht-degree: 2%
 
    ![캠페인 측정 섹션, 측정 가설 탭, 게재 구매 가설 나열](assets/response_hypothesis_delivery_example_008.png)
 
-1. 타겟팅 워크플로우를 시작하고 캠페인이 완료될 때까지 필요한 검사를 실행합니다. [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html?lang=ko#start-a-delivery){target=_blank}를 참조하세요.
+1. 타겟팅 워크플로우를 시작하고 캠페인이 완료될 때까지 필요한 검사를 실행합니다. [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html#start-a-delivery){target=_blank}를 참조하세요.
 
    DM 게재가 진행 중이며 상태, 대상 모집단 및 증명이 포함된 ![Campaign 대시보드](assets/response_hypothesis_delivery_example_009.png)
 

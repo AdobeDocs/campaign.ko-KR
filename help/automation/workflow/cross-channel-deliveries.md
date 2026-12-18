@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
+source-wordcount: '378'
 ht-degree: 2%
 ---
 # 크로스 채널 게재{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 수신자가 한 번에 너무 많은 게재를 받지 않도록 쿼리 활동을 사용하여 수신자를 타겟팅하고, 분할 활동으로 나누고, 대기 활동을 사용하여 게재를 선택하는 캠페인 워크플로우를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 크로스 채널 게재는 [캠페인 워크플로우](campaign-workflows.md) 활동의 **[!UICONTROL Deliveries]** 탭에서 사용할 수 있습니다.
 

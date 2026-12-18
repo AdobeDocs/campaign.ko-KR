@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2288'
+source-wordcount: '2314'
 ht-degree: 2%
 ---
 # 워크플로 실행 모니터링 {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스의 기하급수적인 증가를 방지하기 위해 진행률을 표시하고, 로그를 읽고, 오류를 처리하고, 동시 실행을 방지하고, 오래된 데이터를 삭제하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 워크플로우 실행을 모니터링하는 방법에 대해 설명합니다.
 

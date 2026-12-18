@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
+source-wordcount: '383'
 ht-degree: 2%
 ---
 # Campaign API 스테이징 메커니즘
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 엔터프라이즈(FFDA) 배포에서 수집 API를 로컬 데이터베이스로 리디렉션하여 성능을 개선할 수 있도록 사용자 지정 스키마를 만들고, 스테이징 메커니즘을 사용하도록 설정하고, 데이터베이스 구조를 업데이트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [엔터프라이즈(FFDA) 배포](enterprise-deployment.md)의 컨텍스트에서는 성능(대기 시간 및 동시성)과 관련하여 단일 호출을 폭파하지 않는 것이 좋습니다. 매우 적은 볼륨을 보내는 경우가 아니면 일괄 처리 작업 **을(를) 사용해야 합니다**. 성능을 개선하기 위해 수집 API는 로컬 데이터베이스로 리디렉션됩니다.
 

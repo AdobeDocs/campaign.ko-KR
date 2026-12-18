@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
+source-wordcount: '298'
 ht-degree: 1%
 ---
 # 게재 개요{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 개요 및 계획된 연락 날짜를 선택하고, 유형화 규칙을 추가하고, 현재 캠페인의 게재 개요에서 참조된 오퍼를 제공할 수 있도록 오퍼 엔진을 호출하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **게재 개요**&#x200B;를 사용하면 캠페인 워크플로우에서 개요를 사용할 수 있습니다. 그 윤곽은 미리 캠페인에서 만들어졌을 것이다.
 
