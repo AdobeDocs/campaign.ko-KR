@@ -596,7 +596,7 @@ HTML 출력 문서에 입력된 이미지는 절대 또는 상대 참조로 참�
 
 >[!NOTE]
 >
->**[!UICONTROL Public resources]** 및 구성 및 사용 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}을 참조하세요.
+>**[!UICONTROL Public resources]** 및 구성 및 사용 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}을 참조하세요.
 
 ## 날짜 표시 {#date-display}
 

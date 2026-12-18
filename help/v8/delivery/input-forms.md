@@ -111,7 +111,7 @@ XPath는 XML 문서의 트리에서 노드를 찾을 수 있는 구문입니다.
 
 서로 상대적인 컨트롤 배열은 HTML 테이블에 사용된 배열과 비슷하며, 컨트롤을 여러 열로 나누거나, 요소를 인터레이싱하거나, 사용 가능한 공간을 지정할 수 있습니다. 그러나 형식을 지정하면 비율의 분포만 인증된다는 점을 유념하십시오. 객체에 대해 고정된 치수를 지정할 수 없습니다.
 
-자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 ## 목록 유형 컨트롤 {#list-type-controls}
 
@@ -220,7 +220,7 @@ XPath는 XML 문서의 트리에서 노드를 찾을 수 있는 구문입니다.
 
 컨테이너를 사용하여 컨트롤 집합을 그룹화할 수 있습니다. **`<container>`** 요소를 통해 존재합니다. 이 컨트롤은 이미 여러 열의 컨트롤 서식을 지정하는 데 사용되었으며 탭 목록의 컨트롤에도 사용되었습니다.
 
-컨테이너 및 입력 양식에서 컨테이너를 사용하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+컨테이너 및 입력 양식에서 컨테이너를 사용하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 ## 양식 편집 {#editing-forms}
 
