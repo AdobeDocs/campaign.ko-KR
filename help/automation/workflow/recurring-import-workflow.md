@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1219'
 ht-degree: 0%
 ---
 # 가져오기 반복 워크플로 설정 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터 로드, 데이터 보강, 분할, 중복 제거 및 업데이트 활동을 사용하여 워크플로 템플릿을 설정하여 동일한 구조의 파일을 정기적으로 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 구조가 같은 파일을 정기적으로 가져오려면 워크플로우 템플릿을 사용하는 것이 좋습니다.
 
@@ -61,7 +65,7 @@ ht-degree: 0%
 
    * **[!UICONTROL Name of the file to load]** 섹션에서 **[!UICONTROL Upload a file from the local machine]**&#x200B;을(를) 선택하고 필드를 비워 둡니다. 이 템플릿에서 새 워크플로우를 만들 때마다 정의된 구조에 해당하는 한 원하는 파일을 여기에서 지정할 수 있습니다.
 
-     옵션을 사용할 수 있지만 그에 따라 템플릿을 수정해야 합니다. 예를 들어 **[!UICONTROL Specified in the transition]**&#x200B;을(를) 선택하는 경우 FTP/SFTP 서버에서 가져올 파일을 검색하기 전에 **[!UICONTROL File Transfer]** 활동을 추가할 수 있습니다. S3 또는 SFTP 연결을 통해 Adobe Real-time Customer Data Platform을 사용하여 세그먼트 데이터를 Adobe Campaign으로 가져올 수도 있습니다. 자세한 내용은 [Adobe Experience Platform 설명서](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ko){target="_blank"}를 참조하세요.
+     옵션을 사용할 수 있지만 그에 따라 템플릿을 수정해야 합니다. 예를 들어 **[!UICONTROL Specified in the transition]**&#x200B;을(를) 선택하는 경우 FTP/SFTP 서버에서 가져올 파일을 검색하기 전에 **[!UICONTROL File Transfer]** 활동을 추가할 수 있습니다. S3 또는 SFTP 연결을 통해 Adobe Real-time Customer Data Platform을 사용하여 세그먼트 데이터를 Adobe Campaign으로 가져올 수도 있습니다. 자세한 내용은 [Adobe Experience Platform 설명서](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}를 참조하세요.
 
      ![샘플 파일 미리 보기 및 선택한 로컬 컴퓨터에서 파일 업로드를 사용하여 데이터 로드(파일) 작업을 수행합니다.](assets/import_template_example1.png)
 

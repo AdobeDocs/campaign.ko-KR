@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '831'
+source-wordcount: '870'
 ht-degree: 1%
 ---
 # 아웃바운드 채널에 대한 오퍼{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 전자 메일 게재에 오퍼 제안을 삽입하고, 선택한 수신자가 받을 것으로 미리 보고, 오퍼당 제안에 대한 자세한 분류를 볼 수 있도록 오퍼 시뮬레이션을 실행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 이메일 오퍼 게재 {#email-offer-delivery}
 

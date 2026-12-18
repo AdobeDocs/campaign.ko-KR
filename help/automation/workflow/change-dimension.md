@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
+source-wordcount: '627'
 ht-degree: 0%
 ---
 # 차원 변경{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상을 만들 때 대상의 축을 이동할 수 있도록 새 타깃팅 차원을 선택하고, 중복 처리 방법을 구성하고, 결과 탭에서 데이터를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 대상을 만드는 동안 **[!UICONTROL Change dimension]** 활동을 사용하여 타깃팅 차원을 변경합니다. 이 활동은 데이터 템플릿과 입력 차원에 따라 축을 전환합니다. 예를 들어 &quot;계약&quot; 차원에서 &quot;클라이언트&quot; 차원으로 전환합니다.
 
