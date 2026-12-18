@@ -5,6 +5,7 @@ feature: Configuration
 role: Developer
 level: Intermediate, Experienced
 exl-id: fc64f3ca-67f1-47b7-b154-9c9dd044192c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/1UBvvvkN-05BqOe4aOMpYFtKEMp0Yf-q9ECtbtmHzb0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
+source-wordcount: '184'
 ht-degree: 0%
 ---
 # 데이터베이스 구조 업데이트 {#updating-the-database-structure}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스 업데이트 마법사를 시작하고, SQL 업데이트 스크립트를 검토하고, 스키마에 수정 사항을 적용할 수 있도록 업데이트를 시작하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 스키마에 대한 수정 사항을 적용하려면 데이터베이스 업데이트 마법사를 시작합니다. 이 도우미는 **[!UICONTROL Tools > Advanced > Update database structure]**&#x200B;을(를) 통해 액세스할 수 있습니다. 데이터베이스의 물리적 구조가 논리적 설명과 일치하는지 확인하고 SQL 업데이트 스크립트를 실행합니다.
 

@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
+source-wordcount: '237'
 ht-degree: 1%
 ---
 # 오퍼 템플릿 관리{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 오퍼 템플릿을 만들고 기존 템플릿을 복제하여 오퍼를 만들 때 템플릿을 제공하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 오퍼 템플릿은 Adobe Campaign에서 즉시 제공됩니다. 오퍼를 만들거나, 복제하거나, 필요에 맞게 구성을 조정한 후 사용할 수 있습니다. 자신만의 템플릿을 만들 수도 있습니다. 템플릿 오퍼는 **리소스** > **템플릿** > **오퍼 템플릿** 폴더에 저장됩니다.
 

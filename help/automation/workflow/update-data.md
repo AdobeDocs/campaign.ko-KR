@@ -22,14 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1035'
 ht-degree: 6%
 ---
 # 데이터 업데이트{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 작업 유형을 선택하고, 데이터베이스에서 레코드를 식별하고, 데이터베이스 필드를 일괄 업데이트할 필드를 선택하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **데이터 업데이트** 유형 활동은 데이터베이스의 필드를 일괄 업데이트합니다.
 

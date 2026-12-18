@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 6%
 ---
 # 전반적 보고서 {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고서 탭에서 전역 보고서를 열고, 배달 처리량 및 사용자 활동과 같은 보고서를 읽고, 배달 활동 및 구독을 모니터링할 수 있도록 구독 추적을 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이러한 보고서는 전체 데이터베이스의 데이터 활동과 관련이 있습니다. 보고서 대시보드를 보려면 **[!UICONTROL Reports]** 탭으로 이동하십시오.
 

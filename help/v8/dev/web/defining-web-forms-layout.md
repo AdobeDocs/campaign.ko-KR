@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '737'
 ht-degree: 1%
 ---
 # 웹 양식 레이아웃 정의{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 컨테이너를 만들고, 열과 셀에 필드를 배치하고, 페이지의 필드를 조합하고 레이아웃을 구성할 수 있도록 레이블의 위치를 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 컨테이너 만들기 {#creating-containers}
 

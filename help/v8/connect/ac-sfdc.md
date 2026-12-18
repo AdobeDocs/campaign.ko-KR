@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '433'
 ht-degree: 2%
 ---
 # Campaign 및 SFDC 작업{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Salesforce 데이터를 Adobe Campaign으로 가져오고 내보낼 수 있도록 Salesforce 외부 계정을 만들고, 동기화할 테이블을 선택하고, 열거형을 동기화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign v8을 **Salesforce.com**&#x200B;에 연결하도록 Campaign CRM 커넥터를 구성하는 방법을 알아봅니다.
 

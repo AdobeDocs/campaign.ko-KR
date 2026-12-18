@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
+source-wordcount: '496'
 ht-degree: 2%
 ---
 # 보고서의 속성{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 필요에 맞게 보고서를 구성할 수 있도록 일반 속성을 편집하고, 액세스를 제어하고, 보고서를 번역하고, HTML 렌더링 및 오류 페이지를 개인화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 필요에 따라 보고서를 완전히 개인화하고 구성할 수 있습니다. 이렇게 하려면 속성을 편집합니다. 보고서 속성은 활동 시퀀스 차트 위에 있는 **[!UICONTROL Properties]** 단추를 통해 액세스할 수 있습니다.
 

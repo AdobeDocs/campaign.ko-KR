@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '709'
+source-wordcount: '749'
 ht-degree: 0%
 ---
 # 파일 전송{#file-transfer}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Azure Blob 저장소, S3, FTP 또는 SFTP를 사용하여 서버에서 파일을 받거나 보낼 수 있도록 파일 전송 활동을 통해 파일을 다운로드, 업로드, 테스트 및 나열하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **파일 전송** 활동을 사용하면 파일을 받거나 보내고, 파일의 존재 여부를 테스트하거나, 서버에 있는 파일을 나열할 수 있습니다. 사용된 프로토콜은 Azure Blob Storage, Amazon Simple Storage Service(S3), FTP 또는 SFTP입니다.
 S3, Azure Blob Storage 또는 SFTP 연결을 통해 Adobe Real-time Customer Data Platform을 사용하여 세그먼트 데이터를 Adobe Campaign으로 가져올 수도 있습니다. 자세한 정보는 이 [설명서](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ko){target="_blank"}를 참조하세요.

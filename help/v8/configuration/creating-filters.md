@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 4%
+source-wordcount: '130'
+ht-degree: 3%
 ---
 # 필터 만들기{#creating-filters}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받는 사람의 세그먼트와 동일한 기능을 가진 대상 선택 창에서 사용할 수 있도록 새 받는 사람 테이블에 대해 미리 정의된 필터를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign과 함께 제공되는 기본 제공 수신자 테이블과 마찬가지로 새 수신자 테이블은 사전 정의된 필터 배치를 받을 수 있습니다.
 

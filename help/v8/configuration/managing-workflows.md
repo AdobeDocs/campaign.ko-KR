@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 4%
+source-wordcount: '173'
+ht-degree: 3%
 ---
 # 워크플로 관리{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 템플릿을 기반으로 새 워크플로에서 사용되는 모든 활동이 추가 수동 구성 없이 사용자 지정 테이블을 사용하도록 사용자 지정 받는 사람 테이블을 기반으로 워크플로 템플릿을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기본적으로 새 워크플로는 사전 구성된 워크플로 템플릿을 기반으로 하며 받는 사람 테이블(nms:recipient)을 기반으로 합니다. **Nms_DefaultRcpSchema** 옵션([인터페이스 구성](configuring-the-interface.md) 섹션 참조)에서 참조된 수신자의 사용자 지정 테이블을 기반으로 수신자를 자동으로 만들려면 새 워크플로 템플릿을 만들어야 합니다.
 

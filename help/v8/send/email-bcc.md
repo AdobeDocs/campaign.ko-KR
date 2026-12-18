@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # BCC 주소로 메시지 사본 보내기 {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 템플릿에서 전자 메일 BCC를 사용하도록 설정하는 방법을 알아보고 가드레일을 따라 외부 시스템에서 전자 메일 복사본을 처리하고 보관할 수 있도록 BCC 주소에 보관합니다.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]

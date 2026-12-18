@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '536'
 ht-degree: 4%
 ---
 # Campaign-AEM 통합 구성{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** AEM 통합 패키지를 설치하고, 외부 계정을 구성하고, AEM 리소스를 필터링하여 Adobe Campaign에서 사용하도록 특별히 설계된 Experience Manager 콘텐츠를 검색하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## Adobe Campaign의 구성 단계 {#configuring-in-adobe-campaign}
 

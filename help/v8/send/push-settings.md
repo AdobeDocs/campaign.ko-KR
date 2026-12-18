@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1890'
+source-wordcount: '1927'
 ht-degree: 5%
 ---
 # 푸시 알림 채널 구성 {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용 권한을 설정하고, 모바일 태그 속성을 설정하고, Campaign에서 모바일 서비스를 구성하고, Adobe Campaign에서 푸시 알림을 전송할 수 있도록 Adobe Campaign 확장을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하여 푸시 알림을 전송하려면 먼저 이 페이지에 설명된 대로 환경 및 앱을 구성해야 합니다. Adobe Campaign에서 푸시 알림을 전송하는 채널은 모바일 앱 채널입니다.
 

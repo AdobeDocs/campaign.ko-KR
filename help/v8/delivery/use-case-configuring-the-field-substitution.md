@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '498'
 ht-degree: 7%
 ---
 # 활용 사례: 필드 대체 구성{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 게재를 만들 때 시간을 절약하기 위해 데이터 스키마를 편집하고 개인화를 설정하여 시드 주소에 대한 무작위 필드 대체를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 무작위 필드 대체를 사용하면 사용자가 게재에서 이 값을 사용할 때 비어 있는 시드 주소(예: 이름, 구/군/시 등)에 수신자 목록의 값을 지정할 수 있습니다.
 

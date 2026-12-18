@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '968'
+source-wordcount: '1007'
 ht-degree: 5%
 ---
 # DM 게재 만들기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 모집단에 메시지를 배달할 공급자와 추출 파일을 공유할 수 있도록 DM 게재를 만들고, 대상 및 파일 콘텐츠를 정의하고, 유효성을 검사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 DM 게재는 대상 모집단에서 데이터를 포함하는 추출 파일을 생성할 수 있습니다. 그런 다음 이 파일을 대상 모집단에 메시지를 전달할 공급자와 공유할 수 있습니다.
 

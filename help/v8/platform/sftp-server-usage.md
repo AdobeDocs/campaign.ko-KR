@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1068'
-ht-degree: 14%
+source-wordcount: '1106'
+ht-degree: 13%
 ---
 # SFTP 서버 모범 사례 및 문제 해결 {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SFTP 서버 권장 사항을 적용하는 방법을 알아보고, 저장소 모범 사례를 따라 후속 업로드 시 파일이 잘리지 않도록 하고, 외부 SFTP 서버의 경로를 지정하고, Adobe 호스팅 SFTP 서버와의 연결 문제를 해결합니다.
+
+>[!ENDSHADEBOX]
 
 ## SFTP 서버 글로벌 권장 사항 {#global-recommendations}
 

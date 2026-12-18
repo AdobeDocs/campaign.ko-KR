@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '435'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # PI 보기 제한{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 스키마 필드에 accessibleIf 특성을 적용하고 로그 테이블을 보호하여 마케팅 사용자로부터 받는 사람 개인 정보를 숨기고 데이터가 잘못 사용되지 않도록 하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 개요 {#overview}
 

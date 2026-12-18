@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '317'
 ht-degree: 0%
 ---
 # 집계 계산 수행 {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터의 개수 및 그룹화를 정의하여 데이터를 추출하고 조건에 따라 필터링하고 결과를 미리 보기하여 성별과 같은 필드에 따라 수신자를 카운트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 성별에 따라 런던에 거주하는 수신자 수를 세려고 합니다.
 

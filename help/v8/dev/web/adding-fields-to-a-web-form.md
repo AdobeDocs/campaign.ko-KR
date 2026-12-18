@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
+source-wordcount: '3171'
 ht-degree: 0%
 ---
 # 웹 양식에 필드 추가{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 사용자가 정보를 입력하고 옵션을 선택할 수 있도록 입력 필드, 드롭다운 목록, 확인란, 라디오 단추, 그리드 및 캡처를 웹 양식에 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 웹 양식에서 필드를 사용하면 사용자가 정보를 입력하고 옵션을 선택할 수 있습니다. 웹 양식은 입력 필드, 선택 필드, 정적 및 고급 콘텐츠(captcha, 구독 등)를 제공할 수 있습니다.
 

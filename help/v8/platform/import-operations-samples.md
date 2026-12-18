@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1001'
+source-wordcount: '1042'
 ht-degree: 1%
 ---
 # 일반 가져오기 샘플 {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 받는 사람 목록을 가져오고, 텍스트 파일에서 새 레코드를 가져오고, 데이터베이스 또는 텍스트 파일의 값에 우선 순위를 부여할 수 있도록 레코드를 업데이트, 삽입 또는 보강하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 수신자 목록에서 가져오기 {#example--import-from-a-list-of-recipients}
 

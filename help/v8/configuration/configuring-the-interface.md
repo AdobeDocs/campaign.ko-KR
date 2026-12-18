@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # 인터페이스 구성{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 인터페이스에서 새 수신자 테이블의 데이터를 보고 편집할 수 있도록 Nms_DefaultRcpSchema 변수를 변경하고, 새 양식을 만들고, 새 폴더 유형을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 인터페이스에서 새 수신자 테이블을 보고 대화 상자를 표시하려면 다음 단계를 적용합니다.
 

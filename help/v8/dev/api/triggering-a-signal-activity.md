@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # 신호 활동 트리거 {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 자동화를 외부 시스템과 쉽게 통합할 수 있도록 소스 및 매개 변수 특성을 사용하여 트리거 URL 및 POST 요청을 검색하는 GET 요청을 수행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard 워크플로에서는 하나 이상의 **외부 신호** 활동이 있을 수 있습니다. 이러한 활동은 트리거되기를 기다리는 &#39;리스너&#39;입니다.
 

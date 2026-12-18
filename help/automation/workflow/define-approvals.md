@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
+source-wordcount: '922'
 ht-degree: 2%
 ---
 # 승인 정의 {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 전자 메일 또는 콘솔에서 승인에 응답하고, 운영자 그룹을 할당하고, 만료일을 설정하여 운영자가 워크플로우를 관리하는 결정을 내리거나 워크플로우의 지속적인 실행을 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 승인을 사용하면 운영자가 워크플로를 관리하는 결정을 하거나 워크플로의 지속적인 실행을 확인할 수 있습니다.
 

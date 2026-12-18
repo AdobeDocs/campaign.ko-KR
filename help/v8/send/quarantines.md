@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1456'
 ht-degree: 4%
 ---
 # 격리 {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지:**&#x200B;인터넷 액세스 공급자가 차단 목록에 추가하다에 추가되지 않도록 차단 목록, 전자 메일, 휴대폰 또는 장치가 격리되는 이유, 격리된 주소에 액세스하고 제거하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 온라인 채널(이메일, SMS, 푸시 알림)에 대해 격리된 주소 목록을 관리합니다. 일부 인터넷 액세스 공급자는 잘못된 주소의 비율이 너무 높은 경우 이메일을 자동으로 스팸으로 간주합니다. 따라서 이러한 공급자에 의해 차단 목록에 추가하다에 추가되는 것을 피할 수 있습니다. 또한 격리를 통해 잘못된 전화번호를 게재에서 제외하면 SMS를 보내는 비용을 줄이는 데 도움이 됩니다.
 

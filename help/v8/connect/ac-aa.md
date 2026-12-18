@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1833'
-ht-degree: 44%
+source-wordcount: '1873'
+ht-degree: 43%
 ---
 # Campaign 및 Adobe Analytics 작업 {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고서 세트, 전환 변수, 성공 이벤트 및 Adobe Analytics의 분류 세트를 만든 다음 이메일 캠페인 지표와 특성을 Adobe Analytics에 보낼 수 있도록 Campaign 외부 계정을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign과 Analytics를 통합하도록 Adobe Analytics을 구성할 수 있습니다.
 

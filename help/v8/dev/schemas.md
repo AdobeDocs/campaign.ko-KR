@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1410'
 ht-degree: 5%
 ---
 # 스키마 작업{#gs-ac-schemas}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 스키마를 식별하고, 열거형, 키, 특성 및 링크를 정의하고, 데이터 개체가 기본 데이터베이스 테이블에 연결되어 있는 방식을 정의할 수 있도록 데이터베이스 구조를 업데이트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 애플리케이션에 포함된 데이터의 물리적 및 논리적 구조는 XML에 설명되어 있습니다. **schema**&#x200B;이라고 하는 Adobe Campaign 관련 문법을 따릅니다.
 

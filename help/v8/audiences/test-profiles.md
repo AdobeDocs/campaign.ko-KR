@@ -5,6 +5,7 @@ feature: Audiences, Profiles, Seed Address, Proofs
 role: User
 level: Beginner
 exl-id: 878b5963-100c-4dd7-97a0-c59a62c493b1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/nyvDFDlFE4SS0MQrYlynmBvDcOQHL8U6Bed606p6mpE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -42,12 +43,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '920'
+source-wordcount: '955'
 ht-degree: 2%
 ---
 # 테스트 프로필 만들기 및 관리 {#create-test-profiles}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 시드 주소 및 시드 주소 템플릿을 만들고 게재 및 캠페인에 추가하여 게재를 보내기 전에 개인화 및 렌더링을 미리 보고 테스트할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 시드 주소란? {#gs-seeds}
 

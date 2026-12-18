@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
+source-wordcount: '935'
 ht-degree: 3%
 ---
 # 입력 양식{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 해당 데이터 형식에 맞게 자동으로 조정되고 스키마에 정의된 레이블을 사용하는 편집 컨트롤을 가져올 수 있도록 입력 양식을 구성하는 방법을 알아보고, 형식을 지정하고 목록 형식 컨트롤 및 컨테이너를 사용합니다.
+
+>[!ENDSHADEBOX]
 
 다음은 Adobe Campaign의 입력 양식 사용에 대한 몇 가지 일반 원칙입니다.
 

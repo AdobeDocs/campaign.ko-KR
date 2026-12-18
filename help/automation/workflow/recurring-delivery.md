@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '292'
-ht-degree: 10%
+source-wordcount: '333'
+ht-degree: 9%
 ---
 # 반복 게재{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 게재 템플릿에서 반복 게재 활동을 구성하는 방법을 알아보고, 실행될 때마다 새 게재 인스턴스를 만들고, 추가 인스턴스가 만들어지지 않도록 캠페인을 취소하거나 워크플로우를 중지합니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Recurring delivery]** 활동을 사용하면 캠페인에 관련된 게재 템플릿 발생을 구성할 수 있습니다.
 

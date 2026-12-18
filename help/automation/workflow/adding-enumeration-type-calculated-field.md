@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 # 열거형 유형 계산 필드 추가 {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 쿼리 결과를 읽기 쉽게 만들 수 있도록 Enumerations 형식 계산 필드를 쿼리에 추가하고 누락된 열거형 값을 경고 또는 오류로 처리하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 여기서는 **[!UICONTROL Enumerations]** 유형의 계산된 필드가 있는 쿼리를 만듭니다. 이 필드는 데이터 미리 보기 창에서 추가 열을 생성합니다. 이 열은 각 수신자에 대한 결과로 반환되는 숫자 값(0, 1 및 2)을 지정합니다. 새 열의 각 값에 성별이 할당됩니다. 값이 &quot;0&quot;인 경우 &quot;남성&quot;이 &quot;1&quot;이면 &quot;여성&quot;, &quot;2&quot;이면 &quot;여성&quot; 또는 &quot;표시되지 않음&quot;.
 

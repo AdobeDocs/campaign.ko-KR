@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 3%
+source-wordcount: '443'
+ht-degree: 2%
 ---
 # 증분 쿼리{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 이미 타겟팅된 사람을 제외하면서 기준에 따라 정기적으로 대상을 선택할 수 있도록 증분 쿼리를 예약하고 해당 기록을 일 단위로 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 증분 쿼리를 사용하면 이 기준에 이미 타겟팅된 사람은 제외하면서 기준에 따라 정기적으로 타겟을 선택할 수 있습니다.
 

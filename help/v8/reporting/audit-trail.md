@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # 감사 추적{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 감사 추적에 액세스하고 엔터티에 대해 마지막으로 수정한 내용을 확인하고 특정 작업에 대해 활성화 또는 비활성화하여 데이터베이스의 공간을 절약하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign의 **[!UICONTROL Audit trail]** 기능은 인스턴스 내의 중요한 엔터티에 대한 모든 수정 사항의 세부 레코드를 제공합니다. 이는 일반적으로 인스턴스의 원활한 작업에 상당한 영향을 줍니다. 실시간 로그로 작동하면서 작업 및 이벤트가 발생할 때의 자세한 목록을 캡처합니다.
 

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 8%
+source-wordcount: '214'
+ht-degree: 7%
 ---
 # AB 테스트: 모집단 샘플 구성 {#step-2--configuring-population-samples}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Query and Split 활동을 구성하고, 무작위 샘플링을 사용하여 모집단 A와 B를 만들고, 각 게재의 모집단 일부만 대상으로 지정할 수 있도록 나머지 모집단을 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 쿼리 활동 구성 {#configuring-the-query-activity}
 

@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 0%
 ---
 # Campaign 및 Adobe Experience Manager 작업 {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Experience Manager에서 직접 전자 메일 게재의 콘텐츠를 관리할 수 있도록 Adobe Experience Manager as a Cloud Service에 연결하고, 전자 메일 콘텐츠를 가져오고, 에셋을 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign과 Adobe Experience Manager 간의 통합을 통해 이메일 게재의 콘텐츠와 양식을 Adobe Experience Manager에서 직접 관리할 수 있습니다.
 
@@ -57,7 +63,7 @@ Campaign 웹 사용자 인터페이스를 사용하면 Adobe Experience Manager 
 
 >[!NOTE]
 >
->Managed Cloud Services 사용자는 [Adobe에 문의](../start/campaign-faq-comprehensive.md#support)하여 Adobe Experience Manager을 Campaign과 통합하세요.
+>Managed Cloud Services 사용자는 Adobe Experience Manager을 Campaign과 통합하려면 [Adobe에 문의](../start/campaign-faq-comprehensive.md#support)하십시오.
 
 ## Adobe Experience Manager에서 컨텐츠 가져오기 {#integrating-with-aem}
 

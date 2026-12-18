@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 3%
+source-wordcount: '367'
+ht-degree: 2%
 ---
 # 그룹 관리를 사용한 쿼리 {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 일반 쿼리 편집기를 열고 기본 키 카운트가 있는 출력 열을 선택한 다음 데이터를 그룹화하고 그룹화된 내용을 선택할 수 있도록 + Having으로 그룹화를 적용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 쿼리를 실행하여 이전 게재 중 30번 이상 타겟팅된 모든 이메일 도메인을 찾으려고 합니다.
 

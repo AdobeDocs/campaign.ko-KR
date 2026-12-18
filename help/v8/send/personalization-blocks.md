@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 16%
+source-wordcount: '718'
+ht-degree: 15%
 ---
 # 개인화 블록 사용{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재에 특정 렌더링이 포함된 동적 콘텐츠를 추가할 수 있도록 기본 제공 개인화 블록을 삽입하고 사용자 지정 블록을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 개인화 블록은 게재에 삽입할 수 있는 특정 렌더링을 포함하는 동적 콘텐츠입니다. 예를 들어 미러 페이지에 로고, 인사말 메시지 또는 링크를 추가할 수 있습니다.
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1246'
+source-wordcount: '1288'
 ht-degree: 1%
 ---
 # 요약 목록 만들기{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 파일을 로드하고, 참조 테이블에 대한 링크를 통해 데이터를 보강하고, 조정 후 데이터베이스를 업데이트하고, 보강된 데이터의 전역 보기를 만들 수 있도록 요약 목록을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 파일을 수집하고 몇 가지 개선 사항을 수행한 후 요약 목록을 만들 수 있는 워크플로우 만들기에 대해 자세히 설명합니다. 이 예제는 스토어에서 구입한 연락처 목록을 기반으로 합니다.
 

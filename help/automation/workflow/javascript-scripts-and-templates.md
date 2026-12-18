@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1377'
+source-wordcount: '1415'
 ht-degree: 2%
 ---
 # JavaScript 스크립트 및 템플릿{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 값을 계산하고 프로세스에서 다른 작업 간에 데이터를 교환할 수 있도록 워크플로 JavaScript에서 전역 개체, 인스턴스, 작업 및 이벤트 변수, 초기화 스크립트를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 스크립트를 사용하면 값을 계산하고 프로세스의 다른 작업 간에 데이터를 교환하며 SOAP 호출을 사용하여 특정 작업을 실행할 수 있습니다.
 

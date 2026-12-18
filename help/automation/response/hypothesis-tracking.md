@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
+source-wordcount: '569'
 ht-degree: 0%
 ---
 # 가설 추적{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 캠페인과 게재에서 수행된 가설의 결과를 볼 수 있도록 가설의 지표를 읽고, 수신자 반응을 보고, 가설 보고서를 여는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 가설 계산의 결과는 Adobe Campaign 플랫폼의 다양한 수준에서 사용할 수 있습니다. 가설 및 타겟 모집단 반응에 의해 계산된 지표는 실제 가설을 통해 볼 수 있을 뿐만 아니라 캠페인 및 게재를 통해 사용할 수 있는 가설 보고서에서도 볼 수 있습니다.
 

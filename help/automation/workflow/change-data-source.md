@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '355'
+source-wordcount: '391'
 ht-degree: 2%
 ---
 # 데이터 소스 변경 {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 작업 테이블을 기본 Campaign 로컬 데이터베이스로 이동하고 클라우드 데이터베이스로 다시 전환하여 다양한 데이터 원본의 데이터를 보다 유연하게 관리하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Change data source]** 활동을 사용하여 [워크플로 작업 테이블](use-workflow-data.md#work-table)의 데이터 원본을 변경합니다. 이 활동을 통해 FDA(Federated Data Access), FFDA(Campaign Cloud Database) 및 Campaign 로컬 데이터베이스와 같은 다양한 데이터 소스에서 데이터를 보다 유연하게 관리할 수 있습니다.
 

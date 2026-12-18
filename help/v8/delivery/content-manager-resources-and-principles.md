@@ -38,13 +38,18 @@ role_v2:
 topic_v2:
   - id: ce44533e-8ec8-4e11-a9e9-78b0fe561832
     internal-label: Content structure
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 4%
+source-wordcount: '277'
+ht-degree: 3%
 ---
 # 콘텐츠 관리자 리소스 및 원칙{#content-manager-resources-and-principles}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** XML 문서로 구성된 콘텐츠 블록을 XSL 또는 JavaScript 템플릿 스타일시트와 결합하는 방법과 HTML 및 텍스트 형식의 게시 템플릿 출력을 생성할 수 있도록 필요한 리소스를 이해합니다.
+
+>[!ENDSHADEBOX]
 
 각 콘텐츠에 대한 변형 템플릿을 포함하는 게시 템플릿을 정의해야 합니다.
 

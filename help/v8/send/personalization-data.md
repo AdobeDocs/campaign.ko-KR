@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '664'
 ht-degree: 0%
 ---
 # Personalization 데이터 소스{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 데이터베이스, 외부 파일 및 FDA 소스의 개인화 데이터를 사용하고 대용량 데이터를 처리할 때 게재 분석 성능을 향상시킬 수 있도록 개인화를 최적화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Personalization 데이터는 Campaign 데이터베이스 데이터 소스, 외부 파일 데이터 소스 또는 외부 데이터베이스 데이터 소스 등 다양한 유형의 소스에서 검색할 수 있습니다.
 

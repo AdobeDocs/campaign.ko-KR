@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '369'
 ht-degree: 1%
 ---
 # 워크플로우 권한 관리{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 워크플로 연산자 그룹과 WORKFLOW 이름을 가진 권한을 사용하여 워크플로를 만들고, 시작 및 중지하고, 실행을 시작하는 연산자에 관계없이 권한을 매핑할 수 있도록 실행 계정을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 관리자가 아닌 경우 Adobe Campaign 운영자는 워크플로우를 작성, 실행 또는 수정하기 위한 액세스 권한이 필요합니다.
 

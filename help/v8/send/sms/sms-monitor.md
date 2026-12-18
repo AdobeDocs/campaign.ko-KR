@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # SMS 모니터링 및 추적
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS 게재 대시보드의 요약, 게재, 제외, 추적 및 감사 탭을 읽고 SMS 오류를 이해하여 게재를 보낸 후 어떻게 되는지 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 마케팅 캠페인이 효율적인지 확인하려면 SMS 게재를 모니터링하는 것이 중요합니다.
 

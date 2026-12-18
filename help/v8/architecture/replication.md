@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # 데이터 복제 {#wf-data-replication}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 복제 모드, 정책 및 기술 워크플로우를 사용하여 Campaign 로컬 데이터베이스와 클라우드 데이터베이스를 엔터프라이즈(FFDA) 배포에서 계속 동기화하는 방법, 워크플로우에서 데이터 복제를 강제하는 방법, 복제 큐가 성능 문제를 완화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 원칙
 

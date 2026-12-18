@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '400'
 ht-degree: 2%
 ---
 # 오퍼 시뮬레이션 정보{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 대상을 요청하거나 요청하지 않고 오퍼 제안을 테스트하고 구체화할 수 있도록 실행 설정, 범위 및 보고 축을 사용하여 시뮬레이션을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **시뮬레이션** 모듈을 사용하면 제안을 수신자에게 보내기 전에 카테고리 또는 환경에 속한 오퍼의 배포를 테스트할 수 있습니다.
 

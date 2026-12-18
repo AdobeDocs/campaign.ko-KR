@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 8%
+source-wordcount: '1084'
+ht-degree: 7%
 ---
 # 이메일 매개변수 {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지 형식을 선택하고, 문자 인코딩을 설정하고, 원클릭 목록 구독 취소를 활성화하여 특수 문자를 올바르게 표시하고 불만 비율을 낮추면서 평판을 보호하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 이메일 게재와 관련된 게재 속성에서 사용할 수 있는 옵션 및 매개 변수를 제공합니다.
 

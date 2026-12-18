@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 7%
+source-wordcount: '740'
+ht-degree: 6%
 ---
 # 이메일 디자인 및 보내기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 개인화된 데이터, 추적된 링크 및 미러 페이지를 사용하여 전자 메일 게재를 만든 다음 대상 모집단으로 개인화된 전자 메일을 보낼 수 있도록 테스트하고 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하여 이메일 게재를 만들어 개인화된 이메일을 대상 모집단으로 보냅니다. [자세히 알아보기](../send/send.md)
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
+source-wordcount: '326'
 ht-degree: 4%
 ---
 # 증분 쿼리를 사용한 분기별 목록 업데이트 {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 증분 쿼리에 대한 기록을 설정하고, 되풀이되는 실행을 예약하며, 받는 사람의 자격 빈도를 비워둘 수 있도록 목록을 업데이트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음 예제에서는 [증분 쿼리](incremental-query.md)를 사용하여 받는 사람 목록을 자동으로 업데이트합니다. 이러한 수신자는 시즌 마케팅 캠페인의 일부로 타겟팅됩니다.
 

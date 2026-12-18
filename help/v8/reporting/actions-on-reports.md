@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # 보고서에 대한 작업{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다양한 기간에 보고서를 볼 수 있도록 Excel, PDF 또는 OpenOffice 형식으로 보고서를 내보내고, 인쇄하고, 보고서 아카이브를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서를 볼 때 도구 모음을 사용하여 특정 수의 작업을 수행할 수 있습니다. 이러한 내용은 아래에 자세히 설명되어 있습니다.
 

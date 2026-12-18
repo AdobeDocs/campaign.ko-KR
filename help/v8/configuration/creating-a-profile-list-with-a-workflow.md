@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 11%
+source-wordcount: '222'
+ht-degree: 9%
 ---
 # 워크플로를 사용하여 프로필 목록 만들기{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 쿼리 활동 및 목록 업데이트 활동을 사용하여 타깃팅 워크플로우를 만든 다음 새 수신자 테이블을 기반으로 목록 유형 목록을 만들 수 있도록 이 워크플로우를 실행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 새 받는 사람 테이블을 기반으로 **[!UICONTROL List]** 형식 목록을 만들려면 목록을 생성할 타깃팅 워크플로우를 만들어야 합니다.
 

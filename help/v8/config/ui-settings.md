@@ -5,6 +5,7 @@ feature: Application Settings
 role: Admin, Developer
 level: Beginner
 exl-id: 9fa6fc42-45be-41db-9b4a-19b3b0c40dcd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2hwiutGxqcitRmeG9ceUMCW1rBGNomWMK8aM2ZDAJ-0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1077'
+source-wordcount: '1113'
 ht-degree: 0%
 ---
 # Campaign 사용자 인터페이스 설정 {#ui-settings}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 더 많은 레코드를 로드하고, 열을 추가 및 제거하고, 목록 구성을 저장하고, 더 많은 정보를 표시하거나 사용하지 않는 열을 숨기도록 데이터를 정렬하여 목록을 관리하고 사용자 지정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 기본 단위 {#default-units}
 

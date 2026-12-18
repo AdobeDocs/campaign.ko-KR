@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
+source-wordcount: '1364'
 ht-degree: 3%
 ---
 # Campaign 템플릿 만들기 및 구성 {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 이 템플릿을 기반으로 만든 캠페인에서 원하는 기능을 사용할 수 있도록 캠페인 템플릿을 만들고 모듈을 선택한 다음 템플릿 속성을 입력하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 모든 마케팅 캠페인은 주요 특성과 기능을 저장하는 템플릿을 기반으로 합니다. Campaign에는 캠페인을 만들기 위한 기본 제공 템플릿이 포함되어 있습니다. 이 템플릿에는 문서, 시드 주소, 승인, 게재 개요 등 모든 기능이 활성화되어 있습니다.
 

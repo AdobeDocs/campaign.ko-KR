@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 7%
+source-wordcount: '509'
+ht-degree: 6%
 ---
 # 스케줄러 {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 시스템 성능 저하 및 데이터베이스 정체를 방지하기 위해 빈도 제한, 스케줄러 활동의 활성화 빈도 및 유효 기간을 구성하는 등의 스케줄러 모범 사례를 적용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **스케줄러**&#x200B;은(는) 예약에 지정된 시간에 전환을 활성화하는 영구 작업입니다.
 

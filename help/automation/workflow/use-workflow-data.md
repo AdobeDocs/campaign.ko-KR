@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
+source-wordcount: '919'
 ht-degree: 5%
 ---
 # 워크플로 데이터 사용{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 임시 작업 테이블을 표시하고 분석하고, 게재에서 targetData 필드를 사용하고, 워크플로우 데이터로 메시지를 개인화할 수 있도록 목록과 데이터베이스를 업데이트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우 활동을 사용하여 여러 작업을 수행할 수 있습니다. 아래 사용 샘플을 찾아 목록을 만들고, 구독을 관리하고, 워크플로우를 통해 메시지를 보내거나, 게재 및 대상자를 보강하여 데이터베이스를 업데이트합니다.
 

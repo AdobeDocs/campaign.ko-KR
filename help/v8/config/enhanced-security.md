@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Campaign 향상된 보안 추가 기능 {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 네트워크 연결을 보다 안전하게 만들고 리소스에 대해 향상된 보안을 제공할 수 있도록 보안 고객 관리 키 통합 및 보안 가상 개인 네트워크 터널링을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 페이지는 Adobe v8용 [공개적으로 사용 가능한 권장 보안 구성 지침](security.md#public-guidance)의 일부입니다.
 

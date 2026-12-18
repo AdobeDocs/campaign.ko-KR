@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '426'
 ht-degree: 6%
 ---
 # Campaign 및 Experience Cloud 트리거 작업
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 트리거 아키텍처 및 필수 구성 요소를 검토한 다음 OAuth 프로젝트를 만들고, 해당 자격 증명을 Adobe Campaign에 추가하고, 사용자 작업 직후 마케팅 작업을 실행할 수 있도록 파이프라인을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

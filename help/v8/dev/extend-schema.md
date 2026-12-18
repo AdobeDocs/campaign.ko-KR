@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '386'
 ht-degree: 1%
 ---
 # 스키마 확장{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 확장 스키마를 만들고, 데이터베이스 구조를 업데이트하고, Campaign 데이터 모델을 구현의 요구 사항에 맞게 사용자 지정할 수 있도록 입력 양식을 조정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기술 사용자는 기존 스키마에 요소 추가, 스키마의 요소 수정 또는 요소 삭제와 같은 구현 요구 사항에 맞게 Campaign 데이터 모델을 사용자 지정할 수 있습니다.
 

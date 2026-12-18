@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # 보고서에 대한 액세스 구성{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 표시 컨텍스트 및 액세스 권한을 설정하고, 보고서에 대한 링크를 만들고, 미리 보고, 게시하여 다른 운영자와 공유하고 사용 가능한 보고서 목록에 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 보고서 표시 컨텍스트 {#report-display-context}
 

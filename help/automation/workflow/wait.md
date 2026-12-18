@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '241'
 ht-degree: 0%
 ---
 # 대기{#wait}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다른 작업의 실행을 차단하지 않고 대기 활동 지연을 몇 초에서 몇 달로 설정하고 선택한 단위로 기간을 입력하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **대기** 활동은 몇 초에서 몇 개월 사이의 시간 지연 후에 전환을 활성화합니다. 대기 작업은 다른 작업의 실행을 차단하지 않습니다. 워크플로우는 이 작업이 보류 중인 동안 작업을 동시에 실행할 수 있습니다.
 

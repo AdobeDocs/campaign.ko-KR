@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '181'
 ht-degree: 2%
 ---
 # 대상자에게 SMS 게재 보내기 {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달이 확인되기 전에 대상자의 실제 볼륨을 확인할 수 있도록 유효성이 확인된 SMS 배달을 대상자에게 보내고, 보내기 작업을 선택하고, 분석을 실행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이제 SMS의 유효성을 검사하면 대상자에게 보낼 수 있습니다.
 

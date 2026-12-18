@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '861'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # 마케팅 캠페인 게재 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 승인을 받은 후 전송할 수 있도록 캠페인에 게재를 추가하고, 전자 메일 또는 모바일 게재를 시작하고, DM 게재를 시작하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 캠페인에서 크로스 채널 게재 오케스트레이션: 개인화된 이메일, SMS, 푸시 알림 및 인앱 메시지를 통해 Adobe Campaign과의 커뮤니케이션을 간소화합니다. 비디오, 이모지 또는 GIF와 같은 리치 미디어를 사용하고 직접 통합할 수 있습니다.
 

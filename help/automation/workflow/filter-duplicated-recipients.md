@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '245'
 ht-degree: 2%
 ---
 # 중복 수신자 필터링 {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 받는 사람 게재 로그를 연산자와 같은 기존 요소로 쿼리하고 게재당 한 개의 조건을 AND와 결합하여 게재에 두 번 이상 나타나는 받는 사람을 복구할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 중복 프로필을 복구하기 위해 게재에 두 번 이상 나타나는 수신자를 필터링하려고 합니다.
 

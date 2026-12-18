@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
+source-wordcount: '190'
 ht-degree: 3%
 ---
 # 실행 설정{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 우선 순위를 기준으로 활동이 적은 시간 동안 시뮬레이션을 예약하고 저널에 SQL 쿼리를 기록하여 Adobe Campaign 성능을 최적화하고 가능한 오작동을 감지하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 시뮬레이션을 만들 때 필요한 경우 실행 설정을 지정할 수 있습니다. 이러한 설정을 사용하면 우선 순위에 따라 활동이 적은 시간에 시뮬레이션을 실행하거나 로그에 SQL 쿼리를 기록할 수 있습니다. 이 단계는 선택 사항입니다.
 

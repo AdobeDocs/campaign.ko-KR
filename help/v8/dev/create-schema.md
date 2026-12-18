@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '557'
 ht-degree: 0%
 ---
 # 새 스키마 만들기 {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 스키마 노드를 열고 [편집], [미리 보기] 및 [문서] 탭에서 스키마를 검토하고 데이터베이스 구조를 업데이트하여 해당 테이블을 생성할 수 있도록 새 테이블에 대한 스키마를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 스키마를 편집, 만들기 및 구성하려면 Adobe Campaign 클라이언트 콘솔의 **[!UICONTROL Administration > Configuration > Data schemas]** 노드를 클릭하십시오.
 

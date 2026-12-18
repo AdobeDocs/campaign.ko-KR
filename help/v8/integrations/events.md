@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1204'
+source-wordcount: '1241'
 ht-degree: 1%
 ---
 # 사용자 지정 구현을 위한 이벤트 구성 {#events}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 마케팅 캠페인을 통해 고객을 타겟팅하고 트리거를 사용하여 이메일을 보강할 수 있도록 JavaScript에서 이벤트를 처리하고, 파이프라인 이벤트 테이블에 저장하고, 수신자와 조정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 구성의 일부는 사용자 정의 개발이며 다음을 필요로 합니다.
 

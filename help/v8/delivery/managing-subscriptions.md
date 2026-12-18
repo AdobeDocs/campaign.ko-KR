@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1199'
+source-wordcount: '1230'
 ht-degree: 2%
 ---
 # 구독 관리{#managing-subscriptions}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 정보 서비스를 만들고, 구독자를 추가 및 삭제하고, 구독자를 전달하고, 구독 및 구독 취소 메커니즘을 설정하여 프로세스 및 구독자 관리를 자동화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 정보 서비스 기본 정보 {#about-information-services}
 

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '244'
+source-wordcount: '282'
 ht-degree: 4%
 ---
 # 사전 정의 필터 만들기{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 오퍼 만들기 중에 쉽게 다시 사용할 수 있는 자격 규칙을 정의할 수 있도록 필드, 연산자 및 값을 선택하고 결과를 미리 확인하여 미리 정의된 필터를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 사전 정의된 필터를 만들어 오퍼 생성 중 쉽게 다시 사용할 수 있는 대상 모집단의 자격 규칙을 정의합니다. 각 환경에 따라 다르며 오퍼 매개 변수를 고려합니다.
 

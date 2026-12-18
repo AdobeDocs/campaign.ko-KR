@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2303'
+source-wordcount: '2333'
 ht-degree: 1%
 ---
 # 외부 계정 구성 {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 외부 시스템과의 연결을 설정할 수 있도록 Campaign별 외부 계정, 외부 데이터베이스 계정 및 데이터를 전송하는 계정을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에는 사전 정의된 외부 계정 집합이 포함되어 있습니다. 외부 시스템과의 연결을 설정하려면 새 외부 계정을 만들 수 있습니다.
 

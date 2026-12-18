@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
+source-wordcount: '2529'
 ht-degree: 1%
 ---
 # 이메일 콘텐츠 정의 {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 사람, 제목 및 메시지 콘텐츠를 정의하고, 이모티콘과 이미지를 삽입하고, 개인 맞춤화된 바코드를 추가하는 방법을 알아본 다음 [미리 보기] 탭에서 콘텐츠를 확인하여 오류를 방지하십시오.
+
+>[!ENDSHADEBOX]
 
 ## 발신자 {#sender}
 

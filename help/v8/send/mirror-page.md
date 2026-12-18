@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 50%
+source-wordcount: '525'
+ht-degree: 46%
 ---
 # 미러 페이지로 가는 링크 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자가 받은 편지함에서 렌더링 문제나 손상된 이미지를 경험하는 경우 온라인으로 전자 메일을 볼 수 있도록 미러 페이지에 링크를 추가하고, 해당 생성을 관리하고, 받는 사람에 대해 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 미러 페이지 정보 {#about-mirror-page}
 

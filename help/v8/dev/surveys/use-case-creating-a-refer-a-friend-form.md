@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '862'
 ht-degree: 0%
 ---
 # 활용 사례: 참조 양식 만들기{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 참조 블록을 사용하여 웹 양식을 만들고, 레퍼러를 스크립트로 심판에 연결하고, 받는 사람이 전자 메일 주소로 친구를 참조하도록 메시지를 심판에 전달하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

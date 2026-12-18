@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '566'
 ht-degree: 4%
 ---
 # 고급 매개 변수{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 고급 탭을 사용하여 실행을 제어하고, 워크플로우 작업에 영향을 주지 않고 작업이 너무 오래 걸리는 경우에 대한 경고를 설정하고, 작업에 오류가 있을 때 수행할 작업을 정의하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 활동의 속성 화면에는 오류 발생 시 동작을 정의하고 활동의 실행 기간을 정의할 수 있는 **[!UICONTROL Advanced]** 탭이 있으며 초기화 스크립트를 입력할 수 있습니다. 이 탭에는 두 가지 버전이 있습니다.
 

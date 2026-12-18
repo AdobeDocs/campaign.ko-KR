@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 8%
+source-wordcount: '482'
+ht-degree: 7%
 ---
 # 교차{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 모든 인바운드 활동 결과에 공통되는 모집단을 추출할 수 있도록 교차 활동을 구성하고, 나머지 모집단에 대한 보조 항목을 생성하고, 여러 쿼리 결과에서 목록을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **교차** 유형 활동은 수신된 대상의 교차에서 대상을 만듭니다.
 

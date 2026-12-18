@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 조건부 콘텐츠 정의{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 보고서 항목에 대한 가시성 조건을 설정하고 테스트 활동을 사용하여 페이지 순서를 변경하여 조건에 따라 표시할 항목 및 페이지를 제어하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 특정 보고서 항목 또는 페이지의 표시를 조정할 수 있습니다.
 

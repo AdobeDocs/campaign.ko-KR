@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1037'
 ht-degree: 1%
 ---
 # 큐브 만들기{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고서에서 직접 데이터를 내보내거나 큐브를 기반으로 피벗 테이블을 삽입할 수 있도록 큐브의 작업 테이블을 선택하고, 차원을 정의하고, 지표를 작성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 큐브 작업 영역 {#cube-workspace}
 

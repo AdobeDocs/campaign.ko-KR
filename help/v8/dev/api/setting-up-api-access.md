@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 3%
+source-wordcount: '494'
+ht-degree: 2%
 ---
 # API 액세스 설정 {#setting-up-api-access}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 디지털 인증서가 있는지 확인하고, 통합 및 OAuth 서버 간 자격 증명을 만들고, 보안 서비스 간 Adobe I/O API 세션을 설정할 수 있도록 ORGANIZATION, ACCESS_TOKEN 및 API_KEY 값을 수집하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard API 액세스는 아래 단계를 통해 설정됩니다. 이러한 각 단계는 [Adobe Developer 설명서](https://developer.adobe.com/developer-console/docs/guides/#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md)에 자세히 설명되어 있습니다.
 

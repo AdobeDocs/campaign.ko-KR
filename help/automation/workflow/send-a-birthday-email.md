@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 2%
+source-wordcount: '1074'
+ht-degree: 1%
 ---
 # 생일 이메일 보내기{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 생일이 현재 날짜인 수신자를 식별하고, 2월 29일에 태어난 수신자를 포함하고, 생일에 수신자에게 이메일을 보낼 수 있도록 반복 게재를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 생일 당일 수신자 목록에 반복 이메일 전송을 계획하는 방법을 제공합니다.
 

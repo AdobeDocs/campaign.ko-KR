@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 2%
+source-wordcount: '235'
+ht-degree: 1%
 ---
 # 외부 신호{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 외부 신호 활동을 사용하고, PostEvent 호출로 전환을 활성화하고, 워크플로우에서 작업 집합 실행을 트리거할 수 있도록 신호가 수신되지 않을 때 만료 이벤트를 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **외부 신호** 활동을 사용하면 일정에 따라 워크플로우에서 작업 집합의 실행을 트리거할 수 있습니다.
 

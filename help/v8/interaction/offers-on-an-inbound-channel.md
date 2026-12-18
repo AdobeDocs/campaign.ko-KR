@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
-ht-degree: 1%
+source-wordcount: '3032'
+ht-degree: 0%
 ---
 # 인바운드 채널에 대한 오퍼{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 익명 방문자에게 오퍼를 제공하고 확인되지 않은 연락처에 대해 익명 환경으로 전환하여 로그온하는 즉시 일반 오퍼와 고객에게 개인화된 오퍼를 표시할 수 있도록 하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 익명 방문자에게 오퍼 제공 {#presenting-an-offer-to-an-anonymous-visitor}
 

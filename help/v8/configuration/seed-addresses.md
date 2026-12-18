@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
+source-wordcount: '350'
 ht-degree: 4%
 ---
 # 시드 주소{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** nms:seedMember 스키마를 확장하고 seedMember 양식을 수정하여 시드 주소에서 사용자 지정 받는 사람 테이블의 필드를 참조할 수 있도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 수신자 테이블이 사용자 지정 테이블인 경우 추가 구성이 필요합니다. **[!UICONTROL nms:seedMember]** 스키마를 확장해야 합니다. 아래에서 보듯이 적절한 필드를 정의하기 위해 시드 주소에 탭이 더 추가됩니다.
 

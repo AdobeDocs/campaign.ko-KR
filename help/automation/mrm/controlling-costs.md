@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3051'
+source-wordcount: '3088'
 ht-degree: 0%
 ---
 # 비용 제어{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 예산을 만들고, 경비 범주를 추가하고, 같은 보기에서 할당, 예약, 약정 및 지출된 금액을 모니터링할 수 있도록 비용을 약정, 계산 및 부과하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 예약, 약정 및 인보이스 발행 마케팅 비용을 제어하고 마케팅 리소스 관리 모듈을 사용하여 카테고리별로 분류할 수 있습니다.
 

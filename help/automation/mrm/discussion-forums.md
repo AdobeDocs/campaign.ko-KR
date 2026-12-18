@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '601'
 ht-degree: 0%
 ---
 # 토론 포럼{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 포럼에 액세스하고 게시하는 방법을 알아보고, 메시지를 게시할 때마다 알림 전자 메일을 받을 수 있도록 구독하고 알림 배달 문제를 해결합니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 운영자는 토론 포럼을 사용하여 정보를 공유할 수 있습니다. 계획, 프로그램, 캠페인, 마케팅 리소스, 시뮬레이션, 재고 요소에는 각각 고유한 포럼이 있습니다. 각 연산자에는 개인 포럼도 있습니다. 모든 토론은 개인적인 토론회에서도 공개적입니다.
 

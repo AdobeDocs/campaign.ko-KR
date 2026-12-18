@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '854'
 ht-degree: 1%
 ---
 # 열거형을 사용한 작업 {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 필드 값을 표준화하여 데이터 항목을 일관되게 만들고 쿼리를 단순화할 수 있도록 열거형 형식을 사용하고 별칭 정리를 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 열거형(항목별 목록이라고도 함)은 특정 필드를 채우는 데 사용할 수 있는 미리 정의된 값 목록입니다. 열거형을 사용하면 필드 값을 표준화하여 데이터 항목을 보다 일관되게 만들고 쿼리를 단순화할 수 있습니다.
 

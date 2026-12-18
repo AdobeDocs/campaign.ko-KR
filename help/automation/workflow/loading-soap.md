@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '324'
 ht-degree: 3%
 ---
 # 로딩(SOAP){#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**외부 데이터베이스에서 FDA를 통한 직접 수집이 불가능할 때 데이터를 수집할 수 있도록 XML 예제 또는 WSDL을 사용하고 식별된 열을 검토하고 초기화, 반복 및 완료 스크립트를 입력하는 방법을 알아봅니다.**
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # 키 관리 및 독자성 {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [단일성 경고] 워크플로를 사용하고, [단일성 감사] 테이블을 읽고, 배달, 데이터 업데이트 및 쿼리 가드레일을 적용하여 FFDA(엔터프라이즈) 배포에 중복 키를 삽입하는 위험을 줄이는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [엔터프라이즈(FFDA) 배포](enterprise-deployment.md)의 컨텍스트에서 기본 키는 UUID(Universally Unique Identifier)이며 문자열로 구성됩니다. 이 UUID를 만들려면 스키마의 기본 요소에 **true**(으)로 설정된 **autuuid** 및 **autopk** 특성이 있어야 합니다.
 

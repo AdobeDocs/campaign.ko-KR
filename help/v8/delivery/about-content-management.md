@@ -36,12 +36,18 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '295'
 ht-degree: 2%
 ---
 # 콘텐츠 관리 정보{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 만들고, 유효성을 검사하고, 게시할 수 있도록 콘텐츠 관리 모듈에서 제공하는 형식(여러 형식의 구조화된 메시지 편집 및 문서 생성 등)과 제한 사항에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Content Manager 모듈은 반복 뉴스레터 또는 웹 사이트를 만들기 위해 설치할 수 있는 특정 [기본 제공 패키지](../architecture/built-in-packages.md)입니다. 메시지를 만들고, 검증하고, 게시하는 데 도움이 될 수 있습니다.
 

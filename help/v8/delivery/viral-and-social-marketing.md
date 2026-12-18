@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 2%
+source-wordcount: '621'
+ht-degree: 1%
 ---
 # 바이럴 및 소셜 마케팅{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 받는 사람이나 웹 사이트 방문자가 네트워크와 정보를 공유할 수 있도록 소셜 네트워크 공유 링크를 추가하고, 친구에게 메시지 전달을 설정하고, 소셜 네트워크 공유를 추적하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 바이럴 마케팅을 장려하는 도구를 설정할 수 있습니다.
 

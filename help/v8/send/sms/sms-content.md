@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '362'
 ht-degree: 1%
 ---
 # SMS 콘텐츠 정의 {#sms-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS 텍스트를 입력하고, 개인화 필드를 삽입하고, 개인화 설정을 확인할 수 있도록 받는 사람을 선택하여 메시지를 미리 보는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 SMS 게재의 콘텐츠를 구성하려면:
 

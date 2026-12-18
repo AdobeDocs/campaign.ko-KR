@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4448'
+source-wordcount: '4484'
 ht-degree: 0%
 ---
 # SMPP 연결 확인 {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 실행 전에 SMPP 설정을 확인할 수 있도록 외부 계정의 충돌을 확인하고 실제 및 PDU 테스트를 실행하며 연결, 인코딩 및 성능 문제를 해결하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음은 SMPP 연결이 올바른지 확인하는 몇 가지 확인란입니다.
 

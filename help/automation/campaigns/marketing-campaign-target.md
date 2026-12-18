@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
+source-wordcount: '1882'
 ht-degree: 0%
 ---
 # 캠페인 대상자 선택 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 그룹으로 보내고, 캠페인 워크플로우에서 대상을 만들고, 메시지 게재 후 받는 사람 동작을 모니터링할 수 있도록 컨트롤 그룹을 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 마케팅 캠페인에서 각 게재에 대해 다음을 정의할 수 있습니다.
 

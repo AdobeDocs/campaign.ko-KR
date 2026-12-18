@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1529'
-ht-degree: 3%
+source-wordcount: '1558'
+ht-degree: 2%
 ---
 # 프로그램 및 캠페인 만들기{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 마케팅 작업을 관리하고 오케스트레이션할 수 있도록 계획 및 프로그램 계층 구조를 만들고, 캠페인을 만들고, 캠페인 대시보드를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 캠페인 오케스트레이션 구성 요소는 **[!UICONTROL Campaigns]** 탭에 있습니다. 여기에서 마케팅 프로그램 및 캠페인과 관련 요소에 대한 개요를 볼 수 있습니다.
 

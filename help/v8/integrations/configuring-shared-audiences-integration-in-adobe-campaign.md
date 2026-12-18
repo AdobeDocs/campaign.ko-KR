@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 5%
+source-wordcount: '644'
+ht-degree: 4%
 ---
 # Adobe Campaign에서 공유 대상자 통합 구성{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 통합을 사용하여 대상 또는 세그먼트를 가져오고 내보낼 수 있도록 외부 계정, 데이터 소스, 캠페인 추적 서버 및 방문자 ID 서비스를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 요청을 제출하면 Adobe에서 자동으로 통합 프로비저닝을 진행하고 연락하여 구성을 완료해야 하는 세부 정보와 정보를 제공합니다.
 

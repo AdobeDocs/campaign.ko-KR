@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
+source-wordcount: '2681'
 ht-degree: 3%
 ---
 # 타겟팅 워크플로 만들기{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 타기팅 및 필터링 차원을 설정하고, 추가 데이터를 사용하여 쿼리를 만들고, 유니온, 교집합, 제외 및 분할을 사용하여 데이터를 세그먼트화하고, 여러 게재 대상을 구축할 수 있도록 데이터를 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우를 사용하여 데이터베이스를 쿼리하고 데이터를 세그먼트화할 수 있습니다. Campaign 워크플로우 모듈은 데이터 관리 활동을 수행하고, 데이터를 추출, 강화 및 변환하고, 대상자를 관리하고, 모집단을 정교화할 수 있는 강력한 도구입니다.
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # 대상 매핑{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 테이블에 연결된 스키마를 만들고, 대상 매핑 생성 도우미를 실행하고, 사용자 지정 테이블을 사용할 수 있도록 매핑을 게재 대상으로 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음 두 가지 경우에 대상 매핑 생성이 필요합니다.
 

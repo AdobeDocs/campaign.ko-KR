@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '315'
+source-wordcount: '354'
 ht-degree: 2%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 미리 보기 탭에서 받는 사람을 선택하고 포인트/규칙/설명 섹션을 읽어 전자 메일에 점수를 매기고 메시지가 스팸으로 간주될 위험이 있는지 여부를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 이메일 스팸 필터링에 사용되는 서드파티 서비스인 [SpamAssassin](https://spamassassin.apache.org){target="_blank"}에서 작동하도록 구성할 수 있습니다. 이를 통해 이메일에 점수를 매겨 수신 시 사용되는 스팸 방지 도구에 의해 메시지가 스팸으로 간주될 위험이 있는지 여부를 확인할 수 있습니다.
 

@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '484'
+ht-degree: 4%
 ---
 # 대상 매핑 작업{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 받는 사람 테이블 또는 다른 필터링 차원에서 게재를 타깃팅할 수 있도록 기본 제공 대상 매핑을 검토하고 사용자 지정 대상 매핑을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기본적으로 전자 메일 및 SMS 게재 템플릿은 **[!UICONTROL Recipients]**&#x200B;을(를) 대상으로 합니다. 따라서 대상 매핑은 **nms:recipient** 테이블의 필드를 사용합니다.
 

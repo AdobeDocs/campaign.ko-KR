@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
+source-wordcount: '899'
 ht-degree: 6%
 ---
 # 보고 우수 사례{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 보고 요구 사항을 분석한 다음 보고서의 생성, 사용 및 내구성을 향상시킬 수 있도록 데이터 볼륨, 쿼리 및 성능을 최적화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 요구 분석{#analyzing-needs}
 

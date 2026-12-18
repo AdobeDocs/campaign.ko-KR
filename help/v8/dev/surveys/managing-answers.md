@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1205'
 ht-degree: 0%
 ---
 # 답변 관리{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 수집된 답변을 보관된 필드에 저장하고, 원시 답변을 보관하며, 점수를 할당하여 수집된 답변의 원시 복사본을 저장하고 테스트 또는 스크립트에서 점수를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

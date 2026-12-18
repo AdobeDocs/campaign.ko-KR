@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1473'
 ht-degree: 7%
 ---
 # 게재 구성 및 보내기 {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 우선 순위를 설정하고, 다중 전파로 전송하고, 배달을 확인하고, 배달 일정을 예약하여 부하 균형을 맞추고 모집단을 너무 많이 모집하지 않도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 매개 변수에 액세스하여 더 많은 설정을 구성하고 메시지를 보내는 방법을 정의합니다. 게재 [우선 순위](#delivery-priority)를 정의하고 [예약된 일괄 처리](#sending-using-multiple-waves)를 설정하고 게재 전송을 테스트할 수 있습니다. 이 구성이 완료되면 [게재 확인](#confirm-delivery)에 설명된 대로 전송을 확인할 수 있습니다. 그러면 메시지가 즉시 전송되거나 게재 [일정](#schedule-delivery-sending)을(를) 기반으로 전송됩니다.
 

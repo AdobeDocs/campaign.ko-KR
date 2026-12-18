@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 4%
+source-wordcount: '370'
+ht-degree: 3%
 ---
 # AB 테스트: 스크립트 만들기 {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 스크립트를 만들고 구현하며 열기 비율이 가장 높은 게재를 복구하고 해당 콘텐츠를 최종 게재에 복사하도록 선택 기준을 조정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 나머지 모집단으로 지정된 게재 콘텐츠 선택은 스크립트에 의해 계산됩니다. 이 스크립트는 열람 비율이 가장 높은 게재와 관련된 정보를 복구하고 콘텐츠를 최종 게재에 복사합니다.
 

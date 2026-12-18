@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1823'
+source-wordcount: '1856'
 ht-degree: 0%
 ---
 # 웹 양식 번역{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 언어를 선택하고, 편집기에서 문자열을 수집 및 번역하고, Adobe Campaign 이외의 다른 도구를 사용하여 번역할 수 있도록 문자열을 내보내고 가져오는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 웹 애플리케이션을 여러 언어로 현지화할 수 있습니다.
 

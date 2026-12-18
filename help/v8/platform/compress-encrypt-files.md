@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
+source-wordcount: '1281'
 ht-degree: 7%
 ---
 
 # 파일 압축 및 암호화 {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터를 암호화된 파일로 SFTP 서버로 내보내고 외부 시스템에서 암호화된 데이터를 가져올 수 있도록 내보내기 전에 파일을 압축하거나 암호화하고 가져오기 전에 압축을 해제하거나 해독하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 압축 또는 암호화된 파일을 내보내고 압축 또는 암호화된 파일을 가져올 수 있습니다. 파일을 내보낼 때 파일에 후처리를 적용하거나 파일을 로드하기 전에 전처리를 적용합니다.
 

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '693'
 ht-degree: 0%
 ---
 # 필터링 규칙{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 쿼리에 정의된 기준을 기반으로 메시지를 제외하는 필터링 규칙을 만들고, 연결된 게재 또는 게재 개요에 따라 조건을 지정하고, 필터링 유형화를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 쿼리에 정의된 기준을 기반으로 제외할 메시지를 선택하려면 필터링 규칙을 사용합니다. 이러한 규칙은 타겟팅 차원에 연결됩니다.
 

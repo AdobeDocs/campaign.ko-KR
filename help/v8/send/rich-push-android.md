@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 3%
 ---
 # Android 리치 푸시 게재 디자인 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 회전 메뉴, 입력란, 타이머와 같은 템플릿을 사용하여 Android 리치 푸시 콘텐츠를 정의하고 푸시 알림을 추가로 개인화할 수 있도록 알림 옵션 및 HTTPv1 추가 옵션을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1214'
 ht-degree: 0%
 ---
 # 워크플로우 시작, 일시 중지, 중지 {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [작업] 도구 모음에서 워크플로를 시작, 일시 중지, 중지 및 다시 시작하는 방법에 대해 알아보고, 워크플로 실행 모범 사례에 따라 인스턴스의 안정성을 개선하고, 마우스 오른쪽 단추 클릭 메뉴를 사용하십시오.
+
+>[!ENDSHADEBOX]
 
 워크플로우는 항상 수동으로 시작됩니다. 그러나 시작되면 스케줄러([스케줄러](scheduler.md) 참조) 또는 활동 예약을 통해 지정된 정보에 따라 비활성 상태로 유지될 수 있습니다.
 

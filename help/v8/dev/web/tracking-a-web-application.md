@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
+source-wordcount: '548'
 ht-degree: 3%
 ---
 # 웹 애플리케이션에서 방문 수 추적{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 여러 탐색 경로를 정의하고 성공을 평가할 수 있도록 추적 태그를 사용하여 방문을 추적하고, 트래픽 소스를 식별하며, Digital Content Editor로 디자인된 페이지에 태그를 삽입하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에서는 추적 태그를 삽입하여 웹 애플리케이션 페이지에서 방문을 추적하고 측정할 수 있습니다. 이 기능은 모든 웹 애플리케이션 유형(양식, 웹 페이지 등)에 사용할 수 있습니다.
 

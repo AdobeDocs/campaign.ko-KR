@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '546'
 ht-degree: 1%
 ---
 # 하위 워크플로{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 간단한 인터페이스를 사용하면서 복잡한 워크플로를 사용할 수 있도록 Jump 활동을 사용하여 하위 워크플로를 만들고, 기본 워크플로에서 이를 호출하고, 한 번 실행되면 어떻게 되는지 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Sub-workflow]** 활동을 사용하면 다른 워크플로우 실행을 트리거하고 결과를 복구할 수 있습니다. 이 활동을 사용하면 간소화된 인터페이스를 사용하면서도 복잡한 워크플로우를 사용할 수 있습니다.
 

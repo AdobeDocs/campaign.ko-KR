@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
-ht-degree: 2%
+source-wordcount: '1403'
+ht-degree: 1%
 ---
 # 웹 양식의 정적 요소{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 웹 양식의 텍스트를 한 번만 정의하고 통합 번역 도구를 사용하여 번역을 관리할 수 있도록 HTML 콘텐츠, 링크 및 이미지를 삽입하고 HTML 콘텐츠를 개인화하고 텍스트 변수를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 양식의 페이지에 사용자가 상호 작용하지 않는 요소를 포함할 수 있습니다. 이러한 요소는 이미지, HTML 컨텐츠, 가로 막대 또는 하이퍼텍스트 링크와 같은 정적 요소입니다. 이러한 요소는 도구 모음의 첫 번째 단추를 통해 **[!UICONTROL Static elements]**&#x200B;을(를) 선택하여 만듭니다.
 

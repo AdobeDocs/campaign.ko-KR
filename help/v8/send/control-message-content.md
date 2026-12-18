@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '770'
-ht-degree: 5%
+source-wordcount: '803'
+ht-degree: 4%
 ---
 # 메시지 콘텐츠 제어{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 사람 주소, 개인화, 옵트아웃 링크, 받은 편지함 렌더링 및 SpamAssassin에 대한 메시지 콘텐츠 규칙을 준수하여 이메일 게재 능력을 향상시키는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일이 수신자에게 도달하고 이메일 게재 가능성을 높이려면 많은 규칙을 준수해야 합니다. 그렇지 않으면 특정 메시지의 콘텐츠가 스팸으로 감지될 수 있습니다. Adobe Campaign은 콘텐츠가 이러한 규칙을 준수하도록 하는 몇 가지 도구를 제공합니다.
 

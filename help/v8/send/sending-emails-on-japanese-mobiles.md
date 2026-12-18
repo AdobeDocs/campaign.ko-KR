@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '886'
 ht-degree: 1%
 ---
 # 일본어 모바일에서 이메일 보내기 {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 일본어 모바일 전자 메일 형식을 선택하고, 크기 및 이미지 제한을 따르며, Deco-mail 진단, 유형화 규칙 및 증명으로 테스트하여 받는 사람이 올바르게 받는 메시지를 배달할 수 있도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 일본어 모바일의 이메일 형식 {#email-formats-for-japanese-mobiles}
 

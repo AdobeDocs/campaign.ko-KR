@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2149'
+source-wordcount: '2189'
 ht-degree: 3%
 ---
 # 분할{#split}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 하위 집합을 만들고, 임의 샘플링, 데이터 그룹화나 Distributed Marketing 추가 기능을 사용하여 하위 집합 레코드 수를 제한하고, 데이터 배포를 수행하고, 나머지 모집단을 사용할 수 있도록 보조 항목을 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **분할** 유형의 활동을 사용하면 대상을 여러 하위 집합으로 분할할 수 있습니다. 타겟은 받은 모든 결과로 구성됩니다. 따라서 이 활동을 실행하려면 모든 이전 활동이 완료되어야 합니다.
 

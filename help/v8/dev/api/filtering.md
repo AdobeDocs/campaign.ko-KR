@@ -18,12 +18,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
+source-wordcount: '475'
 ht-degree: 0%
 ---
 # 필터링 {#filtering}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 단일 요청에서 여러 필터를 결합할 수 있도록 필터 메타데이터를 검색하고, 필터 메타데이터 구조를 읽고, 사용자 지정 필터를 포함한 필터를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 필터 메타데이터 검색 중
 

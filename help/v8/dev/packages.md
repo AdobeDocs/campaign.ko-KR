@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2026'
+source-wordcount: '2060'
 ht-degree: 0%
 ---
 # 데이터 패키지 작업{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 구성을 내보내고 다른 Adobe Campaign 환경에 통합할 수 있도록 패키지 유형을 선택하고, 패키지를 내보내고, 패키지 정의를 관리하고, 패키지를 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 패키지 시작 {#gs-data-packages}
 
@@ -356,7 +362,7 @@ Adobe은 Campaign v8에 기본 제공 패키지를 설치하고 관리합니다.
 
 업데이트는 수정일 뿐만 아니라 엔티티/기능/캠페인 패키지의 새 요소도 될 수 있습니다. 전체 패키지를 배포하지 않도록 업데이트 패키지를 내보낼 수 있습니다.
 
-### 이름 지정 규칙 {#data-package-naming}
+### 명명 규칙 {#data-package-naming}
 
 이제 유형이 정의되었으므로 명명 규칙을 지정해야 합니다. Adobe Campaign에서는 패키지 사양에 대한 하위 폴더를 만들 수 없습니다. 즉, 숫자는 조직화된 상태를 유지하는 데 가장 적합한 솔루션입니다. 번호는 패키지 이름에 접두사로 사용됩니다.
 

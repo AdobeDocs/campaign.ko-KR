@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '524'
+source-wordcount: '563'
 ht-degree: 6%
 ---
 # SMS 게재 대상 선택 {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 데이터베이스에서 대상을 선택하고 제한 필터를 추가하거나, 데이터베이스에 없는 대상에 게재를 보낼 수 있도록 외부 파일을 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 대상자를 선택하기 전에 [여기에서 대상자에 대해 자세히 알아보세요](../../audiences/gs-audiences.md).
 

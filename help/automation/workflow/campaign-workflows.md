@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 3%
+source-wordcount: '165'
+ht-degree: 2%
 ---
 # 캠페인 워크플로 {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용 가능한 모든 채널에 대한 게재를 만들고 구성할 수 있도록 캠페인의 타기팅 및 워크플로우 탭에서 워크플로우를 만들고 Campaign 워크플로우 노드에서 찾는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 각 캠페인에 대해 **[!UICONTROL Targeting and workflows]** 탭에서 실행할 워크플로우를 만들 수 있습니다. 이러한 워크플로우는 캠페인에만 적용됩니다.
 

@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1553'
+source-wordcount: '1588'
 ht-degree: 3%
 ---
 # 대화형 콘텐츠 정의{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 풍부하고 실행 가능한 콘텐츠로 이메일 경험을 개선할 수 있도록 이메일 콘텐츠용 AMP를 구축하고, 배달 요구 사항을 충족하고, AMP 이메일을 타겟팅하고 전송하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 대화형 [AMP for Email](https://amp.dev/about/email/) 형식을 사용하여 특정 조건에서 동적 이메일을 보낼 수 있습니다.
 

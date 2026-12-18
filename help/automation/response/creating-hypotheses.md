@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 가설 만들기{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 게재에 대한 가설을 만들고, 게재가 전송되면 자동으로 시작되도록 캠페인 게재에서 가설을 참조하고, 오퍼에 대한 가설을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 가설을 생성/캠페인 오퍼 또는 게재에 연결하는 다양한 가능성이 있습니다.
 

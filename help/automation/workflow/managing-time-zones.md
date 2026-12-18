@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '320'
+ht-degree: 3%
 ---
 # 표준 시간대 관리{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 날짜를 올바른 시간대로 연결할 수 있도록 예약된 활동의 시간대를 선택하고 데이터 가져오기와 같은 특정 활동에 대해 이 시간대를 재정의하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 동일한 인스턴스로 관련된 다양한 국가 간의 시간 차이를 관리할 수 있습니다. 적용된 구성은 인스턴스 생성 중 구성됩니다.
 

@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1524'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # 스키마 구조{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 요소 및 특성을 설명하고, 데이터 형식, 레이블 및 기본값을 설정하고, 열거형을 사용하여 보다 쉽게 입력하고 일관된 데이터를 입력할 수 있도록 드롭다운 목록을 제공하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 `<srcschema>`의 기본 구조는 다음과 같습니다.
 

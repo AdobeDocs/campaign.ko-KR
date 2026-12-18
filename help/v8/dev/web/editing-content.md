@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # 콘텐츠 편집{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 표시 조건을 정의하고, 양식 필드를 데이터베이스 필드에 연결하고, 조건에 따라 페이지 요소를 표시할 수 있도록 작업과 링크를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 가시성 조건 정의 {#defining-a-visibility-condition}
 

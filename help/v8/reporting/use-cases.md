@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1364'
 ht-degree: 1%
 ---
 # 분석 보고 사용 사례 {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 다른 작업 표에 대한 보고서를 생성할 수 있도록 설명 분석 도우미를 사용하여 모집단을 탐색하고, 질적 및 양적 데이터를 분석하고, 받는 사람 추적 로그를 분석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 모집단 분석 {#analyzing-a-population}
 

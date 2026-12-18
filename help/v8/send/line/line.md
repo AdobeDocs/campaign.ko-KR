@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1613'
 ht-degree: 2%
 ---
 # LINE 게재 만들기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** LINE 메시지를 보내고 게재의 효과를 측정할 수 있도록 LINE 채널을 설정하고, 게재를 만들고, 콘텐츠 유형을 정의하고, 보고서에 액세스하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 LINE은 모든 모바일 디바이스와 PC에서 사용할 수 있는 무료 인스턴트 메시지, 음성 및 영상 통화용 애플리케이션입니다. Adobe Campaign을 사용하여 LINE 메시지를 보낼 수 있습니다.
 

@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 4%
+source-wordcount: '181'
+ht-degree: 3%
 ---
 # 템플릿 관리{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 랜딩 페이지 유형 웹 응용 프로그램의 표준 템플릿을 선택하고 나중에 게재할 때 다시 사용할 수 있도록 게재를 템플릿으로 저장하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 디지털 콘텐츠 편집기는 웹 응용 프로그램 및 게재용 **표준 템플릿**&#x200B;을 제공합니다.
 

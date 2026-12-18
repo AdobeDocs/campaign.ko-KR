@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 0%
 ---
 # 보고서의 컨텍스트 사용{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 다른 쿼리를 미리 사용하지 않고 보고서에 표시할 데이터를 선택할 수 있도록 표 및 차트에서 직접 데이터를 필터링하고 보고서 컨텍스트의 데이터를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터를 **[!UICONTROL tables]** 또는 **[!UICONTROL charts]** 형식으로 나타내려면 새 쿼리([데이터에 대한 직접 필터 정의](#defining-a-direct-filter-on-data) 참조) 또는 보고서 컨텍스트([컨텍스트 데이터 사용](#using-context-data) 참조), 두 원본에서 가져올 수 있습니다.
 

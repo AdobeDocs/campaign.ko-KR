@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 3%
 ---
 # Campaign UI에서 게재 모니터링 {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 목록에 액세스하고, 게재 대시보드 탭을 사용하고, 느린 게재 문제를 해결하여 게재 및 메시지를 보내는 동안 발생하는 문제를 모니터링하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 캠페인이 효율적이고 고객에게 도달하도록 하려면 게재 모니터링이 필수적입니다. Adobe Campaign은 게재 목록 및 게재 대시보드를 통해 게재에 액세스하고 게재 성과를 모니터링할 수 있는 도구를 제공합니다.
 

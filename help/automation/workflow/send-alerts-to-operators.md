@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '467'
-ht-degree: 2%
+source-wordcount: '508'
+ht-degree: 1%
 ---
 # 운영자에게 개인화된 경고 보내기{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 쿼리 모집단을 인스턴스 변수에 저장하고, 모집단 수를 테스트하고, 운영자에게 보낸 경고에 대상 모집단의 필드를 포함할 수 있도록 경고 활동을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 뉴스레터를 열었지만 포함된 링크를 클릭하지 않은 프로필의 이름이 포함된 운영자에게 경고를 보내려고 합니다.
 

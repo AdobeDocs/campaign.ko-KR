@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
+source-wordcount: '634'
 ht-degree: 1%
 ---
 # 대상자 가져오기 및 내보내기{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 동기화 후 새 대상을 찾아 사용할 수 있도록 Audience Manager에서 Adobe Campaign으로 대상을 가져오고 워크플로우로 Campaign 대상을 내보내는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 대상자 가져오기 {#importing-an-audience}
 

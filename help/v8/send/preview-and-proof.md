@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 9%
+source-wordcount: '862'
+ht-degree: 8%
 ---
 # 이메일 미리 보기 및 테스트 {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지 콘텐츠 또는 개인화 설정에서 발생할 수 있는 오류를 감지할 수 있도록 전자 메일 콘텐츠를 미리 보고, 증명 수신자를 정의하고, 증명을 보내고, 증명 속성을 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 메시지 콘텐츠가 정의되면 테스트 프로필을 사용하여 미리 보고 테스트할 수 있습니다. [개인 맞춤화된 콘텐츠](personalize.md)를 삽입한 경우 테스트 프로필 데이터를 사용하여 이 콘텐츠가 메시지에 어떻게 표시되는지 확인할 수 있습니다. 또한 메시지 콘텐츠나 개인화 설정에서 발생할 수 있는 오류를 탐지하려면 테스트 프로필로 증명을 보냅니다. 최신 콘텐츠의 유효성을 검사하려면 변경 사항이 있을 때마다 증명을 보내야 합니다.
 

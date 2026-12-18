@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # 사용자 지정 리소스와 상호 작용 {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 엔터티를 외부 끝점과 통합할 수 있도록 customResources 끝점을 사용하여 Campaign 사용자 지정 리소스를 REST에 노출하는 방법과 만들기, 업데이트 또는 삭제하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **/customResources** 끝점을 사용하면 REST의 Campaign 사용자 지정 리소스를 표시할 수 있습니다. 이 API를 기반으로 사용자 지정 엔티티와 외부 엔드포인트 간의 통합을 사용할 수 있습니다.
 

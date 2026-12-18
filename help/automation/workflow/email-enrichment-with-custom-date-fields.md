@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '831'
 ht-degree: 2%
 ---
 # 사용자 정의 날짜 필드를 통한 이메일 강화{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 분할 활동으로 수신자를 타겟팅하고, 데이터 보강 활동으로 사용자 지정 날짜 필드를 추가하고, 특별 오퍼에 대한 전자 메일의 유효 날짜로 사용할 수 있도록 전자 메일 게재를 디자인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예제에서는 이번 달에 생일을 맞는 수신자에게 사용자 정의 데이터 필드가 포함된 이메일을 보내려고 합니다. 이메일에는 생일 전후 1주일 동안 사용할 수 있는 쿠폰이 포함됩니다.
 

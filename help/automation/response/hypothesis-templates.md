@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
+source-wordcount: '1864'
 ht-degree: 1%
 ---
 # 가설 템플릿{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 가설 템플릿을 만들고 실행 설정, 트랜잭션 및 범위를 설정하여 게재 또는 오퍼 여부에 관계없이 반응을 측정하기 위한 컨텍스트를 정의할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 가설 모델 만들기 {#creating-a-hypothesis-model}
 

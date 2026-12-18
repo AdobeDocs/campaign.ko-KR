@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1489'
+source-wordcount: '1525'
 ht-degree: 0%
 ---
 # 트랜잭션 메시지를 위한 템플릿 만들기 및 게시{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 실시간 및 일괄 처리 이벤트에 연결된 메시지를 보낼 수 있도록 템플릿과 해당 콘텐츠를 만들고, 시드 주소로 테스트하고, 미리 보기 및 증명을 수행한 다음 게시하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 각 이벤트는 개인화된 메시지를 트리거할 수 있습니다. 이렇게 하려면 각 이벤트 유형과 일치하는 메시지 템플릿을 만들어야 합니다. 템플릿에는 트랜잭션 메시지를 개인화하는 데 필요한 정보가 포함되어 있습니다. 템플릿을 사용하여 메시지 미리 보기를 테스트하고 최종 대상에 전달하기 전에 시드 주소를 사용하여 증명을 보낼 수도 있습니다.
 
@@ -113,7 +120,7 @@ ht-degree: 0%
 
    레이블, 전자 메일 및 외부 식별자 필드를 채운 ![시드 주소 대화 상자](assets/messagecenter_create_seed_2.png)
 
-1. 테스트 데이터를 삽입합니다. [Campaign Classic v7 설명서에서 개인화 데이터에 대해 자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. 테스트 데이터를 삽입합니다. [Campaign Classic v7 설명서에서 개인화 데이터에 대해 자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![이벤트 컨텍스트에 대해 XML로 작성된 콘텐츠 섹션의 테스트 데이터가 포함된 시드 주소 대화 상자](assets/messagecenter_create_custo_3.png)
 

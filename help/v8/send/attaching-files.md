@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # 이메일에 파일 첨부{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받는 사람 각각에 대해 첨부 파일의 내용을 개인화할 수 있도록 첨부 파일 가드레일을 따르고, 로컬 파일을 첨부하고, 계산된 첨부 파일을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 이메일 첨부 파일 정보 {#about-email-attachments}
 

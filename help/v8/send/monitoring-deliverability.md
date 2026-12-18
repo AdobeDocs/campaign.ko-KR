@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '616'
 ht-degree: 5%
 ---
 # 게재 가능성 모니터링{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 받은 편지함 렌더링, 브로드캐스트 통계 및 SpamAssassin 테스트와 같은 게재 가능성 모니터링 도구를 사용하는 방법을 알아보고, 게재 가능성에 영향을 줄 수 있는 데이터 품질 및 신뢰도 지표를 추적할 수 있도록 모니터링 지침을 적용합니다.
+
+>[!ENDSHADEBOX]
 
 아래에서는 Adobe Campaign에서 제공하는 다양한 모니터링 도구에 대한 세부 정보와 Adobe Campaign에서 제공하는 기능을 활용하여 플랫폼의 전달성을 모니터링하는 방법에 대한 몇 가지 추가 지침을 확인할 수 있습니다.
 

@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # SMS 게재 증명 보내기 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 특정 증명 대상, 주소 대체 또는 시드 주소를 사용하여 SMS 게재 증명을 보내는 방법을 알아보고, 대상자에게 콘텐츠를 보내기 전에 콘텐츠가 승인되었는지 확인하기 위해 분석을 실행합니다.
+
+>[!ENDSHADEBOX]
 
 Adobe은 게재 유효성 검사 주기를 설정할 것을 적극 권장합니다. 대상자에게 콘텐츠를 보내기 전에 콘텐츠가 승인되었는지 확인하십시오.
 

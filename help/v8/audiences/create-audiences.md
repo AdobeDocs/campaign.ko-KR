@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
+source-wordcount: '1026'
 ht-degree: 2%
 ---
 # 목록에서 대상자 만들기 {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 작업에서 타겟팅할 정적 연락처 집합을 만들 수 있도록 연락처 목록을 만들고, 필터링된 연락처를 목록으로 변환하고, 워크플로우를 사용하여 목록을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 목록을 사용하여 대상자를 만들고 구성합니다.
 

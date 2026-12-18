@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '733'
 ht-degree: 0%
 ---
 # 프레젠테이션 규칙{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 받는 사람이 거부한 오퍼를 해당 받는 사람에게 다시 제공하지 않도록 오퍼 표시 형식 규칙을 만들고 적용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 프레젠테이션 규칙 만들기 {#creating-a-presentation-rule}
 

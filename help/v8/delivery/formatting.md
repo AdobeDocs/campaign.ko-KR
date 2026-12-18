@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1473'
+source-wordcount: '1504'
 ht-degree: 0%
 ---
 # 양식화{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 언제든지 출력 문서의 미리 보기를 생성할 수 있도록 JavaScript 템플릿과 XSL 스타일시트, 참조 이미지 및 형식 날짜를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## JavaScript 템플릿 {#javascript-templates}
 

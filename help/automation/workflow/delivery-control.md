@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 2%
+source-wordcount: '215'
+ht-degree: 1%
 ---
 # 게재 제어{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재를 시작할 때 이전 워크플로우 활동에서 이미 수행한 단계를 반복하지 않도록 게재를 시작, 일시 중지 또는 중지하고 아웃바운드 전환을 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **게재 제어** 유형 작업을 사용하면 게재를 시작, 일시 중지 또는 중지할 수 있습니다.
 

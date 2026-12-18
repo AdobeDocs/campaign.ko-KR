@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 3%
+source-wordcount: '461'
+ht-degree: 2%
 ---
 # 웹 애플리케이션 번역{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 원하는 언어를 선택하여 번역을 미리 볼 수 있도록 DCE에서 HTML 블록에 플래그를 지정하고, 번역할 문자열을 수집하고, 번역 및 승인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign DCE(디지털 콘텐츠 편집기)로 만든 웹 애플리케이션 페이지를 번역할 수 있습니다.
 

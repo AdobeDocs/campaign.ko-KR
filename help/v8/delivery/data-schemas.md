@@ -39,12 +39,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
+source-wordcount: '611'
 ht-degree: 1%
 ---
 # Campaign에서 데이터 스키마 사용{#data-schemas}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 요소의 정의를 인수분해하고 같은 구조의 다른 요소에서 재사용할 수 있도록 데이터 형식, 속성, 컬렉션 요소 및 요소 참조 요소를 사용하여 콘텐츠 관리 스키마를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음은 Adobe Campaign의 데이터 스키마 사용과 관련된 몇 가지 일반 원칙입니다.
 

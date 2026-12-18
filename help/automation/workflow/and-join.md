@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 16%
+source-wordcount: '250'
+ht-degree: 14%
 ---
 # AND-결합{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 워크플로우를 계속하기 전에 특정 활동이 완료되었음을 확인할 수 있도록 모든 인바운드 전환이 활성화될 때 AND-join이 아웃바운드 전환을 트리거하는 방법과 기본 집합을 선택하는 방법을 이해합니다.
+
+>[!ENDSHADEBOX]
 
 가입은 모든 인바운드 전환이 활성화된 경우, 즉 모든 이전 활동이 완료된 경우에만 아웃바운드 전환을 트리거합니다. 이렇게 하면 워크플로를 계속 실행하기 전에 특정 활동이 완료되었는지 확인할 수 있습니다.
 

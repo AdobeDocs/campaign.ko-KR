@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '570'
 ht-degree: 3%
 ---
 # 분석 대상 데이터 수집{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터베이스 스키마, 가져온 목록 또는 큐브에서 보고서 데이터를 수집하고 쿼리를 필터링하여 전체 데이터베이스에서 쿼리가 실행되지 않도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서 작성에 사용할 데이터는 보고서 페이지에서 직접 선택하거나([컨텍스트 사용](using-the-context.md) 참조) 하나 이상의 쿼리를 통해 수집할 수 있습니다.
 

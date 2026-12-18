@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '568'
 ht-degree: 1%
 ---
 # 이모티콘 목록 사용자 정의 {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 새 이모티콘을 이모티콘 목록 열거에 추가하고 게재의 이모티콘 삽입 창에서 사용할 수 있도록 표시 순서를 선택하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 팝업에 표시되는 이모티콘 목록은 열거형에 의해 제어되며, 열거형을 통해 목록에 값을 표시하여 사용자가 지정된 필드에 대해 선택할 수 있는 사항을 제한할 수 있습니다.
 이모티콘 목록 순서는 사용자 지정할 수 있으며, 목록에 다른 이모티콘을 추가할 수도 있습니다.

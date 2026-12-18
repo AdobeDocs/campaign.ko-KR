@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 10%
+source-wordcount: '785'
+ht-degree: 9%
 ---
 # 중복 제거 활동의 병합 기능 사용 {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 병합 기능을 활성화하고, 병합할 필드에 대한 규칙을 구성하고, 병합된 레코드를 검토하여 단일 결과 데이터 레코드로 병합할 필드 그룹을 정의하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 이 활용 사례 정보 {#about-this-use-case}
 

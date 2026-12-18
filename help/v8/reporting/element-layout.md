@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '497'
 ht-degree: 1%
 ---
 # 요소 레이아웃{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 보고서에 사용된 텍스트를 중앙에서 관리하고 번역을 관리할 수 있도록 각 페이지의 옵션을 정의하고 머리글과 바닥글을 추가하고 텍스트 하위 탭을 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [여기](creating-a-chart.md#chart-types-and-variants)에 자세히 설명된 다양한 차트 외에도 표시를 조정하고 보고서 페이지에 요소를 추가할 수 있습니다.
 

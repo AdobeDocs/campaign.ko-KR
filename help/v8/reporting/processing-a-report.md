@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '836'
+source-wordcount: '862'
 ht-degree: 3%
 ---
 # 분석 보고서 관리 및 구성 {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 분석 보고서를 저장하고, 레이아웃 및 차트 옵션을 구성하고, 분석을 보관하여 데이터를 저장하고 보고서 결과를 비교하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 분석 보고서 저장 {#saving-an-analysis-report}
 

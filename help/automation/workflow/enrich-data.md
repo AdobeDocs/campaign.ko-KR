@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1067'
+source-wordcount: '1101'
 ht-degree: 0%
 ---
 # 데이터 강화{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 수신자를 타겟팅하고, 데이터 보강 활동으로 가장 높은 경쟁 점수를 추가하고, 점수별로 나누어 가장 높은 점수에 따라 개인화된 게재를 보낼 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 데이터 강화 기본 정보 {#about-enriching-data}
 

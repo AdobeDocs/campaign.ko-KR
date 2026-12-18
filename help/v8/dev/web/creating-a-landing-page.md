@@ -26,12 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
+source-wordcount: '1082'
 ht-degree: 1%
 ---
 # 랜딩 페이지 만들기{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 콘솔에서 랜딩 페이지 웹 응용 프로그램을 만들고, HTML 템플릿을 로드하고, 양식 필드를 데이터베이스 필드에 연결하고, 제공된 정보를 저장할 수 있도록 콘텐츠를 게시하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

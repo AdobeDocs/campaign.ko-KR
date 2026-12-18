@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '468'
 ht-degree: 1%
 ---
 # 구독 서비스{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 구독 서비스 활동을 구성하고, 구독 또는 구독 취소 작업을 선택하고, 확인 메시지를 보내어 받는 사람에게 서비스 구독 또는 구독 취소를 알리는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **구독 서비스** 유형 활동을 사용하면 전환에 지정된 모집단에 대한 정보 서비스 구독을 만들거나 삭제할 수 있습니다.
 

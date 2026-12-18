@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1151'
 ht-degree: 2%
 ---
 # 오퍼 만들기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 오퍼를 만들고, 자격 기간 및 필터를 설정하고, 가중치를 할당하여 엔진에서 여러 오퍼 간에 결정하고, 콘텐츠를 정의하고, 미리 보는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 오퍼를 만들려면 아래 단계를 수행하십시오.
 

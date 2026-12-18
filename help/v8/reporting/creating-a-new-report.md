@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
+source-wordcount: '1018'
 ht-degree: 1%
 ---
 # 새 보고서 만들기{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 템플릿으로 보고서를 만들고, 차트와 활동을 모델링하고, 페이지 표시를 표, 차트, 입력 필드 및 조건에따라 삽입할 수 있도록 페이지를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서를 만들려면 다음 단계를 적용합니다.
 

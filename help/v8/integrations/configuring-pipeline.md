@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 파이프라인 구성 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Developer 프로젝트를 만들고, 파이프라인 옵션과 소비자 매개 변수를 구성하고, 이메일을 보내는 캠페인 워크플로우에서 트리거를 타깃팅에 사용하도록 설정의 유효성을 검사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 고객 ID, 개인 키 및 인증 끝점과 같은 인증 매개 변수는 인스턴스 구성 파일에 구성됩니다.
 

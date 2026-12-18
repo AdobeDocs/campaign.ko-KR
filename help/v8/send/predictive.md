@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # 전송 시간 최적화 및 예측 참여 점수 책정{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 최적의 전송 시간과 수신자가 메시지에 참여하거나 옵트아웃할 확률을 예측할 수 있도록 예측 전송 시간 최적화 및 예측 참여 점수 책정 모델이 Managed Cloud Services 고객에게 제공하는 것을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 AI 및 머신 러닝을 기반으로 하는 Adobe Campaign의 전송 시간 최적화 및 예측 참여 점수 책정은 참여 지표 기록을 기반으로 공개 비율, 최적의 전송 시간, 가능한 이탈률을 분석하고 예측할 수 있습니다.
 

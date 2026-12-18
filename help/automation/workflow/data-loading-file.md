@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 12%
+source-wordcount: '1325'
+ht-degree: 11%
 ---
 # 데이터 로딩(파일){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 외부 데이터 원본에 직접 액세스하고 Adobe Campaign에서 사용할 수 있도록 파일을 미리 처리하고, 파일 형식을 정의하고, 수집된 파일에서 데이터베이스를 업데이트하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 사용 {#use}
 

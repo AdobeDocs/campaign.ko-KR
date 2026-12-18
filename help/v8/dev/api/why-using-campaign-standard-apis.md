@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
+source-wordcount: '528'
 ht-degree: 0%
 ---
 # Campaign Standard API의 장점 {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 실시간으로 실제 문제를 해결할 수 있도록 Campaign Standard API를 통해 기존 시스템을 Campaign 플랫폼과 통합하는 방법과 미리 디자인된 API 요청을 Postman으로 가져오는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard은 기존 시스템을 Campaign 플랫폼과 통합하여 실제 문제를 실시간으로 해결할 수 있도록 하는 API를 제공합니다.
 

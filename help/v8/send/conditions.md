@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '457'
 ht-degree: 10%
 ---
 # 조건부 콘텐츠 만들기{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** if, else 및 else if 표현식을 사용하여 조건부 콘텐츠를 만들고 고급 개인화를 만들 수 있도록 다국어 이메일을 작성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 조건부 콘텐츠 필드를 구성하여 고급 개인화를 만들 수 있습니다. 특정 조건이 충족되면 전체 텍스트 블록 및/또는 이미지가 교체됩니다.
 

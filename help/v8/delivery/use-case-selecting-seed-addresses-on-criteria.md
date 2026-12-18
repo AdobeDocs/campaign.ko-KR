@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '901'
 ht-degree: 3%
 ---
 # 활용 사례: 기준 시드 주소 선택{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 시드 주소 데이터 스키마를 확장하고, 입력 양식을 업데이트하고, 동적 조건을 정의하여 조건에 대한 시드 주소를 선택하고 주소 구성 및 업데이트 시간을 절약하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 또는 캠페인의 프레임워크에서 **[!UICONTROL Edit the dynamic condition...]** 링크를 사용하면 특정 선택 기준에 따라 시드 주소를 선택할 수 있습니다.
 

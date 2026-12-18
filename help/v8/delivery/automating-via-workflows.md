@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '841'
+source-wordcount: '881'
 ht-degree: 0%
 ---
 # 워크플로로 자동화{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 쿼리 및 콘텐츠 업데이트가 완료되면 게재를 시작할 수 있도록 콘텐츠 만들기 및 게재를 자동화하고, 나중에 게시할 콘텐츠를 만들고, 워크플로를 사용하여 게재 및 해당 콘텐츠를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우를 사용하여 콘텐츠 관리 콘텐츠를 작성, 편집 및 게시할 수 있습니다.
 

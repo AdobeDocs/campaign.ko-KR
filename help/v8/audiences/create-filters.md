@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
+source-wordcount: '2431'
 ht-degree: 0%
 ---
 # 필터 작업{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 정의된 하위 집합에 빠르게 액세스하고, 특정 필드에 사용자 지정 필터를 빌드하고, 고급 필터를 저장하고 다른 Campaign 사용자와 공유할 수 있도록 미리 정의된 필터, 빠른 필터 및 고급 필터를 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터 필터링은 데이터 세트를 특정 기준과 일치하는 레코드로만 좁히는 프로세스입니다. 그런 다음 이 하위 집합을 타겟팅된 작업(예: 업데이트 또는 대상 만들기) 또는 분석에 사용할 수 있습니다.
 

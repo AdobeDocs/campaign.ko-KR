@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # 워크플로 제어 {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** REST API에서 직접 워크플로를 제어할 수 있도록 워크플로 ID가 포함된 POST 요청으로 워크플로를 시작, 일시 중지, 다시 시작 및 중지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로 ID 및 필수 실행 명령이 포함된 POST 요청을 통해 REST API에서 직접 워크플로를 제어할 수 있습니다.
 

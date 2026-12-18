@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 3%
+source-wordcount: '225'
+ht-degree: 2%
 ---
 # 작업 실행 모니터링 {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 가져오기/내보내기 작업 목록에서 직접 가져오기 및 내보내기 작업의 실행을 추적할 수 있도록 작업의 로그 메시지 및 거부된 레코드를 읽고 상태를 확인하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 가져오기/내보내기 작업 목록에서 직접 가져오기 및 내보내기 작업의 실행을 추적할 수 있습니다.
 

@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 41%
 ---
 # Campaign 보안 모범 사례 {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보안 검사 목록을 사용하고 개인 정보 및 추적을 처리하고, 권장 보안 기본값에 맞게 구성을 조정할 수 있도록 액세스 관리 및 코딩 지침을 적용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe에서는 디지털 경험에 대한 보안을 매우 중요하게 생각합니다. 보안 관행은 내부 소프트웨어 개발 및 운영 프로세스 및 도구에 깊이 배어있으며, 여러 분야의 다양한 팀이 협력하여 사건을 신속하게 예방, 감지 및 대응합니다.
 
@@ -54,7 +60,7 @@ Adobe에서는 디지털 경험에 대한 보안을 매우 중요하게 생각�
 
 >[!NOTE]
 >
->**Campaign v8 관리 클라우드 서비스:** 인프라(네트워크, 서버, TLS, 패치 작업)는 Adobe에서 관리합니다. 이 페이지에서는 사용자가 제어하는 테넌트 및 애플리케이션 수준 구성(액세스 관리, 인증, 인스턴스 설정, 데이터 보호, 코딩 및 운영 사례)에 중점을 둡니다.
+>**Campaign v8 Managed Cloud Services:** 인프라(네트워크, 서버, TLS, 패치 작업)는 Adobe에서 관리합니다. 이 페이지에서는 사용자가 제어하는 테넌트 및 애플리케이션 수준 구성(액세스 관리, 인증, 인스턴스 설정, 데이터 보호, 코딩 및 운영 사례)에 중점을 둡니다.
 
 
 ## 보안 검사 목록 {#security-checklist}

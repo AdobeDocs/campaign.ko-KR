@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 1%
 ---
 # 큐브로 데이터 탐색{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 큐브를 기반으로 보고서를 만들고, 보고서 셀에서 대상 모집단을 만들고, 데이터베이스에서 데이터를 식별하고 선택할 수 있도록 피벗 테이블을 삽입하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 큐브를 사용하여 보고서를 만들고 데이터베이스에서 데이터를 식별하고 선택합니다. 다음을 수행할 수 있습니다.
 

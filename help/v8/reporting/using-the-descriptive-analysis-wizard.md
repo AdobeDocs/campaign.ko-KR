@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1611'
 ht-degree: 1%
 ---
 # 첫 번째 기술 분석 보고서 만들기 {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 설명 분석 도우미를 시작하고, 데이터의 일부에 대한 통계를 생성할 수 있도록 필터를 정의하고, 정성 및 정량 배포 템플릿을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 설명 분석 보고서를 만들려면 전용 도우미를 사용하십시오. 구성은 분석할 데이터와 원하는 렌더링에 따라 다릅니다.
 

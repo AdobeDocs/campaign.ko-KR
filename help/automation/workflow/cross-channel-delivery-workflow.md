@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
+source-wordcount: '834'
 ht-degree: 1%
 ---
 # 크로스 채널 게재 워크플로{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 그룹에 전자 메일을 보내고 다른 그룹에 SMS 메시지를 보낼 수 있도록 대상자를 만들고, 오퍼를 사용하여 전자 메일을 만들고, 수신자를 동작 별로 세분화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 채널 간 게재 워크플로우와 관련된 예제를 제공합니다. 크로스 채널 게재의 일반적인 개념은 [이 섹션](cross-channel-deliveries.md)에 나와 있습니다.
 

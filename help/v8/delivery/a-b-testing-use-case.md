@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '258'
+source-wordcount: '300'
 ht-degree: 4%
 ---
 # AB 테스트: A/B 테스트 이 사용 사례 {#ab-testing-use-case}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 테스트 그룹으로 사용되지 않은 모집단에 가장 높은 점수를 가진 콘텐츠를 보낼 수 있도록 두 개의 이메일 게재 콘텐츠를 타겟팅 워크플로우와 비교하고 5일 동안 기다리는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 타겟팅 워크플로우를 통해 두 개의 이메일 게재 콘텐츠를 비교하려고 합니다. 메시지와 텍스트는 두 게재에서 동일합니다. 레이아웃만 변경됩니다.
 

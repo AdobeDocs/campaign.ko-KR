@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 1%
+source-wordcount: '1172'
+ht-degree: 2%
 ---
 # 수집된 데이터 게시, 추적 및 사용{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 나중에 처리하고 타기팅 워크플로우에서 수집된 데이터를 복구할 수 있도록 설문 조사 대시보드를 사용하고, 로그 및 보고서에서 응답을 추적하고, 답변을 내보내는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

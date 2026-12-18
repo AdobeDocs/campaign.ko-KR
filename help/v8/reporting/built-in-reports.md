@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1357'
 ht-degree: 1%
 ---
 # Adobe Campaign 기본 제공 보고서 {#ootb-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 홈페이지와 보고서 탭에서 기본 제공 보고서를 열고 배달 데이터에 빠르게 액세스할 수 있도록 데이터 새로 고침 및 전자 메일 배달 비율을 이해하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 페이지에서는 Adobe Campaign 기본 제공 보고서, 해당 콘텐츠 및 컨텍스트 목록을 제공합니다. Adobe Campaign은 클라이언트 콘솔 또는 인터넷 브라우저로 액세스할 수 있는 다양한 기본 제공 보고서를 제공합니다.
 

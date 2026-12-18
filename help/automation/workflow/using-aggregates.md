@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '721'
 ht-degree: 2%
 ---
 # 집계 사용{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 집계를 사용하여 마지막으로 알려진 생성 날짜를 계산하고, 각 받는 사람에게 연결하며, 데이터베이스에 추가된 마지막 받는 사람을 자동으로 식별할 수 있도록 분할 활동으로 필터링하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 사용 사례에서는 데이터베이스에 추가된 마지막 수신자를 자동으로 식별하는 방법에 대해 자세히 설명합니다.
 

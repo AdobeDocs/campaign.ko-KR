@@ -5,6 +5,7 @@ feature: Schema Extension
 role: Developer
 level: Intermediate, Experienced
 exl-id: e8ad021c-ce2e-4a74-b9bf-a989d8879fd1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2T0OxjyVTM9-lzsOfcaqv81YVtVvrNpprpyC0VLoWgU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
+source-wordcount: '437'
 ht-degree: 2%
 ---
 # 스키마 필터링{#filter-schemas}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 스키마에 자세히 나와 있는 엔터티의 읽기 및 쓰기 권한을 관리할 수 있도록 시스템 필터를 사용하여 스키마 액세스를 필터링하고 기본 제공 스키마를 보호하며 시스템 필터를 수정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 시스템 필터 {#system-filters}
 

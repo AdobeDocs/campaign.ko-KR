@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 2%
+source-wordcount: '301'
+ht-degree: 1%
 ---
 # 시뮬레이션 범위{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 시뮬레이션 분석을 향상시킬 수 있도록 범위 탭에서 필수 설정을 설정하고 계산 탭에서 보고 축을 추가하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 범위 정의 {#definition-of-the-scope}
 

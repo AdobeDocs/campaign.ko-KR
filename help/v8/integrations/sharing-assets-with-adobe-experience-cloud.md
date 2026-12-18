@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '193'
 ht-degree: 0%
 ---
 # Adobe Experience Cloud와 자산 공유{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 이메일 게재 또는 랜딩 페이지를 편집할 때 Adobe Experience Cloud 라이브러리에서 자산을 배치하여 마케팅 준비가 끝난 자산에 대한 중앙 집중식 저장소를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [Experience Cloud Assets](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/overview){target="_blank"}은(는) 솔루션 간에 공유할 수 있는 마케팅 준비가 끝난 에셋에 대해 중앙 집중식 단일 저장소를 제공합니다. 에셋은 디지털 문서, 이미지, 비디오 또는 오디오 파일입니다.
 

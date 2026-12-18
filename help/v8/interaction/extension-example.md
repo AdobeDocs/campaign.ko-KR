@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # 확장 예제{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 새 특성을 사용하여 nms:interaction 스키마를 확장하고 자격 기준에 사용한 다음 SOAP 호출에서 이를 참조하여 오퍼의 자격 기준을 보강하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 인바운드 연락처(콜 센터 또는 웹 사이트)의 경우 자격 규칙 세트를 사용하여 해당 연락처에 가장 적절한 오퍼를 제안합니다. 오퍼의 자격 조건을 보강하려면 **nms:interaction** 스키마를 확장하세요.
 

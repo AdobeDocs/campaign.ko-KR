@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # 마케팅 리소스 관리{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 언제든지 각 리소스의 상태와 내역을 추적할 수 있도록 마케팅 리소스를 추가, 잠금, 승인 및 게시하고 캠페인에 연결하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하여 캠페인 수명 주기와 관련된 마케팅 리소스를 관리하고 추적합니다. 이러한 마케팅 리소스는 백서, 데이터 파일, 로고 또는 캠페인과 관련된 기타 자산일 수 있습니다.
 

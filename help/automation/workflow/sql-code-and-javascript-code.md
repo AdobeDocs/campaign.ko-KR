@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 8%
+source-wordcount: '477'
+ht-degree: 7%
 ---
 # SQL 코드 및 JavaScript 코드{#sql-code-and-javascript-code}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SQL 스크립트를 실행하는 방법을 알아보고, 사용자 지정 SQL이 실행될 때 워크플로가 원활하게 실행되도록 오류 발생 시 모범 사례를 따르고, 변경할 수 있는 실행 지연으로 JavaScript 코드를 실행합니다.
+
+>[!ENDSHADEBOX]
 
 ## SQL 코드 {#sql-code}
 

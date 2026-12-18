@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1128'
+source-wordcount: '1162'
 ht-degree: 1%
 ---
 # 게재{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 증명을 만들거나, 준비하거나, 시작하거나, 보낼 수 있도록 실행할 게재, 수신자, 콘텐츠 및 작업을 선택하여 게재 활동을 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **게재** 유형 활동을 사용하면 게재 작업을 만들 수 있습니다. 게재 유형 활동은 입력 요소를 사용하여 생성할 수 있습니다.
 

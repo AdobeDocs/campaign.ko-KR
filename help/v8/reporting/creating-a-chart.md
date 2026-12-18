@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '592'
 ht-degree: 2%
 ---
 # 차트 만들기{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 차트를 만들고 원형 차트, 곡선 및 영역, 히스토그램, funnel 유형 중에서 선택하고 통계를 계산하여 데이터베이스의 데이터를 수집하여 차트로 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 데이터베이스의 데이터를 수집하여 차트로 표시할 수도 있습니다. Adobe Campaign은 그래픽 표현 집합을 제공합니다. 구성은 아래에 자세히 설명되어 있습니다.
 

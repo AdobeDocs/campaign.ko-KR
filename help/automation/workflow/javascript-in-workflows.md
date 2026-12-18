@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1817'
 ht-degree: 7%
 ---
 # 워크플로의 JavaScript 코드 예{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스에 쓰고, 데이터베이스를 쿼리하고, JavaScript 코드와 E4X 확장을 사용하여 워크플로우를 트리거하여 JavaScript 호출과 XML 프리미티브를 동일한 스크립트에서 결합할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 다음 예에서는 워크플로우에서 JavaScript 코드를 사용하는 방법을 보여 줍니다.
 
