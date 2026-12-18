@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '566'
 ht-degree: 2%
 ---
 # 가져오기 및 내보내기 모범 사례 {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터베이스 내에서 데이터의 일관성을 유지하고 일반적인 오류를 방지할 수 있도록 워크플로 템플릿, 플랫 파일 형식, 압축 및 델타 모드를 사용하고 일관성을 유지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 아래에 설명된 몇 가지 간단한 규칙을 준수하는 것은 데이터베이스 내에서 데이터 일관성을 보장하고 데이터베이스 업데이트 또는 데이터 내보내기 중 일반적인 오류를 방지하는 데 많은 도움이 됩니다.
 

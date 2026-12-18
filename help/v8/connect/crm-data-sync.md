@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1576'
 ht-degree: 1%
 ---
 # Campaign과 CRM 간의 데이터 동기화 {#data-synchronization}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 자동 인덱스를 사용하여 CRM에서 개체를 가져오고, 데이터를 일괄로 CRM으로 내보내고, 오류를 처리하여 더 빠른 내보내기를 수행하고, 오류 발생 시 프로세스를 안전하게 시작하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign과 CRM 간의 데이터 동기화는 **CRM 커넥터** 워크플로우 활동에서 관리합니다.
 

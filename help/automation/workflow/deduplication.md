@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
+source-wordcount: '1370'
 ht-degree: 11%
 ---
 # 중복 제거{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 인바운드 흐름을 유니온 활동으로 통합하고, 중복 항목을 제외하도록 중복 제거 방법을 구성하고, 동일한 받는 사람에게 여러 번 게재를 보내지 않도록 필드를 단일 레코드로 병합하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 중복 제거는 인바운드 활동의 결과에서 중복을 삭제합니다. 중복 제거는 이메일 주소, 전화 번호 또는 다른 필드에서 수행할 수 있습니다.
 

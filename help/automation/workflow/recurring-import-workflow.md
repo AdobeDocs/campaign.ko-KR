@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1219'
 ht-degree: 0%
 ---
 # 가져오기 반복 워크플로 설정 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 데이터 로드, 데이터 보강, 분할, 중복 제거 및 업데이트 활동을 사용하여 워크플로 템플릿을 설정하여 동일한 구조의 파일을 정기적으로 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 구조가 같은 파일을 정기적으로 가져오려면 워크플로우 템플릿을 사용하는 것이 좋습니다.
 

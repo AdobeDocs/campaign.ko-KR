@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 6%
 ---
 # 게재 실패 이해 {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 하드 바운스와 소프트 바운스를 구별하고, 동기 및 비동기 오류를 읽고, 다시 시도를 관리하고, 배달 실패 문제를 해결하여 일반적인 배달 실패 문제를 진단하고 해결하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 바운스 수는 ISP가 백 실패 알림을 제공하는 게재 시도 및 실패의 결과입니다. 바운스 처리 프로세싱은 목록 안전 상태의 중요한 부분입니다. 지정된 이메일이 여러 번 연속적으로 반송된 후 이 프로세스는 해당 이메일에 대해 비표시 플래그를 지정합니다.
 

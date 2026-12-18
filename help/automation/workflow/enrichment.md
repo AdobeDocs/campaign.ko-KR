@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
+source-wordcount: '1768'
 ht-degree: 1%
 ---
 # 보강{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**이 페이지에서:** 프로필 목록에 정보를 추가하고 기존 테이블에 연결할 수 있도록 데이터 추가, 링크 만들기, 데이터 조정 구성, 데이터 보강 활동으로 오퍼 제안 삽입 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Enrichment]** 활동을 사용하면 프로필 목록에 정보를 추가하고 기존 테이블에 대한 링크를 추가할 수 있습니다(새 조인 만들기). 데이터베이스에 프로필이 있는 조정 기준도 정의할 수 있습니다.
 
