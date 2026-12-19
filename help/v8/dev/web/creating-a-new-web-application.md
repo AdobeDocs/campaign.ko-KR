@@ -73,7 +73,7 @@ ht-degree: 9%
 
 1. Facebook 애플리케이션
 
-   **소셜 마케팅** 옵션 덕분에 Adobe Campaign에서 Facebook 애플리케이션에 개인화된 콘텐츠를 게시할 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}을 참조하십시오.
+   **소셜 마케팅** 옵션 덕분에 Adobe Campaign에서 Facebook 애플리케이션에 개인화된 콘텐츠를 게시할 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-classic/using/about-social-marketing){target="_blank"}을 참조하십시오.
 
    >[!CAUTION]
    >
